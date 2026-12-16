@@ -1,0 +1,692 @@
+[
+ {
+  "cn": "马来鼬（莱乌科塞法拉亚种）",
+  "la": "Mustela nudipes leucocephala",
+  "parent_en": "Malaysian Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "马来鼬（指名亚种）",
+  "la": "Mustela nudipes nudipes",
+  "parent_en": "Malaysian Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "香鼬（指名亚种）",
+  "la": "Mustela altaica altaica",
+  "parent_en": "Mountain Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "香鼬（比鲁拉伊亚种）",
+  "la": "Mustela altaica birulai",
+  "parent_en": "Mountain Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "香鼬（拉德伊亚种）",
+  "la": "Mustela altaica raddei",
+  "parent_en": "Mountain Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "香鼬（特莫恩亚种）",
+  "la": "Mustela altaica temon",
+  "parent_en": "Mountain Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "艾鼬（阿德米拉塔亚种）",
+  "la": "Mustela eversmanii admirata",
+  "parent_en": "Steppe Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "艾鼬（阿穆尔恩西斯亚种）",
+  "la": "Mustela eversmanii amurensis",
+  "parent_en": "Steppe Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "艾鼬（贝里恩吉埃亚种）",
+  "la": "Mustela eversmanii beringiae",
+  "parent_en": "Steppe Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "艾鼬（博埃赫姆伊亚种）",
+  "la": "Mustela eversmanii boehmii",
+  "parent_en": "Steppe Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "艾鼬（指名亚种）",
+  "la": "Mustela eversmanii eversmanii",
+  "parent_en": "Steppe Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "艾鼬（胡恩加里卡亚种）",
+  "la": "Mustela eversmanii hungarica",
+  "parent_en": "Steppe Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "艾鼬（拉尔瓦塔亚种）",
+  "la": "Mustela eversmanii larvata",
+  "parent_en": "Steppe Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "艾鼬（米克诺伊亚种）",
+  "la": "Mustela eversmanii michnoi",
+  "parent_en": "Steppe Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "艾鼬（塔拉西卡亚种）",
+  "la": "Mustela eversmanii talassica",
+  "parent_en": "Steppe Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "海达鼬（塞莱恩达亚种）",
+  "la": "Mustela haidarum celenda",
+  "parent_en": "Haida Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "海达鼬（指名亚种）",
+  "la": "Mustela haidarum haidarum",
+  "parent_en": "Haida Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "海达鼬（塞克卢萨亚种）",
+  "la": "Mustela haidarum seclusa",
+  "parent_en": "Haida Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "林鼬（阿恩格利阿亚种）",
+  "la": "Mustela putorius anglia",
+  "parent_en": "European Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "林鼬（奥雷奥拉亚种）",
+  "la": "Mustela putorius aureola",
+  "parent_en": "European Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "林鼬（卡莱多尼埃亚种）",
+  "la": "Mustela putorius caledoniae",
+  "parent_en": "European Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "林鼬（莫斯克恩西斯亚种）",
+  "la": "Mustela putorius mosquensis",
+  "parent_en": "European Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "林鼬（指名亚种）",
+  "la": "Mustela putorius putorius",
+  "parent_en": "European Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "林鼬（罗特斯克伊尔迪亚种）",
+  "la": "Mustela putorius rothschildi",
+  "parent_en": "European Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "理查森鼬（阿拉斯克恩西斯亚种）",
+  "la": "Mustela richardsonii alascensis",
+  "parent_en": "Richardson's Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "理查森鼬（阿恩古伊恩埃亚种）",
+  "la": "Mustela richardsonii anguinae",
+  "parent_en": "Richardson's Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "理查森鼬（阿恩古斯蒂德恩斯亚种）",
+  "la": "Mustela richardsonii angustidens",
+  "parent_en": "Richardson's Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "理查森鼬（巴恩格斯伊亚种）",
+  "la": "Mustela richardsonii bangsi",
+  "parent_en": "Richardson's Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "理查森鼬（西科格纳恩伊亚种）",
+  "la": "Mustela richardsonii cicognanii",
+  "parent_en": "Richardson's Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "理查森鼬（法莱恩达亚种）",
+  "la": "Mustela richardsonii fallenda",
+  "parent_en": "Richardson's Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "理查森鼬（古洛萨亚种）",
+  "la": "Mustela richardsonii gulosa",
+  "parent_en": "Richardson's Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "理查森鼬（伊尼蒂斯亚种）",
+  "la": "Mustela richardsonii initis",
+  "parent_en": "Richardson's Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "理查森鼬（伊恩维克塔亚种）",
+  "la": "Mustela richardsonii invicta",
+  "parent_en": "Richardson's Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "理查森鼬（穆里卡亚种）",
+  "la": "Mustela richardsonii murica",
+  "parent_en": "Richardson's Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "理查森鼬（奥尔伊姆普伊卡亚种）",
+  "la": "Mustela richardsonii olympica",
+  "parent_en": "Richardson's Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "理查森鼬（指名亚种）",
+  "la": "Mustela richardsonii richardsonii",
+  "parent_en": "Richardson's Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "理查森鼬（塞姆普莱伊亚种）",
+  "la": "Mustela richardsonii semplei",
+  "parent_en": "Richardson's Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "理查森鼬（斯特雷阿托里亚种）",
+  "la": "Mustela richardsonii streatori",
+  "parent_en": "Richardson's Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲水貂（指名亚种）",
+  "la": "Neogale vison vison",
+  "parent_en": "American Mink",
+  "rank": "亚种"
+ },
+ {
+  "cn": "阿拉斯加水貂",
+  "la": "Neogale vison ingens",
+  "parent_en": "American Mink",
+  "rank": "亚种"
+ },
+ {
+  "cn": "墨西哥湾水貂",
+  "la": "Neogale vison vulgivagus",
+  "parent_en": "American Mink",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲水貂（埃斯图阿里纳亚种）",
+  "la": "Neogale vison aestuarina",
+  "parent_en": "American Mink",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲水貂（阿尼阿克恩西斯亚种）",
+  "la": "Neogale vison aniakensis",
+  "parent_en": "American Mink",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲水貂（埃内尔古梅诺斯亚种）",
+  "la": "Neogale vison energumenos",
+  "parent_en": "American Mink",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲水貂（埃瓦戈尔亚种）",
+  "la": "Neogale vison evagor",
+  "parent_en": "American Mink",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲水貂（埃韦尔格拉德恩西斯亚种）",
+  "la": "Neogale vison evergladensis",
+  "parent_en": "American Mink",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲水貂（哈利姆内特斯亚种）",
+  "la": "Neogale vison halilimnetes",
+  "parent_en": "American Mink",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲水貂（拉库斯特里斯亚种）",
+  "la": "Neogale vison lacustris",
+  "parent_en": "American Mink",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲水貂（莱蒂费拉亚种）",
+  "la": "Neogale vison letifera",
+  "parent_en": "American Mink",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲水貂（洛沃伊亚种）",
+  "la": "Neogale vison lowii",
+  "parent_en": "American Mink",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲水貂（卢特恩西斯亚种）",
+  "la": "Neogale vison lutensis",
+  "parent_en": "American Mink",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲水貂（梅拉姆佩普拉亚种）",
+  "la": "Neogale vison melampepla",
+  "parent_en": "American Mink",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲水貂（米恩克亚种）",
+  "la": "Neogale vison mink",
+  "parent_en": "American Mink",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲水貂（内索莱斯特斯亚种）",
+  "la": "Neogale vison nesolestes",
+  "parent_en": "American Mink",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲水貂（武尔吉瓦加亚种）",
+  "la": "Neogale vison vulgivaga",
+  "parent_en": "American Mink",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（阿菲尼斯亚种）",
+  "la": "Neogale frenata affinis",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（阿吉利斯亚种）",
+  "la": "Neogale frenata agilis",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（阿莱尼亚种）",
+  "la": "Neogale frenata alleni",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（阿尔蒂弗罗恩塔利斯亚种）",
+  "la": "Neogale frenata altifrontalis",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（阿里佐恩恩西斯亚种）",
+  "la": "Neogale frenata arizonensis",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（阿尔图里亚种）",
+  "la": "Neogale frenata arthuri",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（奥雷奥韦恩特里斯亚种）",
+  "la": "Neogale frenata aureoventris",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（博利维恩西斯亚种）",
+  "la": "Neogale frenata boliviensis",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（科斯塔里克恩西斯亚种）",
+  "la": "Neogale frenata costaricensis",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（埃费拉亚种）",
+  "la": "Neogale frenata effera",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（指名亚种）",
+  "la": "Neogale frenata frenata",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（戈尔德姆阿尼亚种）",
+  "la": "Neogale frenata goldmani",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（格拉西利斯亚种）",
+  "la": "Neogale frenata gracilis",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（赫莱里亚种）",
+  "la": "Neogale frenata helleri",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（伊恩约恩西斯亚种）",
+  "la": "Neogale frenata inyoensis",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（拉蒂罗斯特拉亚种）",
+  "la": "Neogale frenata latirostra",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（莱乌科帕里阿亚种）",
+  "la": "Neogale frenata leucoparia",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（洛恩吉卡乌达亚种）",
+  "la": "Neogale frenata longicauda",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（马克罗福尼阿亚种）",
+  "la": "Neogale frenata macrophonia",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（穆恩达亚种）",
+  "la": "Neogale frenata munda",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（内奥梅克西卡纳亚种）",
+  "la": "Neogale frenata neomexicana",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（内瓦德恩西斯亚种）",
+  "la": "Neogale frenata nevadensis",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（尼卡拉古埃亚种）",
+  "la": "Neogale frenata nicaraguae",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（尼格里阿乌里斯亚种）",
+  "la": "Neogale frenata nigriauris",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（诺蒂阿亚种）",
+  "la": "Neogale frenata notia",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（诺韦博拉克恩西斯亚种）",
+  "la": "Neogale frenata noveboracensis",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（奥西索尔亚种）",
+  "la": "Neogale frenata occisor",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（奥利瓦塞阿亚种）",
+  "la": "Neogale frenata olivacea",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（奥雷戈恩恩西斯亚种）",
+  "la": "Neogale frenata oregonensis",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（奥里巴苏斯亚种）",
+  "la": "Neogale frenata oribasus",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（帕纳姆恩西斯亚种）",
+  "la": "Neogale frenata panamensis",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（佩尼恩苏尔埃亚种）",
+  "la": "Neogale frenata peninsulae",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（佩罗特埃亚种）",
+  "la": "Neogale frenata perotae",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（普里穆利纳亚种）",
+  "la": "Neogale frenata primulina",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（普尔克拉亚种）",
+  "la": "Neogale frenata pulchra",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（萨图拉塔亚种）",
+  "la": "Neogale frenata saturata",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（斯帕迪克斯亚种）",
+  "la": "Neogale frenata spadix",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（特克斯恩西斯亚种）",
+  "la": "Neogale frenata texensis",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（特罗皮卡利斯亚种）",
+  "la": "Neogale frenata tropicalis",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（瓦斯希恩格特奥尼亚种）",
+  "la": "Neogale frenata washingtoni",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（克萨恩托格恩伊斯亚种）",
+  "la": "Neogale frenata xanthogenys",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "非洲鼬（指名亚种）",
+  "la": "Neogale africana africana",
+  "parent_en": "Amazon Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "非洲鼬（斯托尔兹姆阿尼亚种）",
+  "la": "Neogale africana stolzmanni",
+  "parent_en": "Amazon Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "紫貂（指名亚种）",
+  "la": "Martes zibellina zibellina",
+  "parent_en": "Sable",
+  "rank": "亚种"
+ },
+ {
+  "cn": "远东紫貂",
+  "la": "Martes zibellina princeps",
+  "parent_en": "Sable",
+  "rank": "亚种"
+ },
+ {
+  "cn": "萨哈林紫貂",
+  "la": "Martes zibellina sahalinensis",
+  "parent_en": "Sable",
+  "rank": "亚种"
+ },
+ {
+  "cn": "紫貂（阿恩加尔恩西斯亚种）",
+  "la": "Martes zibellina angarensis",
+  "parent_en": "Sable",
+  "rank": "亚种"
+ },
+ {
+  "cn": "紫貂（阿尔塞恩杰维亚种）",
+  "la": "Martes zibellina arsenjevi",
+  "parent_en": "Sable",
+  "rank": "亚种"
+ },
+ {
+  "cn": "紫貂（阿韦里尼亚种）",
+  "la": "Martes zibellina averini",
+  "parent_en": "Sable",
+  "rank": "亚种"
+ },
+ {
+  "cn": "紫貂（布拉克尤拉亚种）",
+  "la": "Martes zibellina brachyura",
+  "parent_en": "Sable",
+  "rank": "亚种"
+ },
+ {
+  "cn": "紫貂（卡姆特斯克阿达利卡亚种）",
+  "la": "Martes zibellina camtschadalica",
+  "parent_en": "Sable",
+  "rank": "亚种"
+ },
+ {
+  "cn": "紫貂（伊利姆皮恩西斯亚种）",
+  "la": "Martes zibellina ilimpiensis",
+  "parent_en": "Sable",
+  "rank": "亚种"
+ },
+ {
+  "cn": "紫貂（贾库特恩西斯亚种）",
+  "la": "Martes zibellina jakutensis",
+  "parent_en": "Sable",
+  "rank": "亚种"
+ },
+ {
+  "cn": "紫貂（利恩科乌恩西斯亚种）",
+  "la": "Martes zibellina linkouensis",
+  "parent_en": "Sable",
+  "rank": "亚种"
+ },
+ {
+  "cn": "紫貂（奥布斯克乌拉亚种）",
+  "la": "Martes zibellina obscura",
+  "parent_en": "Sable",
+  "rank": "亚种"
+ },
+ {
+  "cn": "紫貂（萨贾恩恩西斯亚种）",
+  "la": "Martes zibellina sajanensis",
+  "parent_en": "Sable",
+  "rank": "亚种"
+ },
+ {
+  "cn": "紫貂（斯卡恩塔里卡亚种）",
+  "la": "Martes zibellina schantarica",
+  "parent_en": "Sable",
+  "rank": "亚种"
+ },
+ {
+  "cn": "紫貂（托姆恩西斯亚种）",
+  "la": "Martes zibellina tomensis",
+  "parent_en": "Sable",
+  "rank": "亚种"
+ },
+ {
+  "cn": "紫貂（图恩古斯恩西斯亚种）",
+  "la": "Martes zibellina tungussensis",
+  "parent_en": "Sable",
+  "rank": "亚种"
+ },
+ {
+  "cn": "紫貂（耶尼塞恩西斯亚种）",
+  "la": "Martes zibellina yeniseensis",
+  "parent_en": "Sable",
+  "rank": "亚种"
+ }
+]

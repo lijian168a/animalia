@@ -1,0 +1,692 @@
+[
+ {
+  "cn": "北猪獾（指名亚种）",
+  "la": "Arctonyx albogularis albogularis",
+  "parent_en": "Northern Hog Badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "北猪獾（莱乌科拉埃穆斯亚种）",
+  "la": "Arctonyx albogularis leucolaemus",
+  "parent_en": "Northern Hog Badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "鼬獾（费雷奥格里塞阿亚种）",
+  "la": "Melogale moschata ferreogrisea",
+  "parent_en": "Chinese Ferret-badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "鼬獾（哈伊纳恩恩西斯亚种）",
+  "la": "Melogale moschata hainanensis",
+  "parent_en": "Chinese Ferret-badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "鼬獾（米尔西亚种）",
+  "la": "Melogale moschata millsi",
+  "parent_en": "Chinese Ferret-badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "鼬獾（指名亚种）",
+  "la": "Melogale moschata moschata",
+  "parent_en": "Chinese Ferret-badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "鼬獾（索雷拉亚种）",
+  "la": "Melogale moschata sorella",
+  "parent_en": "Chinese Ferret-badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "鼬獾（塔克西拉亚种）",
+  "la": "Melogale moschata taxilla",
+  "parent_en": "Chinese Ferret-badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "缅甸鼬獾（拉奥图姆亚种）",
+  "la": "Melogale personata laotum",
+  "parent_en": "Burmese Ferret-badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "缅甸鼬獾（尼帕尔恩西斯亚种）",
+  "la": "Melogale personata nipalensis",
+  "parent_en": "Burmese Ferret-badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "缅甸鼬獾（指名亚种）",
+  "la": "Melogale personata personata",
+  "parent_en": "Burmese Ferret-badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "缅甸鼬獾（皮埃雷伊亚种）",
+  "la": "Melogale personata pierrei",
+  "parent_en": "Burmese Ferret-badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "缅甸鼬獾（托恩基尼阿亚种）",
+  "la": "Melogale personata tonquinia",
+  "parent_en": "Burmese Ferret-badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "爪哇鼬獾（指名亚种）",
+  "la": "Melogale orientalis orientalis",
+  "parent_en": "Javan Ferret-badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "爪哇鼬獾（苏恩达伊卡亚种）",
+  "la": "Melogale orientalis sundaica",
+  "parent_en": "Javan Ferret-badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "越南鼬獾（指名亚种）",
+  "la": "Melogale cucphuongensis cucphuongensis",
+  "parent_en": "Vietnam Ferret-badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "越南鼬獾（古阿杜恩恩西斯亚种）",
+  "la": "Melogale cucphuongensis guadunensis",
+  "parent_en": "Vietnam Ferret-badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "欧亚水獭（指名亚种）",
+  "la": "Lutra lutra lutra",
+  "parent_en": "Eurasian Otter",
+  "rank": "亚种"
+ },
+ {
+  "cn": "斯里兰卡水獭",
+  "la": "Lutra lutra nair",
+  "parent_en": "Eurasian Otter",
+  "rank": "亚种"
+ },
+ {
+  "cn": "欧亚水獭（阿恩古斯蒂弗罗恩斯亚种）",
+  "la": "Lutra lutra angustifrons",
+  "parent_en": "Eurasian Otter",
+  "rank": "亚种"
+ },
+ {
+  "cn": "欧亚水獭（奥罗布鲁内阿亚种）",
+  "la": "Lutra lutra aurobrunnea",
+  "parent_en": "Eurasian Otter",
+  "rank": "亚种"
+ },
+ {
+  "cn": "欧亚水獭（巴拉恩格亚种）",
+  "la": "Lutra lutra barang",
+  "parent_en": "Eurasian Otter",
+  "rank": "亚种"
+ },
+ {
+  "cn": "欧亚水獭（基恩恩西斯亚种）",
+  "la": "Lutra lutra chinensis",
+  "parent_en": "Eurasian Otter",
+  "rank": "亚种"
+ },
+ {
+  "cn": "欧亚水獭（哈伊纳亚种）",
+  "la": "Lutra lutra hainana",
+  "parent_en": "Eurasian Otter",
+  "rank": "亚种"
+ },
+ {
+  "cn": "欧亚水獭（库塔布亚种）",
+  "la": "Lutra lutra kutab",
+  "parent_en": "Eurasian Otter",
+  "rank": "亚种"
+ },
+ {
+  "cn": "欧亚水獭（梅里迪奥纳利斯亚种）",
+  "la": "Lutra lutra meridionalis",
+  "parent_en": "Eurasian Otter",
+  "rank": "亚种"
+ },
+ {
+  "cn": "欧亚水獭（莫恩蒂科卢斯亚种）",
+  "la": "Lutra lutra monticolus",
+  "parent_en": "Eurasian Otter",
+  "rank": "亚种"
+ },
+ {
+  "cn": "欧亚水獭（塞伊斯塔尼卡亚种）",
+  "la": "Lutra lutra seistanica",
+  "parent_en": "Eurasian Otter",
+  "rank": "亚种"
+ },
+ {
+  "cn": "欧亚水獭（沃希特莱伊亚种）",
+  "la": "Lutra lutra whiteleyi",
+  "parent_en": "Eurasian Otter",
+  "rank": "亚种"
+ },
+ {
+  "cn": "江獭（指名亚种）",
+  "la": "Lutra perspicillata perspicillata",
+  "parent_en": "Smooth-coated Otter",
+  "rank": "亚种"
+ },
+ {
+  "cn": "江獭（西恩迪卡亚种）",
+  "la": "Lutra perspicillata sindica",
+  "parent_en": "Smooth-coated Otter",
+  "rank": "亚种"
+ },
+ {
+  "cn": "南非水獭（指名亚种）",
+  "la": "Lutra capensis capensis",
+  "parent_en": "Cape Otter",
+  "rank": "亚种"
+ },
+ {
+  "cn": "南非水獭（希恩德伊亚种）",
+  "la": "Lutra capensis hindei",
+  "parent_en": "Cape Otter",
+  "rank": "亚种"
+ },
+ {
+  "cn": "南非水獭（梅内莱基亚种）",
+  "la": "Lutra capensis meneleki",
+  "parent_en": "Cape Otter",
+  "rank": "亚种"
+ },
+ {
+  "cn": "刚果水獭（指名亚种）",
+  "la": "Lutra congica congica",
+  "parent_en": "Congo Otter",
+  "rank": "亚种"
+ },
+ {
+  "cn": "刚果水獭（米克罗多恩亚种）",
+  "la": "Lutra congica microdon",
+  "parent_en": "Congo Otter",
+  "rank": "亚种"
+ },
+ {
+  "cn": "刚果水獭（菲利普西亚种）",
+  "la": "Lutra congica philippsi",
+  "parent_en": "Congo Otter",
+  "rank": "亚种"
+ },
+ {
+  "cn": "北美水獭（指名亚种）",
+  "la": "Lontra canadensis canadensis",
+  "parent_en": "North American River Otter",
+  "rank": "亚种"
+ },
+ {
+  "cn": "北美水獭（科迪阿克恩西斯亚种）",
+  "la": "Lontra canadensis kodiacensis",
+  "parent_en": "North American River Otter",
+  "rank": "亚种"
+ },
+ {
+  "cn": "北美水獭（拉塔克西纳亚种）",
+  "la": "Lontra canadensis lataxina",
+  "parent_en": "North American River Otter",
+  "rank": "亚种"
+ },
+ {
+  "cn": "北美水獭（米拉亚种）",
+  "la": "Lontra canadensis mira",
+  "parent_en": "North American River Otter",
+  "rank": "亚种"
+ },
+ {
+  "cn": "北美水獭（帕西菲卡亚种）",
+  "la": "Lontra canadensis pacifica",
+  "parent_en": "North American River Otter",
+  "rank": "亚种"
+ },
+ {
+  "cn": "北美水獭（佩里克尔伊兹奥姆埃亚种）",
+  "la": "Lontra canadensis periclyzomae",
+  "parent_en": "North American River Otter",
+  "rank": "亚种"
+ },
+ {
+  "cn": "北美水獭（索诺拉亚种）",
+  "la": "Lontra canadensis sonora",
+  "parent_en": "North American River Otter",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾水獭（埃努德里斯亚种）",
+  "la": "Lontra longicaudis enudris",
+  "parent_en": "Neotropical Otter",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾水獭（指名亚种）",
+  "la": "Lontra longicaudis longicaudis",
+  "parent_en": "Neotropical Otter",
+  "rank": "亚种"
+ },
+ {
+  "cn": "巨獭（指名亚种）",
+  "la": "Pteronura brasiliensis brasiliensis",
+  "parent_en": "Giant Otter",
+  "rank": "亚种"
+ },
+ {
+  "cn": "巨獭（帕拉古阿恩西斯亚种）",
+  "la": "Pteronura brasiliensis paraguaensis",
+  "parent_en": "Giant Otter",
+  "rank": "亚种"
+ },
+ {
+  "cn": "海獭（指名亚种）",
+  "la": "Enhydra lutris lutris",
+  "parent_en": "Sea Otter",
+  "rank": "亚种"
+ },
+ {
+  "cn": "阿拉斯加海獭",
+  "la": "Enhydra lutris kenyoni",
+  "parent_en": "Sea Otter",
+  "rank": "亚种"
+ },
+ {
+  "cn": "加州海獭",
+  "la": "Enhydra lutris nereis",
+  "parent_en": "Sea Otter",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蜜獾（阿布伊斯伊尼卡亚种）",
+  "la": "Mellivora capensis abyssinica",
+  "parent_en": "Honey Badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蜜獾（布埃克内里亚种）",
+  "la": "Mellivora capensis buechneri",
+  "parent_en": "Honey Badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蜜獾（指名亚种）",
+  "la": "Mellivora capensis capensis",
+  "parent_en": "Honey Badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蜜獾（科恩西萨亚种）",
+  "la": "Mellivora capensis concisa",
+  "parent_en": "Honey Badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蜜獾（科托尼亚种）",
+  "la": "Mellivora capensis cottoni",
+  "parent_en": "Honey Badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蜜獾（伊恩迪卡亚种）",
+  "la": "Mellivora capensis indica",
+  "parent_en": "Honey Badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蜜獾（莱乌科诺塔亚种）",
+  "la": "Mellivora capensis leuconota",
+  "parent_en": "Honey Badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蜜獾（马克斯韦利亚种）",
+  "la": "Mellivora capensis maxwelli",
+  "parent_en": "Honey Badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蜜獾（内帕尔恩西斯亚种）",
+  "la": "Mellivora capensis nepalensis",
+  "parent_en": "Honey Badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蜜獾（普米利奥亚种）",
+  "la": "Mellivora capensis pumilio",
+  "parent_en": "Honey Badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蜜獾（西格纳塔亚种）",
+  "la": "Mellivora capensis signata",
+  "parent_en": "Honey Badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蜜獾（维尔索尼亚种）",
+  "la": "Mellivora capensis wilsoni",
+  "parent_en": "Honey Badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲獾（贝尔拉恩迪埃里亚种）",
+  "la": "Taxidea taxus berlandieri",
+  "parent_en": "American Badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲獾（贾克斯奥尼亚种）",
+  "la": "Taxidea taxus jacksoni",
+  "parent_en": "American Badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲獾（杰费尔索恩伊亚种）",
+  "la": "Taxidea taxus jeffersonii",
+  "parent_en": "American Badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲獾（马尔伊尔阿恩迪卡亚种）",
+  "la": "Taxidea taxus marylandica",
+  "parent_en": "American Badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲獾（指名亚种）",
+  "la": "Taxidea taxus taxus",
+  "parent_en": "American Badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "条纹臭鼬（指名亚种）",
+  "la": "Mephitis mephitis mephitis",
+  "parent_en": "Striped Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "加拿大条纹臭鼬",
+  "la": "Mephitis mephitis hudsonica",
+  "parent_en": "Striped Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "墨西哥条纹臭鼬",
+  "la": "Mephitis mephitis nigra",
+  "parent_en": "Striped Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "条纹臭鼬（阿维阿亚种）",
+  "la": "Mephitis mephitis avia",
+  "parent_en": "Striped Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "条纹臭鼬（埃洛恩加塔亚种）",
+  "la": "Mephitis mephitis elongata",
+  "parent_en": "Striped Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "条纹臭鼬（埃斯托尔亚种）",
+  "la": "Mephitis mephitis estor",
+  "parent_en": "Striped Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "条纹臭鼬（霍尔兹恩埃里亚种）",
+  "la": "Mephitis mephitis holzneri",
+  "parent_en": "Striped Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "条纹臭鼬（马乔尔亚种）",
+  "la": "Mephitis mephitis major",
+  "parent_en": "Striped Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "条纹臭鼬（梅索梅拉斯亚种）",
+  "la": "Mephitis mephitis mesomelas",
+  "parent_en": "Striped Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "条纹臭鼬（诺塔亚种）",
+  "la": "Mephitis mephitis notata",
+  "parent_en": "Striped Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "条纹臭鼬（奥西德恩塔利斯亚种）",
+  "la": "Mephitis mephitis occidentalis",
+  "parent_en": "Striped Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "条纹臭鼬（斯皮西格拉达亚种）",
+  "la": "Mephitis mephitis spissigrada",
+  "parent_en": "Striped Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "条纹臭鼬（瓦里阿恩斯亚种）",
+  "la": "Mephitis mephitis varians",
+  "parent_en": "Striped Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "冠臭鼬（埃克西米阿亚种）",
+  "la": "Mephitis macroura eximia",
+  "parent_en": "Hooded Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "冠臭鼬（指名亚种）",
+  "la": "Mephitis macroura macroura",
+  "parent_en": "Hooded Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "冠臭鼬（米莱里亚种）",
+  "la": "Mephitis macroura milleri",
+  "parent_en": "Hooded Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "冠臭鼬（里卡尔德斯奥尼亚种）",
+  "la": "Mephitis macroura richardsoni",
+  "parent_en": "Hooded Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "斑臭鼬（指名亚种）",
+  "la": "Spilogale putorius putorius",
+  "parent_en": "Eastern Spotted Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "斑臭鼬（阿姆巴尔瓦利斯亚种）",
+  "la": "Spilogale putorius ambarvalis",
+  "parent_en": "Eastern Spotted Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "西部斑臭鼬（阿姆菲阿卢斯亚种）",
+  "la": "Spilogale gracilis amphialus",
+  "parent_en": "Western Spotted Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "西部斑臭鼬（指名亚种）",
+  "la": "Spilogale gracilis gracilis",
+  "parent_en": "Western Spotted Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "西部斑臭鼬（拉蒂弗罗恩斯亚种）",
+  "la": "Spilogale gracilis latifrons",
+  "parent_en": "Western Spotted Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "西部斑臭鼬（卢卡萨纳亚种）",
+  "la": "Spilogale gracilis lucasana",
+  "parent_en": "Western Spotted Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "西部斑臭鼬（马尔蒂尔恩西斯亚种）",
+  "la": "Spilogale gracilis martirensis",
+  "parent_en": "Western Spotted Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "西部斑臭鼬（费纳克斯亚种）",
+  "la": "Spilogale gracilis phenax",
+  "parent_en": "Western Spotted Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "侏斑臭鼬（奥斯特拉利斯亚种）",
+  "la": "Spilogale pygmaea australis",
+  "parent_en": "Pygmy Spotted Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "侏斑臭鼬（伊恩特尔梅迪阿亚种）",
+  "la": "Spilogale pygmaea intermedia",
+  "parent_en": "Pygmy Spotted Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "侏斑臭鼬（指名亚种）",
+  "la": "Spilogale pygmaea pygmaea",
+  "parent_en": "Pygmy Spotted Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "南部斑臭鼬（指名亚种）",
+  "la": "Spilogale angustifrons angustifrons",
+  "parent_en": "Southern Spotted Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "南部斑臭鼬（塞莱里斯亚种）",
+  "la": "Spilogale angustifrons celeris",
+  "parent_en": "Southern Spotted Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "南部斑臭鼬（埃拉塔亚种）",
+  "la": "Spilogale angustifrons elata",
+  "parent_en": "Southern Spotted Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "南部斑臭鼬（特罗皮卡利斯亚种）",
+  "la": "Spilogale angustifrons tropicalis",
+  "parent_en": "Southern Spotted Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白背臭鼬（菲吉恩西亚种）",
+  "la": "Conepatus leuconotus figginsi",
+  "parent_en": "White-backed Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白背臭鼬（指名亚种）",
+  "la": "Conepatus leuconotus leuconotus",
+  "parent_en": "White-backed Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白背臭鼬（特尔马莱斯特斯亚种）",
+  "la": "Conepatus leuconotus telmalestes",
+  "parent_en": "White-backed Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "亚马逊臭鼬（科内帕特尔亚种）",
+  "la": "Conepatus semistriatus conepatl",
+  "parent_en": "Striped Hog-nosed Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "亚马逊臭鼬（埃利埃塞里亚种）",
+  "la": "Conepatus semistriatus elieceri",
+  "parent_en": "Striped Hog-nosed Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "亚马逊臭鼬（利纳雷西亚种）",
+  "la": "Conepatus semistriatus linaresi",
+  "parent_en": "Striped Hog-nosed Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "亚马逊臭鼬（奥贾斯特伊亚种）",
+  "la": "Conepatus semistriatus ojastii",
+  "parent_en": "Striped Hog-nosed Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "亚马逊臭鼬（指名亚种）",
+  "la": "Conepatus semistriatus semistriatus",
+  "parent_en": "Striped Hog-nosed Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "亚马逊臭鼬（塔克西努斯亚种）",
+  "la": "Conepatus semistriatus taxinus",
+  "parent_en": "Striped Hog-nosed Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "亚马逊臭鼬（特里库鲁斯亚种）",
+  "la": "Conepatus semistriatus trichurus",
+  "parent_en": "Striped Hog-nosed Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "亚马逊臭鼬（尤卡塔尼库斯亚种）",
+  "la": "Conepatus semistriatus yucatanicus",
+  "parent_en": "Striped Hog-nosed Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "亚马逊臭鼬（佐里诺亚种）",
+  "la": "Conepatus semistriatus zorrino",
+  "parent_en": "Striped Hog-nosed Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "智利臭鼬（布迪尼亚种）",
+  "la": "Conepatus chinga budini",
+  "parent_en": "Molina's Hog-nosed Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "智利臭鼬（卡斯塔内乌斯亚种）",
+  "la": "Conepatus chinga castaneus",
+  "parent_en": "Molina's Hog-nosed Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "智利臭鼬（指名亚种）",
+  "la": "Conepatus chinga chinga",
+  "parent_en": "Molina's Hog-nosed Skunk",
+  "rank": "亚种"
+ }
+]

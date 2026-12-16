@@ -1,0 +1,462 @@
+[
+ {
+  "cn": "马来鼬（莱乌科塞法拉亚种）",
+  "en": "Malaysian Weasel (subspecies leucocephala)"
+ },
+ {
+  "cn": "马来鼬（指名亚种）",
+  "en": "Malaysian Weasel (nominate subspecies)"
+ },
+ {
+  "cn": "香鼬（指名亚种）",
+  "en": "Mountain Weasel (nominate subspecies)"
+ },
+ {
+  "cn": "香鼬（比鲁拉伊亚种）",
+  "en": "Mountain Weasel (subspecies birulai)"
+ },
+ {
+  "cn": "香鼬（拉德伊亚种）",
+  "en": "Mountain Weasel (subspecies raddei)"
+ },
+ {
+  "cn": "香鼬（特莫恩亚种）",
+  "en": "Mountain Weasel (subspecies temon)"
+ },
+ {
+  "cn": "艾鼬（阿德米拉塔亚种）",
+  "en": "Steppe Polecat (subspecies admirata)"
+ },
+ {
+  "cn": "艾鼬（阿穆尔恩西斯亚种）",
+  "en": "Steppe Polecat (subspecies amurensis)"
+ },
+ {
+  "cn": "艾鼬（贝里恩吉埃亚种）",
+  "en": "Steppe Polecat (subspecies beringiae)"
+ },
+ {
+  "cn": "艾鼬（博埃赫姆伊亚种）",
+  "en": "Steppe Polecat (subspecies boehmii)"
+ },
+ {
+  "cn": "艾鼬（指名亚种）",
+  "en": "Steppe Polecat (nominate subspecies)"
+ },
+ {
+  "cn": "艾鼬（胡恩加里卡亚种）",
+  "en": "Steppe Polecat (subspecies hungarica)"
+ },
+ {
+  "cn": "艾鼬（拉尔瓦塔亚种）",
+  "en": "Steppe Polecat (subspecies larvata)"
+ },
+ {
+  "cn": "艾鼬（米克诺伊亚种）",
+  "en": "Steppe Polecat (subspecies michnoi)"
+ },
+ {
+  "cn": "艾鼬（塔拉西卡亚种）",
+  "en": "Steppe Polecat (subspecies talassica)"
+ },
+ {
+  "cn": "海达鼬（塞莱恩达亚种）",
+  "en": "Haida Weasel (subspecies celenda)"
+ },
+ {
+  "cn": "海达鼬（指名亚种）",
+  "en": "Haida Weasel (nominate subspecies)"
+ },
+ {
+  "cn": "海达鼬（塞克卢萨亚种）",
+  "en": "Haida Weasel (subspecies seclusa)"
+ },
+ {
+  "cn": "林鼬（阿恩格利阿亚种）",
+  "en": "European Polecat (subspecies anglia)"
+ },
+ {
+  "cn": "林鼬（奥雷奥拉亚种）",
+  "en": "European Polecat (subspecies aureola)"
+ },
+ {
+  "cn": "林鼬（卡莱多尼埃亚种）",
+  "en": "European Polecat (subspecies caledoniae)"
+ },
+ {
+  "cn": "林鼬（莫斯克恩西斯亚种）",
+  "en": "European Polecat (subspecies mosquensis)"
+ },
+ {
+  "cn": "林鼬（指名亚种）",
+  "en": "European Polecat (nominate subspecies)"
+ },
+ {
+  "cn": "林鼬（罗特斯克伊尔迪亚种）",
+  "en": "European Polecat (subspecies rothschildi)"
+ },
+ {
+  "cn": "理查森鼬（阿拉斯克恩西斯亚种）",
+  "en": "Richardson's Weasel (subspecies alascensis)"
+ },
+ {
+  "cn": "理查森鼬（阿恩古伊恩埃亚种）",
+  "en": "Richardson's Weasel (subspecies anguinae)"
+ },
+ {
+  "cn": "理查森鼬（阿恩古斯蒂德恩斯亚种）",
+  "en": "Richardson's Weasel (subspecies angustidens)"
+ },
+ {
+  "cn": "理查森鼬（巴恩格斯伊亚种）",
+  "en": "Richardson's Weasel (subspecies bangsi)"
+ },
+ {
+  "cn": "理查森鼬（西科格纳恩伊亚种）",
+  "en": "Richardson's Weasel (subspecies cicognanii)"
+ },
+ {
+  "cn": "理查森鼬（法莱恩达亚种）",
+  "en": "Richardson's Weasel (subspecies fallenda)"
+ },
+ {
+  "cn": "理查森鼬（古洛萨亚种）",
+  "en": "Richardson's Weasel (subspecies gulosa)"
+ },
+ {
+  "cn": "理查森鼬（伊尼蒂斯亚种）",
+  "en": "Richardson's Weasel (subspecies initis)"
+ },
+ {
+  "cn": "理查森鼬（伊恩维克塔亚种）",
+  "en": "Richardson's Weasel (subspecies invicta)"
+ },
+ {
+  "cn": "理查森鼬（穆里卡亚种）",
+  "en": "Richardson's Weasel (subspecies murica)"
+ },
+ {
+  "cn": "理查森鼬（奥尔伊姆普伊卡亚种）",
+  "en": "Richardson's Weasel (subspecies olympica)"
+ },
+ {
+  "cn": "理查森鼬（指名亚种）",
+  "en": "Richardson's Weasel (nominate subspecies)"
+ },
+ {
+  "cn": "理查森鼬（塞姆普莱伊亚种）",
+  "en": "Richardson's Weasel (subspecies semplei)"
+ },
+ {
+  "cn": "理查森鼬（斯特雷阿托里亚种）",
+  "en": "Richardson's Weasel (subspecies streatori)"
+ },
+ {
+  "cn": "美洲水貂（指名亚种）",
+  "en": "American Mink (nominate subspecies)"
+ },
+ {
+  "cn": "阿拉斯加水貂",
+  "en": "Alaskan Mink"
+ },
+ {
+  "cn": "墨西哥湾水貂",
+  "en": "Gulf of Mexico Mink"
+ },
+ {
+  "cn": "美洲水貂（埃斯图阿里纳亚种）",
+  "en": "American Mink (subspecies aestuarina)"
+ },
+ {
+  "cn": "美洲水貂（阿尼阿克恩西斯亚种）",
+  "en": "American Mink (subspecies aniakensis)"
+ },
+ {
+  "cn": "美洲水貂（埃内尔古梅诺斯亚种）",
+  "en": "American Mink (subspecies energumenos)"
+ },
+ {
+  "cn": "美洲水貂（埃瓦戈尔亚种）",
+  "en": "American Mink (subspecies evagor)"
+ },
+ {
+  "cn": "美洲水貂（埃韦尔格拉德恩西斯亚种）",
+  "en": "American Mink (subspecies evergladensis)"
+ },
+ {
+  "cn": "美洲水貂（哈利姆内特斯亚种）",
+  "en": "American Mink (subspecies halilimnetes)"
+ },
+ {
+  "cn": "美洲水貂（拉库斯特里斯亚种）",
+  "en": "American Mink (subspecies lacustris)"
+ },
+ {
+  "cn": "美洲水貂（莱蒂费拉亚种）",
+  "en": "American Mink (subspecies letifera)"
+ },
+ {
+  "cn": "美洲水貂（洛沃伊亚种）",
+  "en": "American Mink (subspecies lowii)"
+ },
+ {
+  "cn": "美洲水貂（卢特恩西斯亚种）",
+  "en": "American Mink (subspecies lutensis)"
+ },
+ {
+  "cn": "美洲水貂（梅拉姆佩普拉亚种）",
+  "en": "American Mink (subspecies melampepla)"
+ },
+ {
+  "cn": "美洲水貂（米恩克亚种）",
+  "en": "American Mink (subspecies mink)"
+ },
+ {
+  "cn": "美洲水貂（内索莱斯特斯亚种）",
+  "en": "American Mink (subspecies nesolestes)"
+ },
+ {
+  "cn": "美洲水貂（武尔吉瓦加亚种）",
+  "en": "American Mink (subspecies vulgivaga)"
+ },
+ {
+  "cn": "长尾鼬（阿菲尼斯亚种）",
+  "en": "Long-tailed Weasel (subspecies affinis)"
+ },
+ {
+  "cn": "长尾鼬（阿吉利斯亚种）",
+  "en": "Long-tailed Weasel (subspecies agilis)"
+ },
+ {
+  "cn": "长尾鼬（阿莱尼亚种）",
+  "en": "Long-tailed Weasel (subspecies alleni)"
+ },
+ {
+  "cn": "长尾鼬（阿尔蒂弗罗恩塔利斯亚种）",
+  "en": "Long-tailed Weasel (subspecies altifrontalis)"
+ },
+ {
+  "cn": "长尾鼬（阿里佐恩恩西斯亚种）",
+  "en": "Long-tailed Weasel (subspecies arizonensis)"
+ },
+ {
+  "cn": "长尾鼬（阿尔图里亚种）",
+  "en": "Long-tailed Weasel (subspecies arthuri)"
+ },
+ {
+  "cn": "长尾鼬（奥雷奥韦恩特里斯亚种）",
+  "en": "Long-tailed Weasel (subspecies aureoventris)"
+ },
+ {
+  "cn": "长尾鼬（博利维恩西斯亚种）",
+  "en": "Long-tailed Weasel (subspecies boliviensis)"
+ },
+ {
+  "cn": "长尾鼬（科斯塔里克恩西斯亚种）",
+  "en": "Long-tailed Weasel (subspecies costaricensis)"
+ },
+ {
+  "cn": "长尾鼬（埃费拉亚种）",
+  "en": "Long-tailed Weasel (subspecies effera)"
+ },
+ {
+  "cn": "长尾鼬（指名亚种）",
+  "en": "Long-tailed Weasel (nominate subspecies)"
+ },
+ {
+  "cn": "长尾鼬（戈尔德姆阿尼亚种）",
+  "en": "Long-tailed Weasel (subspecies goldmani)"
+ },
+ {
+  "cn": "长尾鼬（格拉西利斯亚种）",
+  "en": "Long-tailed Weasel (subspecies gracilis)"
+ },
+ {
+  "cn": "长尾鼬（赫莱里亚种）",
+  "en": "Long-tailed Weasel (subspecies helleri)"
+ },
+ {
+  "cn": "长尾鼬（伊恩约恩西斯亚种）",
+  "en": "Long-tailed Weasel (subspecies inyoensis)"
+ },
+ {
+  "cn": "长尾鼬（拉蒂罗斯特拉亚种）",
+  "en": "Long-tailed Weasel (subspecies latirostra)"
+ },
+ {
+  "cn": "长尾鼬（莱乌科帕里阿亚种）",
+  "en": "Long-tailed Weasel (subspecies leucoparia)"
+ },
+ {
+  "cn": "长尾鼬（洛恩吉卡乌达亚种）",
+  "en": "Long-tailed Weasel (subspecies longicauda)"
+ },
+ {
+  "cn": "长尾鼬（马克罗福尼阿亚种）",
+  "en": "Long-tailed Weasel (subspecies macrophonia)"
+ },
+ {
+  "cn": "长尾鼬（穆恩达亚种）",
+  "en": "Long-tailed Weasel (subspecies munda)"
+ },
+ {
+  "cn": "长尾鼬（内奥梅克西卡纳亚种）",
+  "en": "Long-tailed Weasel (subspecies neomexicana)"
+ },
+ {
+  "cn": "长尾鼬（内瓦德恩西斯亚种）",
+  "en": "Long-tailed Weasel (subspecies nevadensis)"
+ },
+ {
+  "cn": "长尾鼬（尼卡拉古埃亚种）",
+  "en": "Long-tailed Weasel (subspecies nicaraguae)"
+ },
+ {
+  "cn": "长尾鼬（尼格里阿乌里斯亚种）",
+  "en": "Long-tailed Weasel (subspecies nigriauris)"
+ },
+ {
+  "cn": "长尾鼬（诺蒂阿亚种）",
+  "en": "Long-tailed Weasel (subspecies notia)"
+ },
+ {
+  "cn": "长尾鼬（诺韦博拉克恩西斯亚种）",
+  "en": "Long-tailed Weasel (subspecies noveboracensis)"
+ },
+ {
+  "cn": "长尾鼬（奥西索尔亚种）",
+  "en": "Long-tailed Weasel (subspecies occisor)"
+ },
+ {
+  "cn": "长尾鼬（奥利瓦塞阿亚种）",
+  "en": "Long-tailed Weasel (subspecies olivacea)"
+ },
+ {
+  "cn": "长尾鼬（奥雷戈恩恩西斯亚种）",
+  "en": "Long-tailed Weasel (subspecies oregonensis)"
+ },
+ {
+  "cn": "长尾鼬（奥里巴苏斯亚种）",
+  "en": "Long-tailed Weasel (subspecies oribasus)"
+ },
+ {
+  "cn": "长尾鼬（帕纳姆恩西斯亚种）",
+  "en": "Long-tailed Weasel (subspecies panamensis)"
+ },
+ {
+  "cn": "长尾鼬（佩尼恩苏尔埃亚种）",
+  "en": "Long-tailed Weasel (subspecies peninsulae)"
+ },
+ {
+  "cn": "长尾鼬（佩罗特埃亚种）",
+  "en": "Long-tailed Weasel (subspecies perotae)"
+ },
+ {
+  "cn": "长尾鼬（普里穆利纳亚种）",
+  "en": "Long-tailed Weasel (subspecies primulina)"
+ },
+ {
+  "cn": "长尾鼬（普尔克拉亚种）",
+  "en": "Long-tailed Weasel (subspecies pulchra)"
+ },
+ {
+  "cn": "长尾鼬（萨图拉塔亚种）",
+  "en": "Long-tailed Weasel (subspecies saturata)"
+ },
+ {
+  "cn": "长尾鼬（斯帕迪克斯亚种）",
+  "en": "Long-tailed Weasel (subspecies spadix)"
+ },
+ {
+  "cn": "长尾鼬（特克斯恩西斯亚种）",
+  "en": "Long-tailed Weasel (subspecies texensis)"
+ },
+ {
+  "cn": "长尾鼬（特罗皮卡利斯亚种）",
+  "en": "Long-tailed Weasel (subspecies tropicalis)"
+ },
+ {
+  "cn": "长尾鼬（瓦斯希恩格特奥尼亚种）",
+  "en": "Long-tailed Weasel (subspecies washingtoni)"
+ },
+ {
+  "cn": "长尾鼬（克萨恩托格恩伊斯亚种）",
+  "en": "Long-tailed Weasel (subspecies xanthogenys)"
+ },
+ {
+  "cn": "非洲鼬（指名亚种）",
+  "en": "Amazon Weasel (nominate subspecies)"
+ },
+ {
+  "cn": "非洲鼬（斯托尔兹姆阿尼亚种）",
+  "en": "Amazon Weasel (subspecies stolzmanni)"
+ },
+ {
+  "cn": "紫貂（指名亚种）",
+  "en": "Sable (nominate subspecies)"
+ },
+ {
+  "cn": "远东紫貂",
+  "en": "Far Eastern Sable"
+ },
+ {
+  "cn": "萨哈林紫貂",
+  "en": "Sakhalin Sable"
+ },
+ {
+  "cn": "紫貂（阿恩加尔恩西斯亚种）",
+  "en": "Sable (subspecies angarensis)"
+ },
+ {
+  "cn": "紫貂（阿尔塞恩杰维亚种）",
+  "en": "Sable (subspecies arsenjevi)"
+ },
+ {
+  "cn": "紫貂（阿韦里尼亚种）",
+  "en": "Sable (subspecies averini)"
+ },
+ {
+  "cn": "紫貂（布拉克尤拉亚种）",
+  "en": "Sable (subspecies brachyura)"
+ },
+ {
+  "cn": "紫貂（卡姆特斯克阿达利卡亚种）",
+  "en": "Sable (subspecies camtschadalica)"
+ },
+ {
+  "cn": "紫貂（伊利姆皮恩西斯亚种）",
+  "en": "Sable (subspecies ilimpiensis)"
+ },
+ {
+  "cn": "紫貂（贾库特恩西斯亚种）",
+  "en": "Sable (subspecies jakutensis)"
+ },
+ {
+  "cn": "紫貂（利恩科乌恩西斯亚种）",
+  "en": "Sable (subspecies linkouensis)"
+ },
+ {
+  "cn": "紫貂（奥布斯克乌拉亚种）",
+  "en": "Sable (subspecies obscura)"
+ },
+ {
+  "cn": "紫貂（萨贾恩恩西斯亚种）",
+  "en": "Sable (subspecies sajanensis)"
+ },
+ {
+  "cn": "紫貂（斯卡恩塔里卡亚种）",
+  "en": "Sable (subspecies schantarica)"
+ },
+ {
+  "cn": "紫貂（托姆恩西斯亚种）",
+  "en": "Sable (subspecies tomensis)"
+ },
+ {
+  "cn": "紫貂（图恩古斯恩西斯亚种）",
+  "en": "Sable (subspecies tungussensis)"
+ },
+ {
+  "cn": "紫貂（耶尼塞恩西斯亚种）",
+  "en": "Sable (subspecies yeniseensis)"
+ }
+]

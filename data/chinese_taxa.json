@@ -1,0 +1,5645 @@
+{
+ "source": "GBIF + 中国兽类名录2024 + 百图目录 + 人工补充常用科/属（待核）",
+ "families": {
+  "Hippopotamidae": "河马科",
+  "Balaenopteridae": "须鲸科",
+  "Monodontidae": "一角鲸科",
+  "Phocoenidae": "鼠海豚科",
+  "Iniidae": "亚马孙河豚科",
+  "Kogiidae": "小抹香鲸科",
+  "Physeteridae": "抹香鲸科",
+  "Platanistidae": "恒河豚科",
+  "Bovidae": "牛科",
+  "Moschidae": "麝科",
+  "Cervidae": "鹿科",
+  "Giraffidae": "长颈鹿科",
+  "Antilocapridae": "叉角羚科",
+  "Tragulidae": "鼷鹿科",
+  "Suidae": "猪科",
+  "Tayassuidae": "西貒科",
+  "Camelidae": "骆驼科",
+  "Ailuridae": "小熊猫科",
+  "Mephitidae": "臭鼬科",
+  "Mustelidae": "鼬科",
+  "Procyonidae": "浣熊科",
+  "Odobenidae": "海象科",
+  "Otariidae": "海狮科",
+  "Ursidae": "熊科",
+  "Canidae": "犬科",
+  "Felidae": "猫科",
+  "Prionodontidae": "林狸科",
+  "Eupleridae": "食蚁狸科",
+  "Hyaenidae": "鬣狗科",
+  "Viverridae": "灵猫科",
+  "Nandiniidae": "双斑狸科",
+  "Emballonuridae": "鞘尾蝠科",
+  "Vespertilionidae": "蝙蝠科",
+  "Pteropodidae": "狐蝠科",
+  "Hipposideridae": "蹄蝠科",
+  "Rhinolophidae": "菊头蝠科",
+  "Dasypodidae": "犰狳科",
+  "Dasyuridae": "袋鼬科",
+  "Cynocephalidae": "鼯猴科",
+  "Petauridae": "袋鼯科",
+  "Phascolarctidae": "树袋熊科",
+  "Soricidae": "鼩鼱科",
+  "Talpidae": "鼹科",
+  "Solenodontidae": "沟齿猥科",
+  "Leporidae": "兔科",
+  "Ochotonidae": "鼠兔科",
+  "Ornithorhynchidae": "鸭嘴兽科",
+  "Peramelidae": "袋狸科",
+  "Rhinocerotidae": "犀牛科",
+  "Tapiridae": "貘科",
+  "Equidae": "马科",
+  "Manidae": "鲮鲤科",
+  "Bradypodidae": "树懒科",
+  "Cyclopedidae": "侏食蚁兽科",
+  "Myrmecophagidae": "食蚁兽科",
+  "Cercopithecidae": "猴科",
+  "Hominidae": "人科",
+  "Hylobatidae": "长臂猿科",
+  "Aotidae": "夜猴科",
+  "Atelidae": "蜘蛛猴科",
+  "Callitrichidae": "狨科",
+  "Cebidae": "卷尾猴科",
+  "Pitheciidae": "僧面猴科",
+  "Tarsiidae": "眼镜猴科",
+  "Daubentoniidae": "指猴科",
+  "Cheirogaleidae": "鼠狐猴科",
+  "Indriidae": "大狐猴科",
+  "Lemuridae": "狐猴科",
+  "Lepilemuridae": "鼬狐猴科",
+  "Galagidae": "婴猴科",
+  "Lorisidae": "懒猴科",
+  "Gomphotheriidae": "嵌齿象科",
+  "Ctenodactylidae": "梳趾鼠科",
+  "Diatomyidae": "硅藻鼠科",
+  "Caviidae": "豚鼠科",
+  "Cuniculidae": "兔豚鼠科",
+  "Dasyproctidae": "刺豚鼠科",
+  "Chinchillidae": "毛丝鼠科",
+  "Dinomyidae": "花背豚鼠科",
+  "Erethizontidae": "美洲豪猪科",
+  "Abrocomidae": "华毛鼠科",
+  "Ctenomyidae": "栉鼠科",
+  "Echimyidae": "棘鼠科",
+  "Octodontidae": "八齿鼠科",
+  "Hystricidae": "豪猪科",
+  "Bathyergidae": "滨鼠科",
+  "Petromuridae": "岩鼠科",
+  "Thryonomyidae": "蔗鼠科",
+  "Aplodontiidae": "山河狸科",
+  "Gliridae": "睡鼠科",
+  "Anomaluridae": "鳞尾松鼠科",
+  "Pedetidae": "跳兔科",
+  "Castoridae": "河狸科",
+  "Geomyidae": "衣囊鼠科",
+  "Heteromyidae": "衣囊鼠科",
+  "Dipodidae": "跳鼠科",
+  "Nesomyidae": "马岛鼠科",
+  "Platacanthomyidae": "刺山鼠科",
+  "Cricetidae": "仓鼠科",
+  "Calomyscidae": "丽仓鼠科",
+  "Spalacidae": "鼹型鼠科",
+  "Muridae": "鼠科",
+  "Herpestidae": "獴科",
+  "Phocidae": "海豹科",
+  "Deinotheriidae": "恐象科",
+  "Elephantidae": "象科",
+  "Stegodontidae": "剑齿象科",
+  "Mammutidae": "轭齿象科",
+  "Balaenidae": "露脊鲸科",
+  "Delphinidae": "海豚科",
+  "Macropodidae": "袋鼠科",
+  "Erinaceidae": "猬科",
+  "Tachyglossidae": "针鼹科",
+  "Sciuridae": "松鼠科",
+  "Didelphidae": "负鼠科",
+  "Vombatidae": "袋熊科",
+  "Phalangeridae": "袋貂科",
+  "Dugongidae": "儒艮科",
+  "Trichechidae": "海牛科",
+  "Procaviidae": "蹄兔科",
+  "Macroscelididae": "象鼩科",
+  "Orycteropodidae": "土豚科",
+  "Ziphiidae": "喙鲸科",
+  "Phyllostomidae": "叶口蝠科",
+  "Molossidae": "犬吻蝠科",
+  "Tupaiidae": "树鼩科",
+  "Sicistidae": "蹶鼠科",
+  "Zapodidae": "林跳鼠科",
+  "Megadermatidae": "假吸血蝠科",
+  "Miniopteridae": "长翼蝠科",
+  "Eschrichtiidae": "灰鲸科",
+  "Lipotidae": "白鱀豚科",
+  "Microbiotheriidae": "智鲁负鼠科",
+  "Notoryctidae": "袋鼹科",
+  "Myrmecobiidae": "袋食蚁兽科",
+  "Thylacomyidae": "兔耳袋狸科",
+  "Thylacinidae": "袋狼科",
+  "Burramyidae": "侏袋貂科",
+  "Potoroidae": "鼠袋鼠科",
+  "Hypsiprymnodontidae": "麝袋鼠科",
+  "Pseudocheiridae": "环尾袋貂科",
+  "Tarsipedidae": "长吻袋貂科",
+  "Ptilocercidae": "笔尾树鼩科",
+  "Chrysochloridae": "金毛鼹科",
+  "Tenrecidae": "马岛猬科",
+  "Potamogalidae": "獭鼩科",
+  "Choloepodidae": "二趾树懒科",
+  "Cetotheriidae": "新须鲸科",
+  "Pontoporiidae": "拉河豚科",
+  "Craseonycteridae": "凹脸蝠科",
+  "Furipteridae": "烟蝠科",
+  "Mystacinidae": "短尾蝠科",
+  "Myzopodidae": "吸足蝠科",
+  "Natalidae": "长腿蝠科",
+  "Noctilionidae": "兔唇蝠科",
+  "Nycteridae": "夜凹脸蝠科",
+  "Rhinopomatidae": "鼠尾蝠科",
+  "Thyropteridae": "盘翼蝠科",
+  "Mormoopidae": "髯蝠科",
+  "Rhinonycteridae": "三叉叶鼻蝠科",
+  "Heterocephalidae": "裸鼢鼠科",
+  "Nesophontidae": "岛鼩科",
+  "Archaeolemuridae": "古狐猴科",
+  "Megaladapidae": "巨狐猴科",
+  "Palaeopropithecidae": "古大狐猴科",
+  "Cistugidae": "绒毛蝠科",
+  "Chlamyphoridae": "倭犰狳科",
+  "Acrobatidae": "羽尾袋鼯科",
+  "Caenolestidae": "鼩负鼠科",
+  "Chaeropodidae": "豚足袋狸科",
+  "Sminthidae": "蹶鼠科",
+  "Zenkerellidae": "鳞尾松鼠科"
+ },
+ "genera": {
+  "Balaena": "露脊鲸属",
+  "Eubalaena": "露脊鲸属",
+  "Lagenodelphis": "弗海豚属",
+  "Delphinus": "真海豚属",
+  "Hippopotamus": "河马属",
+  "Sousa": "白海豚属",
+  "Caperea": "小露脊鲸属",
+  "Sotalia": "侏儒白海豚属",
+  "Eschrichtius": "灰鲸属",
+  "Globicephala": "领航鲸属",
+  "Megaptera": "大翅鲸属",
+  "Grampus": "灰海豚属",
+  "Steno": "糙齿海豚属",
+  "Neophocaena": "江豚属",
+  "Tursiops": "瓶鼻海豚属",
+  "Pseudorca": "伪虎鲸属",
+  "Orcinus": "虎鲸属",
+  "Orcaella": "短鳍海豚属",
+  "Cephalorhynchus": "喙头海豚属",
+  "Delphinapterus": "白鲸属",
+  "Kogia": "小抹香鲸属",
+  "Lipotes": "白鱀豚属",
+  "Phocoena": "鼠海豚属",
+  "Lissodelphis": "露脊海豚属",
+  "Physeter": "抹香鲸属",
+  "Aepyceros": "高角羚属",
+  "Mesoplodon": "中喙鲸属",
+  "Ammodorcas": "沙羚属",
+  "Indopacetus": "印太喙鲸属",
+  "Beatragus": "亨氏牛羚属",
+  "Antilope": "真羚属",
+  "Ziphius": "喙鲸属",
+  "Eudorcas": "美羚属",
+  "Nanger": "苍羚属",
+  "Damaliscus": "转角牛羚属",
+  "Ourebia": "侏羚属",
+  "Litocranius": "长颈羚属",
+  "Ammotragus": "髯羊属",
+  "Connochaetes": "牛羚属",
+  "Arabitragus": "阿拉伯塔尔羊属",
+  "Madoqua": "犬羚属",
+  "Raphicerus": "小岩羚属",
+  "Capra": "羊属",
+  "Dorcatragus": "贝拉羚属",
+  "Nilgiritragus": "尼尔吉里塔尔羊属",
+  "Oreamnos": "雪羊属",
+  "Antidorcas": "跳羚属",
+  "Capricornis": "鬣羚属",
+  "Budorcas": "扭角羚属",
+  "Pseudois": "岩羊属",
+  "Procapra": "原羚属",
+  "Hemitragus": "塔尔羊属",
+  "Naemorhedus": "斑羚属",
+  "Sylvicapra": "普通小羚羊属",
+  "Boselaphus": "蓝牛羚属",
+  "Ovis": "盘羊属",
+  "Hippotragus": "马羚属",
+  "Oreotragus": "山羚属",
+  "Redunca": "苇羚属",
+  "Neotragus": "岛羚属",
+  "Bubalus": "水牛属",
+  "Moschus": "麝属",
+  "Syncerus": "非洲水牛属",
+  "Tragelaphus": "薮羚属",
+  "Pseudoryx": "中南大羚属",
+  "Hippocamelus": "马驼鹿属",
+  "Hydropotes": "獐属",
+  "Odocoileus": "空齿鹿属",
+  "Ozotoceros": "草原鹿属",
+  "Alces": "驼鹿属",
+  "Bos": "野牛属",
+  "Elaphurus": "麋鹿属",
+  "Pudu": "普度鹿属",
+  "Dama": "黇鹿属",
+  "Muntiacus": "麂属",
+  "Elaphodus": "毛冠鹿属",
+  "Rucervus": "泽鹿属",
+  "Cervus": "鹿属",
+  "Okapia": "㺢㹢狓属",
+  "Conepatus": "白背臭鼬属",
+  "Ailurus": "小熊猫属",
+  "Eira": "狐鼬属",
+  "Mydaus": "臭獾属",
+  "Spilogale": "斑臭鼬属",
+  "Porcula": "姬猪属",
+  "Martes": "貂属",
+  "Mephitis": "臭鼬属",
+  "Galictis": "南美鼬属",
+  "Pteronura": "巨獭属",
+  "Hydrictis": "斑颈水獭属",
+  "Taxidea": "美洲獾属",
+  "Lontra": "美洲獭属",
+  "Melogale": "鼬獾属",
+  "Arctonyx": "猪獾属",
+  "Lutra": "水獭属",
+  "Ictonyx": "条纹鼬属",
+  "Potos": "蜜熊属",
+  "Nasua": "长鼻浣熊属",
+  "Neogale": "美洲水貂属",
+  "Bassaricyon": "犬浣熊属",
+  "Bassariscus": "环尾浣熊属",
+  "Mellivora": "蜜獾属",
+  "Procyon": "浣熊属",
+  "Erignathus": "髯海豹属",
+  "Halichoerus": "灰海豹属",
+  "Phoca": "海豹属",
+  "Helarctos": "马来熊属",
+  "Melursus": "懒熊属",
+  "Ailuropoda": "大熊猫属",
+  "Ursus": "熊属",
+  "Atelocynus": "短耳犬属",
+  "Chrysocyon": "鬃狼属",
+  "Canis": "犬属",
+  "Speothos": "丛林犬属",
+  "Urocyon": "灰狐属",
+  "Lupulella": "黑背胡狼属",
+  "Vulpes": "狐属",
+  "Cuon": "豺属",
+  "Tremarctos": "眼镜熊属",
+  "Otocyon": "大耳狐属",
+  "Cerdocyon": "食蟹狐属",
+  "Lycalopex": "南美狐属",
+  "Nyctereutes": "貉属",
+  "Catopuma": "金猫属",
+  "Felis": "猫属",
+  "Caracal": "狞猫属",
+  "Pardofelis": "云猫属",
+  "Leopardus": "虎猫属",
+  "Neofelis": "云豹属",
+  "Leptailurus": "薮猫属",
+  "Prionailurus": "豹猫属",
+  "Lynx": "猞猁属",
+  "Atilax": "沼泽獴属",
+  "Bdeogale": "黑脚獴属",
+  "Cynictis": "蒙哥属",
+  "Dologale": "戴氏獴属",
+  "Paracynictis": "塞尔氏獴属",
+  "Ichneumia": "白尾獴属",
+  "Rhynchogale": "姆氏獴属",
+  "Liberiictis": "利比里亚獴属",
+  "Helogale": "侏獴属",
+  "Suricata": "狐獴属",
+  "Crossarchus": "长鼻獴属",
+  "Arctogalidia": "小齿狸属",
+  "Arctictis": "熊狸属",
+  "Viverricula": "小灵猫属",
+  "Paguma": "花面狸属",
+  "Paradoxurus": "椰子狸属",
+  "Civettictis": "非洲灵猫属",
+  "Herpailurus": "细腰猫属",
+  "Emballonura": "鞘尾蝠属",
+  "Viverra": "大灵猫属",
+  "Miniopterus": "长翼蝠属",
+  "Myotis": "鼠耳福属",
+  "Kerivoula": "彩蝠属",
+  "Eptesicus": "棕蝠属",
+  "Murina": "管鼻蝠属",
+  "Nyctalus": "山蝠属",
+  "Barbastella": "宽耳蝠属",
+  "Rousettus": "果蝠属",
+  "Rhinolophus": "菊头蝠属",
+  "Myoictis": "纹袋鼬属",
+  "Dasypus": "犰狳属",
+  "Sarcophilus": "袋獾属",
+  "Dasyurus": "袋鼬属",
+  "Antechinus": "宽足袋鼩属",
+  "Phascogale": "帚尾袋鼩属",
+  "Galeopterus": "斑鼯猴属",
+  "Petrogale": "岩袋鼠属",
+  "Lagostrophus": "纹兔袋鼠属",
+  "Osphranter": "毛袋鼠属",
+  "Dactylopsila": "纹袋貂属",
+  "Petaurus": "袋鼯属",
+  "Strigocuscus": "条纹袋貂属",
+  "Phascolarctos": "树袋熊属",
+  "Atelerix": "非洲猬属",
+  "Hemiechinus": "大耳猬属",
+  "Mesechinus": "林猬属",
+  "Crocidura": "麝鼩属",
+  "Hylomys": "毛猬属",
+  "Paraechinus": "沙漠猬属",
+  "Echinosorex": "鼩猬属",
+  "Suncus": "臭鼩属",
+  "Neomys": "水鼩鼱属",
+  "Sorex": "鼩鼱属",
+  "Desmana": "俄罗斯麝鼹属",
+  "Blarina": "北美短尾鼩鼱属",
+  "Mogera": "缺齿鼹属",
+  "Bunolagus": "山兔属",
+  "Solenodon": "沟齿鼩属",
+  "Pentalagus": "琉球兔属",
+  "Oryctolagus": "穴兔属",
+  "Lepus": "兔属",
+  "Romerolagus": "火山兔属",
+  "Sylvilagus": "棉尾兔属",
+  "Poelagus": "中非兔属",
+  "Zaglossus": "原针鼹属",
+  "Ochotona": "鼠兔属",
+  "Pronolagus": "红兔属",
+  "Dromiciops": "南𪕨属",
+  "Isoodon": "短鼻袋狸属",
+  "Rhinoceros": "犀牛属",
+  "Echymipera": "刺袋狸属",
+  "Ceratotherium": "白犀属",
+  "Equus": "马属",
+  "Tamandua": "小食蚁兽属",
+  "Smutsia": "地穿山甲属",
+  "Cyclopes": "侏食蚁兽属",
+  "Phataginus": "长尾穿山甲属",
+  "Chlorocebus": "绿猴属",
+  "Lophocebus": "冠白眉猴属",
+  "Bradypus": "树懒属",
+  "Cercocebus": "白眉猴属",
+  "Rhinopithecus": "仰鼻猴属",
+  "Simias": "猪尾叶猴属",
+  "Pygathrix": "白臀叶猴属",
+  "Nasalis": "长鼻猴属",
+  "Trachypithecus": "乌叶猴属",
+  "Tapirus": "貘属",
+  "Procolobus": "橄榄疣猴属",
+  "Nomascus": "冠长臂猿属",
+  "Symphalangus": "合趾猿属",
+  "Homo": "人属",
+  "Brachyteles": "绒毛蜘蛛猴属",
+  "Lagothrix": "绒毛猴属",
+  "Semnopithecus": "长尾叶猴属",
+  "Alouatta": "吼猴属",
+  "Hoolock": "白眉长臂猿属",
+  "Callimico": "节尾狨属",
+  "Ateles": "蜘蛛猴属",
+  "Cebuella": "倭狨属",
+  "Mico": "小狨属",
+  "Leontopithecus": "金狮狨属",
+  "Hylobates": "长臂猿属",
+  "Callithrix": "狨属",
+  "Saguinus": "柽柳猴属",
+  "Cebus": "卷尾猴属",
+  "Pithecia": "僧面猴属",
+  "Cacajao": "秃猴属",
+  "Plecturocebus": "伶猴属",
+  "Chiropotes": "丛尾猴属",
+  "Cheirogaleus": "鼠狐猴属",
+  "Callicebus": "大西洋伶猴属",
+  "Euoticus": "针爪婴猴属",
+  "Otolemur": "大婴猴属",
+  "Lepilemur": "鼬狐猴属",
+  "Loris": "懒猴属",
+  "Galago": "婴猴属",
+  "Mammuthus": "猛犸象属",
+  "Perodicticus": "树熊猴属",
+  "Sinomastodon": "中华乳齿象属",
+  "Platybelodon": "铲齿象属",
+  "Anancus": "互棱齿象属",
+  "Choerolophodon": "豕脊齿象属",
+  "Gomphotherium": "嵌齿象属",
+  "Dasyprocta": "刺豚鼠属",
+  "Kerodon": "岩豚鼠属",
+  "Cuniculus": "无尾刺豚鼠属",
+  "Trichys": "长尾豪猪属",
+  "Thryonomys": "蔗鼠属",
+  "Dryomys": "林睡鼠属",
+  "Muscardinus": "榛睡鼠属",
+  "Glis": "睡鼠属",
+  "Eliomys": "园睡鼠属",
+  "Funambulus": "棕榈松鼠属",
+  "Dremomys": "长吻松鼠属",
+  "Eoglaucomys": "克什米尔飞鼠属",
+  "Sundasciurus": "马尾松鼠属",
+  "Callosciurus": "丽松鼠属",
+  "Ratufa": "巨松鼠属",
+  "Lariscus": "线松鼠属",
+  "Iomys": "喜鸣飞鼠属",
+  "Hylopetes": "箭尾飞鼠属",
+  "Petinomys": "低泡飞鼠属",
+  "Petaurillus": "小飞鼠属",
+  "Eupetaurus": "绒毛鼯鼠属",
+  "Aeromys": "黑飞鼠属",
+  "Belomys": "毛耳飞鼠属",
+  "Glaucomys": "美洲飞鼠属",
+  "Trogopterus": "复齿鼯鼠属",
+  "Pteromyscus": "烟青飞鼠属",
+  "Pteromys": "飞鼠属",
+  "Microsciurus": "倭松鼠属",
+  "Biswamoyopterus": "比氏鼯鼠属",
+  "Rheithrosciurus": "溪松鼠属",
+  "Sciurillus": "南美松鼠属",
+  "Marmota": "旱獭属",
+  "Ammospermophilus": "羚松鼠属",
+  "Syntheosciurus": "山松鼠属",
+  "Xerospermophilus": "旱地黄鼠属",
+  "Spermophilus": "黄鼠属",
+  "Tamias": "花鼠属",
+  "Tamiasciurus": "美洲红松鼠属",
+  "Microtus": "田鼠属",
+  "Eolagurus": "东方兔尾鼠属",
+  "Ondatra": "麝鼠属",
+  "Cricetus": "原仓鼠属",
+  "Mesocricetus": "中仓鼠属",
+  "Phodopus": "毛足鼠属",
+  "Bandicota": "板齿鼠属",
+  "Niviventer": "白腹鼠属",
+  "Rhizomys": "竹鼠属",
+  "Panthera": "豹属",
+  "Acinonyx": "猎豹属",
+  "Puma": "美洲金猫属",
+  "Otocolobus": "兔狲属",
+  "Paramachairodus": "副剑齿虎属",
+  "Megantereon": "巨颏虎属",
+  "Smilodon": "刃齿虎属",
+  "Xenosmilus": "异剑齿虎属",
+  "Machairodus": "剑齿虎属",
+  "Amphimachairodus": "近剑齿虎属",
+  "Homotherium": "似剑齿虎属",
+  "Dinofelis": "恐猫属",
+  "Metailurus": "后猫属",
+  "Miomachairodus": "中新剑齿虎属",
+  "Hyaena": "条纹鬣狗属",
+  "Crocuta": "斑鬣狗属",
+  "Parahyaena": "棕鬣狗属",
+  "Chasmaporthetes": "豹鬣狗属",
+  "Pachycrocuta": "巨鬣狗属",
+  "Dinocrocuta": "恐鬣狗属",
+  "Ictitherium": "中鬣狗属",
+  "Proteles": "土狼属",
+  "Genetta": "獛属",
+  "Poiana": "林灵猫属",
+  "Macrogalidia": "苏拉威西麝猫属",
+  "Hemigalus": "缟灵猫属",
+  "Chrotogale": "带狸属",
+  "Diplogale": "石纹灵猫属",
+  "Cynogale": "獭灵猫属",
+  "Urva": "獴属",
+  "Herpestes": "獴属",
+  "Mungos": "环颈獴属",
+  "Xenogale": "长吻獴属",
+  "Prionodon": "林狸属",
+  "Nandinia": "双斑狸属",
+  "Cryptoprocta": "马岛獴属",
+  "Fossa": "马岛灵猫属",
+  "Eupleres": "小齿獴属",
+  "Galidia": "环尾獴属",
+  "Galidictis": "纹獴属",
+  "Mungotictis": "窄纹獴属",
+  "Salanoia": "褐尾獴属",
+  "Lycaon": "非洲野犬属",
+  "Aenocyon": "恐狼属",
+  "Dusicyon": "福克兰狼属",
+  "Hesperocyon": "黄昏犬属",
+  "Prohesperocyon": "原黄昏犬属",
+  "Mesocyon": "中犬属",
+  "Enhydrocyon": "强犬属",
+  "Osbornodon": "奥斯本犬属",
+  "Paraenhydrocyon": "副强犬属",
+  "Borophagus": "噬骨犬属",
+  "Epicyon": "上犬属",
+  "Aelurodon": "猫犬属",
+  "Tomarctus": "汤氏犬属",
+  "Archaeocyon": "始犬属",
+  "Indarctos": "印度熊属",
+  "Agriotherium": "郊熊属",
+  "Arctodus": "短面熊属",
+  "Arctotherium": "南美短面熊属",
+  "Mustela": "鼬属",
+  "Pekania": "渔貂属",
+  "Gulo": "貂熊属",
+  "Poecilictis": "非洲鼬属",
+  "Poecilogale": "白颈鼬属",
+  "Vormela": "虎鼬属",
+  "Lyncodon": "巴塔哥尼亚鼬属",
+  "Meles": "狗獾属",
+  "Aonyx": "小爪水獭属",
+  "Enhydra": "海獭属",
+  "Nasuella": "山浣熊属",
+  "Eumetopias": "海狮属",
+  "Zalophus": "加州海狮属",
+  "Otaria": "南美海狮属",
+  "Neophoca": "新海狮属",
+  "Phocarctos": "新西兰海狮属",
+  "Callorhinus": "海狗属",
+  "Arctocephalus": "毛皮海狮属",
+  "Odobenus": "海象属",
+  "Pusa": "小头海豹属",
+  "Cystophora": "冠海豹属",
+  "Pagophilus": "格陵兰海豹属",
+  "Histriophoca": "带纹海豹属",
+  "Mirounga": "象海豹属",
+  "Hydrurga": "豹海豹属",
+  "Leptonychotes": "威德尔海豹属",
+  "Ommatophoca": "罗斯海豹属",
+  "Lobodon": "食蟹海豹属",
+  "Monachus": "僧海豹属",
+  "Neomonachus": "新僧海豹属",
+  "Deinotherium": "恐象属",
+  "Prodeinotherium": "原恐象属",
+  "Palaeoloxodon": "古菱齿象属",
+  "Elephas": "象属",
+  "Loxodonta": "非洲象属",
+  "Stegolophodon": "脊棱齿象属",
+  "Stegodon": "剑齿象属",
+  "Protanancus": "原互棱齿象属",
+  "Aphanobelodon": "隐齿铲齿象属",
+  "Tetralophodon": "四棱齿象属",
+  "Zygolophodon": "轭齿象属",
+  "Mammut": "短颌轭齿象属",
+  "Carlito": "菲律宾眼镜猴属",
+  "Cephalopachus": "西部眼镜猴属",
+  "Tarsius": "眼镜猴属",
+  "Aotus": "夜猴属",
+  "Sapajus": "悬尾猴属",
+  "Saimiri": "松鼠猴属",
+  "Allenopithecus": "艾伦沼泽猴属",
+  "Allochrocebus": "陆栖长尾猴属",
+  "Cercopithecus": "长尾猴属",
+  "Erythrocebus": "赤猴属",
+  "Miopithecus": "小长尾猴属",
+  "Macaca": "猕猴属",
+  "Mandrillus": "山魈属",
+  "Papio": "狒狒属",
+  "Rungwecebus": "高地白眉猴属",
+  "Theropithecus": "狮尾狒属",
+  "Colobus": "疣猴属",
+  "Piliocolobus": "红疣猴属",
+  "Presbytis": "叶猴属",
+  "Gorilla": "大猩猩属",
+  "Pan": "黑猩猩属",
+  "Pongo": "猩猩属",
+  "Cheracebus": "黑伶猴属",
+  "Eulemur": "美狐猴属",
+  "Hapalemur": "竹狐猴属",
+  "Lemur": "狐猴属",
+  "Prolemur": "大竹狐猴属",
+  "Varecia": "领狐猴属",
+  "Arctocebus": "金熊猴属",
+  "Nycticebus": "懒猴属",
+  "Xanthonycticebus": "倭蜂猴属",
+  "Avahi": "毛狐猴属",
+  "Indri": "大狐猴属",
+  "Propithecus": "冕狐猴属",
+  "Allocebus": "毛耳鼠狐猴属",
+  "Microcebus": "小鼠狐猴属",
+  "Mirza": "巨鼠狐猴属",
+  "Phaner": "叉尾鼠狐猴属",
+  "Daubentonia": "指猴属",
+  "Galagoides": "矮婴猴属",
+  "Paragalago": "副婴猴属",
+  "Sciurocheirus": "松鼠婴猴属",
+  "Cavia": "豚鼠属",
+  "Hydrochoerus": "水豚属",
+  "Rattus": "家鼠属",
+  "Mus": "小家鼠属",
+  "Apodemus": "姬鼠属",
+  "Micromys": "巢鼠属",
+  "Castor": "河狸属",
+  "Hystrix": "豪猪属",
+  "Erethizon": "美洲豪猪属",
+  "Sciurus": "松鼠属",
+  "Cynomys": "草原犬鼠属",
+  "Jaculus": "跳鼠属",
+  "Allactaga": "五趾跳鼠属",
+  "Dipus": "三趾跳鼠属",
+  "Rhombomys": "大沙鼠属",
+  "Meriones": "沙鼠属",
+  "Gerbillus": "小沙鼠属",
+  "Peromyscus": "鹿鼠属",
+  "Sigmodon": "棉鼠属",
+  "Lemmus": "旅鼠属",
+  "Dicrostonyx": "环颈旅鼠属",
+  "Myopus": "林旅鼠属",
+  "Arvicola": "水䶄属",
+  "Chinchilla": "毛丝鼠属",
+  "Pteropus": "狐蝠属",
+  "Hipposideros": "蹄蝠属",
+  "Pipistrellus": "伏翼属",
+  "Vespertilio": "蝙蝠属",
+  "Tadarida": "犬吻蝠属",
+  "Desmodus": "吸血蝠属",
+  "Phyllostomus": "叶口蝠属",
+  "Sus": "猪属",
+  "Bison": "野牛属",
+  "Rangifer": "驯鹿属",
+  "Giraffa": "长颈鹿属",
+  "Camelus": "骆驼属",
+  "Lama": "羊驼属",
+  "Vicugna": "小羊驼属",
+  "Tragulus": "鼷鹿属",
+  "Erinaceus": "刺猬属",
+  "Talpa": "鼹属",
+  "Macropus": "大袋鼠属",
+  "Vombatus": "袋熊属",
+  "Phalanger": "袋貂属",
+  "Trichosurus": "帚尾袋貂属",
+  "Pseudocheirus": "环尾袋貂属",
+  "Dugong": "儒艮属",
+  "Tupaia": "树鼩属",
+  "Sicista": "蹶鼠属",
+  "Eozapus": "林跳鼠属",
+  "Orientallactaga": "东方五趾跳鼠属",
+  "Pygeretmus": "肥尾跳鼠属",
+  "Scarturus": "小五趾跳鼠属",
+  "Cardiocranius": "五趾心颅跳鼠属",
+  "Salpingotus": "三趾心颅跳鼠属",
+  "Chimaerodipus": "奇美跳鼠属",
+  "Stylodipus": "羽尾跳鼠属",
+  "Euchoreutes": "长耳跳鼠属",
+  "Typhlomys": "猪尾鼠属",
+  "Eospalax": "凸颅鼢鼠属",
+  "Myospalax": "平颅鼢鼠属",
+  "Cannomys": "小竹鼠属",
+  "Brachiones": "短耳沙鼠属",
+  "Berylmys": "大鼠属",
+  "Chiromyscus": "中南树鼠属",
+  "Chiropodomys": "笔尾鼠属",
+  "Dacnomys": "大齿鼠属",
+  "Hadromys": "壮鼠属",
+  "Hapalomys": "狨鼠属",
+  "Leopoldamys": "小泡巨鼠属",
+  "Maxomys": "王鼠属",
+  "Nesokia": "地鼠属",
+  "Tonkinomys": "东京鼠属",
+  "Vandeleuria": "长尾攀鼠属",
+  "Vernaya": "滇攀鼠属",
+  "Ellobius": "鼹形田鼠属",
+  "Lagurus": "兔尾鼠属",
+  "Alexandromys": "东方田鼠属",
+  "Lasiopodomys": "毛足田鼠属",
+  "Neodon": "松田鼠属",
+  "Proedromys": "沟牙田鼠属",
+  "Mictomicrutus": "凉山沟牙田鼠属",
+  "Volemys": "川西田鼠属",
+  "Eothenomys": "绒鼠属",
+  "Allocricetulus": "短尾仓鼠属",
+  "Cansumys": "甘肃仓鼠属",
+  "Cricetulus": "仓鼠属",
+  "Nothocricetulus": "假仓鼠属",
+  "Tscherskia": "大仓鼠属",
+  "Urocricetus": "藏仓鼠属",
+  "Atherurus": "帚尾豪猪属",
+  "Chaetocauda": "毛尾睡鼠属",
+  "Petaurista": "鼯鼠属",
+  "Priapomys": "喜山大耳飞鼠属",
+  "Menetes": "线松鼠属",
+  "Rupestes": "侧纹岩松鼠属",
+  "Sciurotamias": "岩松鼠属",
+  "Tamiops": "花松鼠属",
+  "Alpiscaptulus": "高山鼹属",
+  "Scapanulus": "甘肃鼹属",
+  "Scaptonyx": "长尾鼹属",
+  "Euroscaptor": "东方鼹属",
+  "Parascaptor": "白尾鼹属",
+  "Scaptochirus": "麝鼹属",
+  "Uropsilus": "鼩鼹属",
+  "Neohylomys": "新毛猬属",
+  "Neotetracus": "鼩猬属",
+  "Anourosorex": "短尾鼩属",
+  "Blarinella": "黑齿鼩鼱属",
+  "Parablarinella": "异黑齿鼩鼱属",
+  "Chimarrogale": "水鼩属",
+  "Chodsigoa": "缺齿鼩属",
+  "Episoriculus": "须弥鼩鼱属",
+  "Soriculus": "长尾鼩鼱属",
+  "Nectogale": "蹼足鼩属",
+  "Cynopterus": "犬蝠属",
+  "Eonycteris": "大长舌果蝠属",
+  "Macroglossus": "小长舌果蝠属",
+  "Megaerops": "无尾果蝠属",
+  "Sphaerias": "球果蝠属",
+  "Aselliscus": "三叶蹄蝠属",
+  "Coelops": "无尾蹄蝠属",
+  "Lyroderma": "印度假吸血蝠属",
+  "Megaderma": "假吸血蝠属",
+  "Taphozous": "墓蝠属",
+  "Chaerephon": "小犬吻蝠属",
+  "Harpiocephalus": "毛翼蝠属",
+  "Harpiola": "金芒蝠属",
+  "Eudiscopus": "盘足蝠属",
+  "Submyotodon": "宽吻蝠属",
+  "Arielulus": "金背伏翼属",
+  "Hypsugo": "高级伏翼属",
+  "Mirostrellus": "短翅伏翼属",
+  "Plecotus": "长耳蝠属",
+  "Scotomanes": "斑蝠属",
+  "Scotophilus": "黄蝠属",
+  "Thainycteris": "金颈蝠属",
+  "Tylonycteris": "扁颅蝠属",
+  "Axis": "豚鹿属",
+  "Capreolus": "狍属",
+  "Przewalskium": "白唇鹿属",
+  "Rusa": "水鹿属",
+  "Gazella": "羚羊属",
+  "Pantholops": "藏羚属",
+  "Balaenoptera": "须鲸属",
+  "Berardius": "贝喙鲸属",
+  "Feresa": "小虎鲸属",
+  "Lagenorhynchus": "斑纹海豚属",
+  "Peponocephala": "瓜头鲸属",
+  "Stenella": "原海豚属",
+  "Manis": "鲮鲤属",
+  "Lutrogale": "江獭属",
+  "Amblysomus": "金鼹属",
+  "Calcochloris": "黄毛鼹属",
+  "Chrysochloris": "金毛鼹属",
+  "Chrysospalax": "巨金鼹属",
+  "Cryptochloris": "温氏金鼹属",
+  "Echinops": "小马岛猬属",
+  "Geogale": "大耳马岛猬属",
+  "Hemicentetes": "纹猬属",
+  "Microgale": "长尾稻田猬属",
+  "Oryzorictes": "稻田猬属",
+  "Setifer": "大马岛猬属",
+  "Tenrec": "马岛猬属",
+  "Antilocapra": "叉角羚属",
+  "Cephalophus": "小羚羊属",
+  "Babyrousa": "鹿豚属",
+  "Phacochoerus": "疣猪属",
+  "Craseonycteris": "凹脸蝠属",
+  "Balantiopteryx": "小兜翼蝠属",
+  "Centronycteris": "粗毛蝠属",
+  "Cormura": "袋翼蝠属",
+  "Peropteryx": "兜翼蝠属",
+  "Rhynchonycteris": "缨蝠属",
+  "Amorphochilus": "四指蝠属",
+  "Furipterus": "烟蝠属",
+  "Asellia": "三叉蹄蝠属",
+  "Cardioderma": "非洲假吸血蝠属",
+  "Lavia": "黄翼蝠属",
+  "Macroderma": "澳洲假吸血蝠属",
+  "Austronomus": "澳洲犬吻蝠属",
+  "Cheiromeles": "裸蝠属",
+  "Eumops": "真蝠属",
+  "Molossops": "加勒比海犬吻蝠属",
+  "Mops": "马来犬吻蝠属",
+  "Myopterus": "蝇蝠属",
+  "Nyctinomops": "美洲犬吻蝠属",
+  "Otomops": "游尾蝠属",
+  "Promops": "穹腭蝠属",
+  "Tomopeas": "锥蝠属",
+  "Mormoops": "怪脸蝠属",
+  "Pteronotus": "裸背蝠属",
+  "Natalus": "长腿蝠属",
+  "Noctilio": "兔唇蝠属",
+  "Carollia": "短尾叶口蝠属",
+  "Artibeus": "美洲果蝠属",
+  "Glossophaga": "长舌叶鼻蝠属",
+  "Ametrida": "掠果蝠属",
+  "Anoura": "长鼻蝠属",
+  "Ardops": "美洲林蝠属",
+  "Ariteus": "食果蝠属",
+  "Brachyphylla": "狭叶蝠属",
+  "Centurio": "襞面蝠属",
+  "Chiroderma": "大眼蝠属",
+  "Choeroniscus": "长吻蝠属",
+  "Ectophylla": "白蝠属",
+  "Erophylla": "黄花蝠属",
+  "Uroderma": "筑帐蝠属",
+  "Vampyressa": "黄耳蝠属",
+  "Vampyrodes": "大纹面蝠属",
+  "Anthops": "花面蝠属",
+  "Histiotus": "帆耳蝠属",
+  "Laephotis": "东非长耳蝠属",
+  "Lasiurus": "蓬毛蝠属",
+  "Inia": "亚河豚属",
+  "Monodon": "一角鲸属",
+  "Phocoenoides": "拟鼠海豚属",
+  "Platanista": "恒河豚属",
+  "Pontoporia": "拉河豚属",
+  "Hyperoodon": "瓶鼻鲸属",
+  "Hylochoerus": "林猪属",
+  "Potamochoerus": "非洲野猪属",
+  "Tayassu": "白唇西猯属",
+  "Alticola": "高山䶄属",
+  "Caryomys": "绒䶄属",
+  "Craseomys": "棕背䶄属",
+  "Epixerus": "非洲棕榈松鼠属",
+  "Spermophilopsis": "细趾黄鼠属",
+  "Urocitellus": "尾地松鼠属",
+  "Xerus": "非洲地松鼠属",
+  "Spalax": "鼹形鼠属",
+  "Tachyoryctes": "速掘鼠属",
+  "Brachytarsomys": "短足鼠属",
+  "Brachyuromys": "短尾鼠属",
+  "Cricetomys": "非洲巨鼠属",
+  "Dendromus": "非洲攀鼠属",
+  "Eliurus": "黑髯鼠属",
+  "Macrotarsomys": "大足鼠属",
+  "Mystromys": "马岛白尾鼠属",
+  "Nesomys": "马岛鼠属",
+  "Saccostomus": "南非囊鼠属",
+  "Steatomys": "肥鼠属",
+  "Laonastes": "老挝岩鼠属",
+  "Necromys": "雷鼠属",
+  "Chibchanomys": "奇布查水鼠属",
+  "Glischropus": "盘蝠属",
+  "Ia": "南蝠属",
+  "Funisciurus": "非洲松鼠属",
+  "Glyphotes": "雕松鼠属",
+  "Heliosciurus": "太阳松鼠属",
+  "Hyosciurus": "长鼻松鼠属",
+  "Paraxerus": "非洲条纹松鼠属",
+  "Protoxerus": "非洲巨松鼠属",
+  "Rhinosciurus": "鼩吻松鼠属",
+  "Rubrisciurus": "红胸松鼠属",
+  "Chelemys": "裂爪鼠属",
+  "Delomys": "下袍鼠属",
+  "Megadontomys": "墨西哥巨齿鼠属",
+  "Acomys": "非洲刺毛鼠属",
+  "Aethomys": "蹊鼠属",
+  "Apomys": "菲律宾家鼠属",
+  "Archboldomys": "伊山鼠属",
+  "Arvicanthis": "垄鼠属",
+  "Batomys": "长颈姬鼠属",
+  "Bullimus": "穹鼠属",
+  "Bunomys": "丘鼠属",
+  "Carpomys": "吕宋鼠属",
+  "Chiruromys": "粗尾卷尾鼠属",
+  "Chrotomys": "吕宋纹鼠属",
+  "Coccymys": "谷鼠属",
+  "Pelomys": "沟齿泽鼠属",
+  "Phloeomys": "云鼠属",
+  "Pithecheir": "猴足鼠属",
+  "Pogonomelomys": "芒鼠属",
+  "Pogonomys": "卷尾鼠属",
+  "Praomys": "非洲柔毛鼠属",
+  "Psammomys": "肥沙鼠属",
+  "Pseudohydromys": "短尾水鼠属",
+  "Parotomys": "旱台鼠属",
+  "Zyzomys": "澳洲白尾鼠属",
+  "Oryzomys": "稻鼠属",
+  "Nesoryzomys": "加拉帕戈斯稻鼠属",
+  "Melanomys": "黑鼠属",
+  "Sigmodontomys": "稻水鼠属",
+  "Nectomys": "泳鼠属",
+  "Oligoryzomys": "小啸鼠属",
+  "Neacomys": "鬃鼠属",
+  "Zygodontomys": "茎鼠属",
+  "Holochilus": "泽鼠属",
+  "Pseudoryzomys": "伪稻鼠属",
+  "Geoxus": "地鸣鼠属",
+  "Blarinomys": "巴西鼩鼠属",
+  "Juscelinomys": "鳞尾原鼠属",
+  "Oxymycterus": "洞鼠属",
+  "Lenoxus": "秘鲁鼠属",
+  "Scapteromys": "南美水鼠属",
+  "Kunsia": "大长爪鼠属",
+  "Calomys": "暮鼠属",
+  "Eligmodontia": "芜鼠属",
+  "Andalgalomys": "缠尾鼠属",
+  "Graomys": "南美滩鼠属",
+  "Salinomys": "萨林鼠属",
+  "Phyllotis": "叶耳鼠属",
+  "Auliscomys": "庭鼠属",
+  "Galenomys": "寂鼠属",
+  "Chinchillula": "灰鼠属",
+  "Punomys": "秘鲁高原鼠属",
+  "Andinomys": "安第斯鼠属",
+  "Irenomys": "智利鼠属",
+  "Euneomys": "巴塔戈尼亚灰鼠属",
+  "Neotomys": "颖鼠属",
+  "Reithrodon": "沟齿沙鼠属",
+  "Neusticomys": "食鱼鼠属",
+  "Rheomys": "涧鼠属",
+  "Anotomys": "白耳渔鼠属",
+  "Ichthyomys": "渔鼠属",
+  "Abrothrix": "色鼠属",
+  "Oecomys": "屋鼠属",
+  "Microryzomys": "小稻鼠属",
+  "Scolomys": "厄瓜多尔鬃鼠属",
+  "Chilomys": "哥伦比亚林鼠属",
+  "Abrawayaomys": "阔面仓鼠属",
+  "Thomasomys": "南美岭鼠属",
+  "Wilfredomys": "巴西岭鼠属",
+  "Phaenomys": "里约稻鼠属",
+  "Rhagomys": "桠鼠属",
+  "Rhipidomys": "蹬鼠属",
+  "Wiedomys": "红鼻鼠属",
+  "Akodon": "南美原鼠属",
+  "Bibimys": "绯鼻鼠属",
+  "Podoxymys": "尖趾鼠属",
+  "Thalpomys": "暖鼠属",
+  "Notiomys": "南美长爪鼠属",
+  "Baiomys": "侏鼠属",
+  "Scotinomys": "褐鼷鼠属",
+  "Neotoma": "林鼠属",
+  "Xenomys": "白眉林鼠属",
+  "Hodomys": "艾氏林鼠属",
+  "Nelsonia": "纳氏林鼠属",
+  "Ochrotomys": "赭鼠属",
+  "Reithrodontomys": "美洲禾鼠属",
+  "Onychomys": "沙居食蝗鼠属",
+  "Neotomodon": "火山鼠属",
+  "Podomys": "佛罗里达白足鼠属",
+  "Isthmomys": "巴拿马鹿鼠属",
+  "Habromys": "鹿鼠属",
+  "Osgoodomys": "奥氏鼠属",
+  "Arborimus": "赤树䶄属",
+  "Chionomys": "白䶄属",
+  "Dinaromys": "雪䶄属",
+  "Hyperacrius": "长腿䶄属",
+  "Lemmiscus": "灌丛田鼠属",
+  "Neofiber": "圆尾麝鼠属",
+  "Phenacomys": "树䶄属",
+  "Prometheomys": "长爪䶄属",
+  "Synaptomys": "泽旅鼠属",
+  "Coleura": "东非鞘尾蝠属",
+  "Cyttarops": "蜂眼蝠属",
+  "Diclidurus": "灵蝠属",
+  "Mosia": "暗鞘尾蝠属",
+  "Saccolaimus": "囊喉墓蝠属",
+  "Saccopteryx": "银线蝠属",
+  "Molossus": "獒蝠属",
+  "Chlorotalpa": "绿鼹属",
+  "Eremitalpa": "荒漠鼹属",
+  "Micropotamogale": "小獭鼩属",
+  "Potamogale": "獭鼩属",
+  "Choeropsis": "倭河马属",
+  "Tasmacetus": "塔喙鲸属",
+  "Alcelaphus": "礼氏狷羚属",
+  "Saiga": "高鼻羚羊属",
+  "Rupicapra": "臆羚属",
+  "Ovibos": "麝牛属",
+  "Philantomba": "侏麑羚属",
+  "Addax": "曲角羚属",
+  "Oryx": "长角羚属",
+  "Kobus": "水羚属",
+  "Tetracerus": "四角羚羊属",
+  "Blastocerus": "沼泽鹿属",
+  "Mazama": "短角鹿属",
+  "Hyemoschus": "水鼷鹿属",
+  "Moschiola": "斑鼷鹿属",
+  "Paramachaerodus": "副剑虎属",
+  "Myzopoda": "吸足蝠属",
+  "Nycteris": "夜凹脸蝠属",
+  "Mystacina": "短尾蝠属",
+  "Diphylla": "毛腿吸血蝠属",
+  "Phyllonycteris": "花蝠属",
+  "Choeronycteris": "墨西哥长吻蝠属",
+  "Hylonycteris": "长吻长舌蝠属",
+  "Lichonycteris": "长齿长舌蝠属",
+  "Musonycteris": "蕉蝠属",
+  "Scleronycteris": "鼓颏长舌蝠属",
+  "Leptonycteris": "索热尔长舌蝠属",
+  "Monophyllus": "安德列斯长舌蝠属",
+  "Lionycteris": "窄齿长舌蝠属",
+  "Lonchophylla": "尖叶长舌蝠属",
+  "Platalina": "铲齿蝠属",
+  "Lonchorhina": "剑鼻蝠属",
+  "Macrotus": "美洲叶鼻蝠属",
+  "Micronycteris": "南美大耳蝠属",
+  "Macrophyllum": "长叶蝠属",
+  "Trachops": "缨唇蝠属",
+  "Lophostoma": "毛薇香属",
+  "Phylloderma": "狭面矛吻蝠属",
+  "Tonatia": "圆耳蝠属",
+  "Chrotopterus": "绒假吸血蝠属",
+  "Mimon": "美洲矛吻蝠属",
+  "Vampyrum": "美洲假吸血蝠属",
+  "Rhinophylla": "叶吻蝠属",
+  "Phyllops": "食花蝠属",
+  "Pygoderma": "尾翼果蝠属",
+  "Sphaeronycteris": "南美毬果蝠属",
+  "Stenoderma": "红果蝠属",
+  "Mesophylla": "间叶蝠属",
+  "Platyrrhinus": "白线蝠属",
+  "Sturnira": "黄肩蝠属",
+  "Thyroptera": "盘翼蝠属",
+  "Mormopterus": "怪翼犬吻蝠属",
+  "Sauromys": "扁头蝠属",
+  "Nyctiellus": "丽长腿蝠属",
+  "Antrozous": "洞蝠属",
+  "Rhogeessa": "美洲黄蝠属",
+  "Hesperoptenus": "梓蝠属",
+  "Nycticeius": "暮蝠属",
+  "Scoteanax": "小蹄蝠属",
+  "Scotozous": "拟伏翼属",
+  "Euderma": "花尾蝠属",
+  "Mimetillus": "非洲偏颅蝠属",
+  "Nyctophilus": "澳洲长耳蝠属",
+  "Vespadelus": "澳洲林蝠属",
+  "Aethalops": "菲果蝠属",
+  "Alionycteris": "番果蝠属",
+  "Balionycteris": "斑翅果蝠属",
+  "Chironax": "黑冠果蝠属",
+  "Dyacopterus": "棕榈果蝠属",
+  "Haplonycteris": "简果蝠属",
+  "Latidens": "偏齿果蝠属",
+  "Otopteropus": "大耳果蝠属",
+  "Penthetor": "短吻果蝠属",
+  "Thoopterus": "捷果蝠属",
+  "Ptenochirus": "沟齿果蝠属",
+  "Eidolon": "黄毛果蝠属",
+  "Epomophorus": "颈囊果蝠属",
+  "Epomops": "饰肩果蝠属",
+  "Hypsignathus": "锤头果蝠属",
+  "Nanonycteris": "侏果蝠属",
+  "Megaloglossus": "非洲长舌果蝠属",
+  "Myonycteris": "领果蝠属",
+  "Plerotes": "安氏果蝠属",
+  "Casinycteris": "短腭果蝠属",
+  "Scotonycteris": "灰果蝠属",
+  "Aproteles": "豕果蝠属",
+  "Dobsonia": "裸背果蝠属",
+  "Boneia": "宽腭狐蝠属",
+  "Harpyionycteris": "多尖齿果蝠属",
+  "Syconycteris": "无花果蝠属",
+  "Notopteris": "长尾果蝠属",
+  "Nyctimene": "管鼻果蝠属",
+  "Paranyctimene": "副管鼻果蝠属",
+  "Melonycteris": "猪形果蝠属",
+  "Pteralopex": "锥齿狐蝠属",
+  "Acerodon": "利齿狐蝠属",
+  "Neopteryx": "细齿狐蝠属",
+  "Styloctenium": "花面狐蝠属",
+  "Cloeotis": "非洲三叉蝠属",
+  "Rhinonicteris": "金蹄蝠属",
+  "Triaenops": "波斯叶鼻蝠属",
+  "Rhinopoma": "鼠尾蝠属",
+  "Chaetophractus": "毛犰狳属",
+  "Euphractus": "六带犰狳属",
+  "Zaedyus": "小犰狳属",
+  "Cabassous": "裸尾犰狳属",
+  "Priodontes": "大犰狳属",
+  "Tolypeutes": "三带犰狳属",
+  "Dasykaluta": "西澳袋鼬属",
+  "Neophascogale": "长爪袋鼬属",
+  "Parantechinus": "斑袋鼬属",
+  "Phascolosorex": "革囊袋鼬属",
+  "Pseudantechinus": "宽足带鼩属",
+  "Murexia": "林袋鼬属",
+  "Planigale": "侏袋鼬属",
+  "Ningaui": "里氏袋鼬属",
+  "Sminthopsis": "狭足袋鼩属",
+  "Myrmecobius": "袋食蚁兽属",
+  "Thylacinus": "袋狼属",
+  "Caluromys": "绵毛负鼠亚属",
+  "Caluromysiops": "黑肩负鼠属",
+  "Chironectes": "蹼足负鼠属",
+  "Didelphis": "负鼠属",
+  "Lutreolina": "粗尾负鼠属",
+  "Philander": "林负鼠属",
+  "Marmosa": "鼠负鼠属",
+  "Monodelphis": "短尾负鼠属",
+  "Metachirus": "四眼负鼠属",
+  "Chacodelphys": "倭负鼠属",
+  "Cryptonanus": "新敏负鼠属",
+  "Gracilinanus": "袋负鼠属",
+  "Lestodelphys": "草地负鼠属",
+  "Marmosops": "细负鼠属",
+  "Thylamys": "粗尾鼠负鼠属",
+  "Glironia": "雅负鼠属",
+  "Burramys": "山袋貂属",
+  "Cercartetus": "侏袋貂属",
+  "Hypsiprymnodon": "麝袋鼠属",
+  "Dendrolagus": "树袋鼠属",
+  "Thylogale": "丛林袋鼠属",
+  "Dorcopsis": "林袋鼠属",
+  "Lagorchestes": "兔袋鼠属",
+  "Onychogalea": "甲尾袋鼠属",
+  "Setonix": "短尾矮袋鼠属",
+  "Wallabia": "沙袋鼠属",
+  "Aepyprymnus": "赤褐袋鼠属",
+  "Bettongia": "草原袋鼠属",
+  "Caloprymnus": "荒漠袋鼠属",
+  "Potorous": "长鼻袋鼠属",
+  "Acrobates": "树顶袋貂属",
+  "Distoechurus": "羽尾袋貂属",
+  "Dactylonax": "长指袋貂属",
+  "Gymnobelideus": "利氏袋鼯属",
+  "Hemibelideus": "粗尾袋貂属",
+  "Petauroides": "大袋鼯属",
+  "Tous": "滑翔袋鼯属",
+  "Pseudochirulus": "小环尾袋貂属",
+  "Tarsipes": "长吻袋貂属",
+  "Ailurops": "袋猫属",
+  "Spilocuscus": "斑卷尾袋貂属",
+  "Wyulda": "鳞尾袋狸属",
+  "Lasiorhinus": "毛吻袋熊属",
+  "Podogymnura": "裸足猬属",
+  "Diplomesodon": "斑麝鼩属",
+  "Feroculus": "长爪鼩属",
+  "Palawanosorex": "巴拉望苔鼩属",
+  "Paracrocidura": "斯里兰卡鼩鼱属",
+  "Ruwenzorisorex": "东非鼩鼱属",
+  "Scutisorex": "盔鼩鼱属",
+  "Solisorex": "斯里兰卡长爪鼩鼱属",
+  "Sylvisorex": "林鼩鼱属",
+  "Congosorex": "鼠鼩属",
+  "Myosorex": "鼠鼩鼱属",
+  "Surdisorex": "聋鼠鼩鼱属",
+  "Cryptotis": "南美小麝鼩属",
+  "Megasorex": "墨西哥大鼩鼱属",
+  "Notiosorex": "荒漠鼩鼱属",
+  "Condylura": "星鼻鼹属",
+  "Galemys": "鼬鼹属",
+  "Parascalops": "毛尾鼹属",
+  "Scalopus": "美洲鼹属",
+  "Scapanus": "西鼹属",
+  "Dymecodon": "毛吻鼩鼹属",
+  "Neurotrichus": "北美鼩鼹属",
+  "Urotrichus": "日本鼩鼹属",
+  "Nesophontes": "岛鼯属",
+  "Dendrohyrax": "树蹄兔属",
+  "Heterohyrax": "岩蹄兔属",
+  "Procavia": "蹄兔属",
+  "Caprolagus": "粗毛兔属",
+  "Nesolagus": "苏门答腊兔属",
+  "Prolagus": "原鼠兔属",
+  "Elephantulus": "象鼩属",
+  "Galegeeska": "索马里象鼩属",
+  "Macroscelides": "巨泡象鼩属",
+  "Petrodromus": "岩象鼩属",
+  "Rhynchocyon": "东非象鼩属",
+  "Ornithorhynchus": "鸭嘴兽属",
+  "Tachyglossus": "针鼹属",
+  "Notoryctes": "袋鼹属",
+  "Caenolestes": "鼩负鼠属",
+  "Rhyncholestes": "智利袋鼠属",
+  "Chaeropus": "豚足袋狸属",
+  "Microperoryctes": "鼠袋狸属",
+  "Rhynchomeles": "岛袋狸属",
+  "Perameles": "袋狸属",
+  "Peroryctes": "新几内亚袋狸属",
+  "Macrotis": "兔耳袋狸属",
+  "Dicerorhinus": "双角犀属",
+  "Diceros": "黑犀属",
+  "Choloepus": "二趾树懒属",
+  "Myrmecophaga": "食蚁兽属",
+  "Archaeolemur": "古狐猴属",
+  "Megaladapis": "巨狐猴属",
+  "Palaeopropithecus": "古原狐猴属",
+  "Ctenodactylus": "梳齿鼠属",
+  "Felovia": "沟齿梳趾鼠属",
+  "Massoutiera": "撒哈拉梳趾鼠属",
+  "Pectinator": "软毛梳趾鼠属",
+  "Galea": "黄齿豚鼠属",
+  "Microcavia": "小豚鼠属",
+  "Dolichotis": "长耳豚鼠属",
+  "Myoprocta": "长尾刺豚鼠属",
+  "Lagidium": "山毛绒鼠属",
+  "Dinomys": "长尾豚鼠属",
+  "Chaetomys": "细棘豪猪属",
+  "Coendou": "卷尾豪猪属",
+  "Abrocoma": "大栗鼠属",
+  "Cuscomys": "库斯科栗鼠属",
+  "Ctenomys": "栉鼠属",
+  "Capromys": "硬毛鼠属",
+  "Geocapromys": "短尾硬毛鼠属",
+  "Mesocapromys": "黏巢硬毛鼠属",
+  "Mysateles": "小巧硬毛鼠属",
+  "Hexolobodon": "伪硬毛鼠属",
+  "Isolobodon": "波多黎各鼠属",
+  "Plagiodontia": "斜齿硬毛鼠属",
+  "Carterodon": "强齿棘鼠属",
+  "Dactylomys": "长指鼠属",
+  "Diplomys": "棘鼠属",
+  "Echimys": "树棘鼠属",
+  "Isothrix": "匀棘鼠属",
+  "Kannabateomys": "苇棘鼠属",
+  "Lonchothrix": "簇尾树棘鼠属",
+  "Makalata": "胄树棘鼠属",
+  "Mesomys": "中棘鼠属",
+  "Olallamys": "竹丛鼠属",
+  "Pattonomys": "巴顿树鼠属",
+  "Phyllomys": "大西洋树鼠属",
+  "Santamartamys": "红冠树鼠属",
+  "Toromys": "陶罗鼠属",
+  "Callistomys": "树鼠属",
+  "Hoplomys": "盔棘鼠属",
+  "Myocastor": "海狸鼠属",
+  "Proechimys": "地棘鼠属",
+  "Thrichomys": "隐棘鼠属",
+  "Clyomys": "喜棘鼠属",
+  "Euryzygomatomys": "宽弓棘鼠属",
+  "Trinomys": "大西洋棘鼠属",
+  "Boromys": "古巴穴鼠属",
+  "Brotomys": "可食鼠属",
+  "Heteropsomys": "穴鼠属",
+  "Aconaemys": "岩八齿鼠属",
+  "Octodon": "八齿鼠属",
+  "Octodontomys": "八齿栉鼠属",
+  "Octomys": "毛绒鼠属",
+  "Pipanacoctomys": "皮帕纳科毛绒鼠属",
+  "Spalacopus": "鼢足鼠属",
+  "Tympanoctomys": "鼓耳毛绒鼠属",
+  "Bathyergus": "滨鼠属",
+  "Cryptomys": "隐滨鼠属",
+  "Fukomys": "富库滨鼠属",
+  "Georychus": "开普敦滨鼠属",
+  "Heliophobius": "银滨鼠属",
+  "Heterocephalus": "裸滨鼠属",
+  "Petromus": "岩鼠属",
+  "Aplodontia": "山河狸属",
+  "Glirulus": "日本睡鼠属",
+  "Graphiurus": "非洲睡鼠属",
+  "Myomimus": "鼠尾睡鼠属",
+  "Selevinia": "荒漠睡鼠属",
+  "Exilisciurus": "平原矮松鼠属",
+  "Prosciurillus": "西里伯斯松鼠属",
+  "Aeretes": "沟牙鼯鼠属",
+  "Ictidomys": "十三线地松鼠属",
+  "Myosciurus": "非洲小松鼠属",
+  "Atlantoxerus": "旱地松鼠属",
+  "Anomalurus": "鳞尾松鼠属",
+  "Idiurus": "小鳞尾飞鼠属",
+  "Zenkerella": "无飞鳞尾松鼠属",
+  "Pedetes": "跳兔属",
+  "Cratogeomys": "火山囊鼠属",
+  "Geomys": "东囊鼠属",
+  "Heterogeomys": "异囊鼠亚属",
+  "Orthogeomys": "粗毛囊鼠属",
+  "Pappogeomys": "墨西哥囊鼠属",
+  "Zygogeomys": "裸尾囊鼠属",
+  "Thomomys": "平齿囊鼠属",
+  "Dipodomys": "更格卢鼠属",
+  "Microdipodops": "小更格卢鼠属",
+  "Heteromys": "林棘鼠属",
+  "Chaetodipus": "刚毛囊鼠属",
+  "Perognathus": "小囊鼠属",
+  "Allactodipus": "沙漠跳鼠属",
+  "Eremodipus": "荒漠跳鼠属",
+  "Paradipus": "梳趾跳鼠属",
+  "Napaeozapus": "缘木林跳鼠属",
+  "Zapus": "美洲林跳鼠属",
+  "Calomyscus": "丽仓鼠属",
+  "Stenocranius": "狭颅田鼠属",
+  "Clethrionomys": "䶄属",
+  "Paynomys": "安第斯长爪鼠属",
+  "Brucepattersonius": "布鲁斯鼠属",
+  "Deltamys": "德尔塔侏稻鼠属",
+  "Thaptomys": "塔普草鼠属",
+  "Neomicroxus": "小体鼠属",
+  "Aegialomys": "海岸稻鼠属",
+  "Amphinectomys": "两栖鼠属",
+  "Antillomys": "安的列斯稻鼠属",
+  "Cerradomys": "塞拉多稻鼠属",
+  "Drymoreomys": "德拉莫森林鼠属",
+  "Eremoryzomys": "灰稻鼠属",
+  "Euryoryzomys": "尤里稻鼠属",
+  "Handleyomys": "汉氏稻鼠属",
+  "Hylaeamys": "林稻鼠属",
+  "Lundomys": "伦氏两栖鼠属",
+  "Megalomys": "巨稻鼠属",
+  "Microakodontomys": "过渡态小齿鼠属",
+  "Mindomys": "明多稻鼠属",
+  "Oreoryzomys": "奥利奥稻鼠属",
+  "Sooretamys": "芦苇地稻鼠属",
+  "Transandinomys": "长须稻鼠属",
+  "Calassomys": "卡拉斯鼠属",
+  "Loxodontomys": "大耳小攀鼠属",
+  "Tapecomys": "塔派克鼠属",
+  "Aepeomys": "隆鼠属",
+  "Nyctomys": "夜鼠属",
+  "Otonyctomys": "小齿夕鼠属",
+  "Ototylomys": "大耳攀鼠属",
+  "Tylomys": "美洲攀鼠属",
+  "Deomys": "刚果攀鼠属",
+  "Lophuromys": "刚毛鼠亚属",
+  "Uranomys": "白腹蓬毛鼠属",
+  "Ammodillus": "鳞掌沙鼠属",
+  "Desmodilliscus": "兜沙鼠属",
+  "Pachyuromys": "肥尾沙鼠属",
+  "Microdillus": "索马里沙鼠属",
+  "Sekeetamys": "蓬尾沙鼠属",
+  "Taterillus": "小裸跖沙鼠属",
+  "Gerbilliscus": "非洲沙鼠亚属",
+  "Tatera": "大裸跖沙鼠属",
+  "Leimacomys": "溜攀鼠属",
+  "Lophiomys": "冠鼠属",
+  "Tokudaia": "裔鼠属",
+  "Dasymys": "非洲湿鼠属",
+  "Dephomys": "西非大鼠属",
+  "Desmomys": "束鼠属",
+  "Golunda": "印度灌木鼠属",
+  "Grammomys": "线鼠属",
+  "Hybomys": "驼鼠属",
+  "Lemniscomys": "条纹草鼠属",
+  "Mylomys": "非洲沟齿鼠属",
+  "Oenomys": "褐鼻鼠属",
+  "Rhabdomys": "纹鼠属",
+  "Stochomys": "矢鼠属",
+  "Thallomys": "青毛鼠属",
+  "Thamnomys": "灌丛鼠属",
+  "Abeomelomys": "高原鼠属",
+  "Anisomys": "新几内亚大鼠属",
+  "Conilurus": "澳洲林鼠属",
+  "Coryphomys": "盔鼠属",
+  "Crossomys": "无耳水鼠属",
+  "Haeromys": "倭树鼠属",
+  "Hydromys": "水鼠属",
+  "Hyomys": "粗尾鼠属",
+  "Leggadina": "短吻蝠属",
+  "Leporillus": "刺巢鼠属",
+  "Leptomys": "长足水鼠属",
+  "Lorentzimys": "新几内亚跳鼠属",
+  "Macruromys": "小齿鼠属",
+  "Mallomys": "滑尾鼠属",
+  "Mammelomys": "麦马花尾鼠属",
+  "Mastacomys": "宽齿鼠属",
+  "Melomys": "裸尾鼠属",
+  "Mesembriomys": "兔形鼠属",
+  "Microhydromys": "小水鼠属",
+  "Notomys": "澳洲弹鼠属",
+  "Parahydromys": "粗毛水鼠属",
+  "Paraleptomys": "新几内亚水鼠属",
+  "Pseudomys": "拟鼠属",
+  "Rhynchomys": "长吻鼩形鼠属",
+  "Solomys": "阳鼠属",
+  "Soricomys": "鼩鼠属",
+  "Uromys": "大裸尾鼠属",
+  "Xenuromys": "拟林鼠属",
+  "Xeromys": "伪沼鼠属",
+  "Malacomys": "非洲潭鼠属",
+  "Diomys": "长嘴鼠属",
+  "Millardia": "柔毛鼠属",
+  "Otomys": "非洲沼鼠属",
+  "Crateromys": "狐尾云鼠属",
+  "Musseromys": "菲律宾树鼠属",
+  "Colomys": "居鼠属",
+  "Heimyscus": "非洲烟鼠属",
+  "Hylomyscus": "林柔毛鼠属",
+  "Mastomys": "多乳头鼠属",
+  "Myomyscus": "软毛鼠属",
+  "Nilopegamys": "尼罗鼠属",
+  "Ochromyscus": "淡黄白爪鼠属",
+  "Serengetimys": "矮多乳头鼠属",
+  "Stenocephalemys": "狭颅鼠属",
+  "Zelotomys": "妒鼠属",
+  "Anonymomys": "棉兰老鼠属",
+  "Crunomys": "井鼠属",
+  "Diplothrix": "琉球鼠属",
+  "Echiothrix": "西里伯斯刚毛鼠属",
+  "Eropeplus": "西里伯斯柔毛鼠属",
+  "Halmaheramys": "哈马黑拉鼠属",
+  "Kadarsanomys": "爪哇鼠属",
+  "Komodomys": "卡莫鼠属",
+  "Lenomys": "纱罗鼠属",
+  "Lenothrix": "柔毛犬鼠属",
+  "Limnomys": "塘鼠属",
+  "Margaretamys": "玛氏鼠属",
+  "Melasmothrix": "小鼩鼠属",
+  "Palawanomys": "巴拉望软毛鼠属",
+  "Papagomys": "弗洛勒斯鼠属",
+  "Paucidentomys": "寡齿鼠属",
+  "Paulamys": "弗洛雷斯长鼻鼠属",
+  "Srilankamys": "斯里兰卡鼠属",
+  "Sundamys": "大巽他鼠属",
+  "Taeromys": "西里伯斯鼠属",
+  "Tarsomys": "扁颅鼠属",
+  "Tateomys": "塔特鼠属",
+  "Tryphomys": "娇鼠属",
+  "Waiomys": "高山水鼠属",
+  "Beamys": "长尾巨鼠属",
+  "Dendroprionomys": "树攀鼠属",
+  "Malacothrix": "长耳攀鼠属",
+  "Megadendromus": "大攀鼠属",
+  "Prionomys": "道氏攀鼠属",
+  "Hypogeomys": "马岛仓鼠属",
+  "Delanymys": "德拉尼鼠属",
+  "Petromyscus": "岩攀鼠属",
+  "Platacanthomys": "刺山鼠属",
+  "Ptilocercus": "笔尾树鼩属",
+  "Anathana": "印度树鼩属",
+  "Dendrogale": "细尾树鼩属",
+  "Hydrodamalis": "巨儒艮属",
+  "Trichechus": "海牛属",
+  "Orycteropus": "土豚属"
+ },
+ "family_ok": 172,
+ "genus_ok": 1264,
+ "raw_family": 172,
+ "raw_genus": 1264,
+ "family_meta": {
+  "Cistugidae": {
+   "cn": "绒毛蝠科",
+   "source": "《世界兽类名录》公开目录",
+   "status": "正式",
+   "note": ""
+  },
+  "Chlamyphoridae": {
+   "cn": "倭犰狳科",
+   "source": "《世界兽类名录》公开目录",
+   "status": "正式",
+   "note": "犰狳科级分类在不同体系中有差异，本名按当前数据采用的科名。"
+  },
+  "Euphractidae": {
+   "cn": "",
+   "cn_candidate": "",
+   "source": "《世界兽类名录》公开目录",
+   "status": "待核实",
+   "note": "目录列出该科，但不同犰狳分类体系对科级处理不同，暂不强行填中文名。"
+  },
+  "Tolypeutidae": {
+   "cn": "",
+   "cn_candidate": "",
+   "source": "《世界兽类名录》公开目录",
+   "status": "待核实",
+   "note": "目录列出该科，但不同犰狳分类体系对科级处理不同，暂不强行填中文名。"
+  },
+  "Acrobatidae": {
+   "cn": "羽尾袋鼯科",
+   "source": "《世界兽类名录》公开目录",
+   "status": "正式",
+   "note": ""
+  },
+  "Prolagidae": {
+   "cn": "",
+   "cn_candidate": "原鼠兔科",
+   "source": "Wikidata 中文名称记录",
+   "status": "待核实",
+   "note": "候选名「原鼠兔科」有 Wikidata 记录，但缺少更强的中文分类文献确认，暂不写入 cn。"
+  },
+  "Caenolestidae": {
+   "cn": "鼩负鼠科",
+   "source": "《世界兽类名录》公开目录",
+   "status": "正式",
+   "note": ""
+  },
+  "Chaeropodidae": {
+   "cn": "豚足袋狸科",
+   "source": "官方资料",
+   "status": "正式",
+   "note": ""
+  },
+  "Sminthidae": {
+   "cn": "蹶鼠科",
+   "source": "iNaturalist 中文分类页面 / 中文分类资料",
+   "status": "正式（分类异名需注意）",
+   "note": "《世界兽类名录》部分版本使用 Sicistidae（蹶鼠科），与本数据使用的 Sminthidae 存在分类处理差异。"
+  },
+  "Zenkerellidae": {
+   "cn": "鳞尾松鼠科",
+   "source": "《世界兽类名录》公开目录",
+   "status": "正式",
+   "note": ""
+  }
+ },
+ "genus_meta": {
+  "Amblysomus": {
+   "cn": "金鼹属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "独立页面"
+  },
+  "Calcochloris": {
+   "cn": "黄毛鼹属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "独立页面"
+  },
+  "Carpitalpa": {
+   "cn": "",
+   "source": "中文维基百科页面",
+   "status": "待核实",
+   "note": "暂未找到"
+  },
+  "Chlorotalpa": {
+   "cn": "绿鼹属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Chrysochloris": {
+   "cn": "金毛鼹属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "独立页面"
+  },
+  "Chrysospalax": {
+   "cn": "巨金鼹属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "其他属页面正文提及"
+  },
+  "Cryptochloris": {
+   "cn": "温氏金鼹属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "其他属页面正文提及"
+  },
+  "Eremitalpa": {
+   "cn": "荒漠鼹属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Huetia": {
+   "cn": "",
+   "source": "中文维基百科页面",
+   "status": "待核实",
+   "note": "暂未找到"
+  },
+  "Neamblysomus": {
+   "cn": "",
+   "source": "中文维基百科页面",
+   "status": "待核实",
+   "note": "暂未找到"
+  },
+  "Micropotamogale": {
+   "cn": "小獭鼩属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Potamogale": {
+   "cn": "獭鼩属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Echinops": {
+   "cn": "小马岛猬属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "科页面分类列表"
+  },
+  "Geogale": {
+   "cn": "大耳马岛猬属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "科页面分类列表"
+  },
+  "Hemicentetes": {
+   "cn": "纹猬属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "科页面分类列表"
+  },
+  "Microgale": {
+   "cn": "长尾稻田猬属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "科页面分类列表"
+  },
+  "Nesogale": {
+   "cn": "",
+   "source": "中文维基百科页面",
+   "status": "待核实",
+   "note": "暂未找到"
+  },
+  "Oryzorictes": {
+   "cn": "稻田猬属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "科页面分类列表"
+  },
+  "Setifer": {
+   "cn": "大马岛猬属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "科页面分类列表"
+  },
+  "Tenrec": {
+   "cn": "马岛猬属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "科页面分类列表"
+  },
+  "Antilocapra": {
+   "cn": "叉角羚属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "叉角羚页面科学分类栏"
+  },
+  "Cephalophus": {
+   "cn": "小羚羊属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "麂羚属页面科学分类栏"
+  },
+  "Babyrousa": {
+   "cn": "鹿豚属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "鹿豚页面科学分类栏"
+  },
+  "Phacochoerus": {
+   "cn": "疣猪属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "疣猪属独立页面"
+  },
+  "Hippopotamus": {
+   "cn": "河马属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "河马属独立页面"
+  },
+  "Craseonycteris": {
+   "cn": "凹脸蝠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "物种页面分类栏"
+  },
+  "Balantiopteryx": {
+   "cn": "小兜翼蝠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "独立页面"
+  },
+  "Centronycteris": {
+   "cn": "粗毛蝠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "独立页面"
+  },
+  "Cormura": {
+   "cn": "袋翼蝠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "独立页面"
+  },
+  "Peropteryx": {
+   "cn": "兜翼蝠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "独立页面"
+  },
+  "Rhynchonycteris": {
+   "cn": "缨蝠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "独立页面"
+  },
+  "Paramachairodus": {
+   "cn": "副剑齿虎属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "维基使用拼写 Paramachaerodus，本站数据使用 Paramachairodus",
+   "alias": [
+    "Paramachaerodus"
+   ]
+  },
+  "Amorphochilus": {
+   "cn": "四指蝠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "独立页面"
+  },
+  "Furipterus": {
+   "cn": "烟蝠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "独立页面"
+  },
+  "Asellia": {
+   "cn": "三叉蹄蝠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "独立页面"
+  },
+  "Cardioderma": {
+   "cn": "非洲假吸血蝠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "独立页面"
+  },
+  "Lavia": {
+   "cn": "黄翼蝠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "独立页面"
+  },
+  "Macroderma": {
+   "cn": "澳洲假吸血蝠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "独立页面"
+  },
+  "Austronomus": {
+   "cn": "澳洲犬吻蝠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "独立页面"
+  },
+  "Cheiromeles": {
+   "cn": "裸蝠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "属页面/科分类表"
+  },
+  "Eumops": {
+   "cn": "真蝠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "属页面/科分类表"
+  },
+  "Molossops": {
+   "cn": "加勒比海犬吻蝠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "属页面/科分类表"
+  },
+  "Mops": {
+   "cn": "马来犬吻蝠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "属页面/科分类表"
+  },
+  "Myopterus": {
+   "cn": "蝇蝠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "属页面/科分类表"
+  },
+  "Nyctinomops": {
+   "cn": "美洲犬吻蝠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "属页面/科分类表"
+  },
+  "Otomops": {
+   "cn": "游尾蝠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "属页面/科分类表"
+  },
+  "Promops": {
+   "cn": "穹腭蝠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "属页面/科分类表"
+  },
+  "Tomopeas": {
+   "cn": "锥蝠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "属页面/科分类表"
+  },
+  "Mormoops": {
+   "cn": "怪脸蝠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "属页面/科分类表"
+  },
+  "Pteronotus": {
+   "cn": "裸背蝠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "属页面/科分类表"
+  },
+  "Natalus": {
+   "cn": "长腿蝠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "属页面/科分类表"
+  },
+  "Noctilio": {
+   "cn": "兔唇蝠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "属页面/科分类表"
+  },
+  "Carollia": {
+   "cn": "短尾叶口蝠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "属页面/科分类表"
+  },
+  "Artibeus": {
+   "cn": "美洲果蝠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "属页面/科分类表"
+  },
+  "Glossophaga": {
+   "cn": "长舌叶鼻蝠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "属页面/科分类表"
+  },
+  "Ametrida": {
+   "cn": "掠果蝠属",
+   "source": "中文维基《叶口蝠科》下属分类列表",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Anoura": {
+   "cn": "长鼻蝠属",
+   "source": "中文维基《叶口蝠科》下属分类列表",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Ardops": {
+   "cn": "美洲林蝠属",
+   "source": "中文维基《叶口蝠科》下属分类列表",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Ariteus": {
+   "cn": "食果蝠属",
+   "source": "中文维基《叶口蝠科》下属分类列表",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Brachyphylla": {
+   "cn": "狭叶蝠属",
+   "source": "中文维基《叶口蝠科》下属分类列表",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Centurio": {
+   "cn": "襞面蝠属",
+   "source": "中文维基《叶口蝠科》下属分类列表",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Chiroderma": {
+   "cn": "大眼蝠属",
+   "source": "中文维基《叶口蝠科》下属分类列表",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Choeroniscus": {
+   "cn": "长吻蝠属",
+   "source": "中文维基《叶口蝠科》下属分类列表",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Ectophylla": {
+   "cn": "白蝠属",
+   "source": "中文维基《叶口蝠科》下属分类列表",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Erophylla": {
+   "cn": "黄花蝠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Uroderma": {
+   "cn": "筑帐蝠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Vampyressa": {
+   "cn": "黄耳蝠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Vampyrodes": {
+   "cn": "大纹面蝠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Lampronycteris": {
+   "cn": "",
+   "source": "中文维基百科页面",
+   "status": "待核实",
+   "note": "暂无中文名"
+  },
+  "Leptonycteris": {
+   "cn": "索热尔长舌蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Lionycteris": {
+   "cn": "窄齿长舌蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Lophostoma": {
+   "cn": "毛薇香属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Macrophyllum": {
+   "cn": "长叶蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Monophyllus": {
+   "cn": "安德列斯长舌蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Platyrrhinus": {
+   "cn": "白线蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Vampyrum": {
+   "cn": "美洲假吸血蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Xeronycteris": {
+   "cn": "",
+   "source": "中文维基百科页面",
+   "status": "待核实",
+   "note": "暂无中文名"
+  },
+  "Anthops": {
+   "cn": "花面蝠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Histiotus": {
+   "cn": "帆耳蝠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Laephotis": {
+   "cn": "东非长耳蝠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Lasiurus": {
+   "cn": "蓬毛蝠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Eudiscopus": {
+   "cn": "胼足蝠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "旧名「盘足蝠属」保留为异名",
+   "alias": [
+    "盘足蝠属"
+   ]
+  },
+  "Harpiocephalus": {
+   "cn": "毛翼管鼻蝠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "旧名「毛翼蝠属」保留为异名",
+   "alias": [
+    "毛翼蝠属"
+   ]
+  },
+  "Myotis": {
+   "cn": "鼠耳蝠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "旧名「鼠耳福属」保留为异名",
+   "alias": [
+    "鼠耳福属"
+   ]
+  },
+  "Scotophilus": {
+   "cn": "高头蝠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "旧名「黄蝠属」保留为异名",
+   "alias": [
+    "黄蝠属"
+   ]
+  },
+  "Aselliscus": {
+   "cn": "三叶蹄蝠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Coelops": {
+   "cn": "无尾蹄蝠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Hipposideros": {
+   "cn": "蹄蝠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Barbastella": {
+   "cn": "宽耳蝠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Kerivoula": {
+   "cn": "彩蝠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Murina": {
+   "cn": "管鼻蝠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Nycticeinops": {
+   "cn": "",
+   "source": "中文维基百科页面",
+   "status": "待核实",
+   "note": "暂无中文对应"
+  },
+  "Inia": {
+   "cn": "亚河豚属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "部分资料作「亚马逊河豚属」",
+   "alias": [
+    "亚马逊河豚属"
+   ]
+  },
+  "Monodon": {
+   "cn": "一角鲸属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Phocoenoides": {
+   "cn": "拟鼠海豚属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Platanista": {
+   "cn": "恒河豚属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Pontoporia": {
+   "cn": "拉河豚属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Hyperoodon": {
+   "cn": "瓶鼻鲸属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Hylochoerus": {
+   "cn": "林猪属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Potamochoerus": {
+   "cn": "非洲野猪属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Tayassu": {
+   "cn": "白唇西猯属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Alticola": {
+   "cn": "高山䶄属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Caryomys": {
+   "cn": "绒䶄属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Craseomys": {
+   "cn": "棕背䶄属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Aeretes": {
+   "cn": "沟牙鼯鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Epixerus": {
+   "cn": "非洲棕榈松鼠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Spermophilopsis": {
+   "cn": "细趾黄鼠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Urocitellus": {
+   "cn": "尾地松鼠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Xerus": {
+   "cn": "非洲地松鼠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Spalax": {
+   "cn": "鼹形鼠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Tachyoryctes": {
+   "cn": "速掘鼠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Brachytarsomys": {
+   "cn": "短足鼠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Brachyuromys": {
+   "cn": "短尾鼠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Cricetomys": {
+   "cn": "非洲巨鼠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Dendromus": {
+   "cn": "非洲攀鼠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Eliurus": {
+   "cn": "黑髯鼠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Macrotarsomys": {
+   "cn": "大足鼠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Mystromys": {
+   "cn": "马岛白尾鼠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Nesomys": {
+   "cn": "马岛鼠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Saccostomus": {
+   "cn": "南非囊鼠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Steatomys": {
+   "cn": "肥鼠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Laonastes": {
+   "cn": "老挝岩鼠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Necromys": {
+   "cn": "雷鼠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Chibchanomys": {
+   "cn": "奇布查水鼠属",
+   "source": "中文维基百科《棉鼠亚科》种类列表",
+   "status": "有维基页面依据",
+   "note": "上一批已写入，本次补来源"
+  },
+  "Glischropus": {
+   "cn": "盘蝠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Ia": {
+   "cn": "南蝠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Funisciurus": {
+   "cn": "非洲松鼠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Glyphotes": {
+   "cn": "雕松鼠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Heliosciurus": {
+   "cn": "太阳松鼠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Hyosciurus": {
+   "cn": "长鼻松鼠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Paraxerus": {
+   "cn": "非洲条纹松鼠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Protoxerus": {
+   "cn": "非洲巨松鼠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Rhinosciurus": {
+   "cn": "鼩吻松鼠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Rubrisciurus": {
+   "cn": "红胸松鼠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Chelemys": {
+   "cn": "裂爪鼠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Delomys": {
+   "cn": "下袍鼠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Megadontomys": {
+   "cn": "墨西哥巨齿鼠属",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Acomys": {
+   "cn": "非洲刺毛鼠属",
+   "source": "中文维基百科《鼠科》属列表",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Aethomys": {
+   "cn": "蹊鼠属",
+   "source": "中文维基百科《鼠科》属列表",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Apomys": {
+   "cn": "菲律宾家鼠属",
+   "source": "中文维基百科《鼠科》属列表",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Archboldomys": {
+   "cn": "伊山鼠属",
+   "source": "中文维基百科《鼠科》属列表",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Arvicanthis": {
+   "cn": "垄鼠属",
+   "source": "中文维基百科《鼠科》属列表",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Batomys": {
+   "cn": "长颈姬鼠属",
+   "source": "中文维基百科《鼠科》属列表",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Bullimus": {
+   "cn": "穹鼠属",
+   "source": "中文维基百科《鼠科》属列表",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Bunomys": {
+   "cn": "丘鼠属",
+   "source": "中文维基百科《鼠科》属列表",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Carpomys": {
+   "cn": "吕宋鼠属",
+   "source": "中文维基百科《鼠科》属列表",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Chiruromys": {
+   "cn": "粗尾卷尾鼠属",
+   "source": "中文维基百科《鼠科》属列表",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Chrotomys": {
+   "cn": "吕宋纹鼠属",
+   "source": "中文维基百科《鼠科》属列表",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Coccymys": {
+   "cn": "谷鼠属",
+   "source": "中文维基百科《鼠科》属列表",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Pelomys": {
+   "cn": "沟齿泽鼠属",
+   "source": "中文维基百科《鼠科》属列表",
+   "status": "有维基页面依据",
+   "note": "维基原文为繁体「溝齒澤鼠属」，此处统一简体",
+   "alias": [
+    "溝齒澤鼠属"
+   ]
+  },
+  "Phloeomys": {
+   "cn": "云鼠属",
+   "source": "中文维基百科《鼠科》属列表",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Pithecheir": {
+   "cn": "猴足鼠属",
+   "source": "中文维基百科《鼠科》属列表",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Pogonomelomys": {
+   "cn": "芒鼠属",
+   "source": "中文维基百科《鼠科》属列表",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Pogonomys": {
+   "cn": "卷尾鼠属",
+   "source": "中文维基百科《鼠科》属列表",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Praomys": {
+   "cn": "非洲柔毛鼠属",
+   "source": "中文维基百科《鼠科》属列表",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Psammomys": {
+   "cn": "肥沙鼠属",
+   "source": "中文维基百科《鼠科》属列表",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Pseudohydromys": {
+   "cn": "短尾水鼠属",
+   "source": "中文维基百科《鼠科》属列表",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Parotomys": {
+   "cn": "旱台鼠属",
+   "source": "中文维基百科《鼠科》属列表",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Zyzomys": {
+   "cn": "澳洲白尾鼠属",
+   "source": "中文维基百科《鼠科》属列表",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Oryzomys": {
+   "cn": "稻鼠属",
+   "source": "中文维基百科《棉鼠亚科》/《色鼠属》页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Nesoryzomys": {
+   "cn": "加拉帕戈斯稻鼠属",
+   "source": "中文维基百科《棉鼠亚科》/《色鼠属》页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Melanomys": {
+   "cn": "黑鼠属",
+   "source": "中文维基百科《棉鼠亚科》/《色鼠属》页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Sigmodontomys": {
+   "cn": "稻水鼠属",
+   "source": "中文维基百科《棉鼠亚科》/《色鼠属》页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Nectomys": {
+   "cn": "泳鼠属",
+   "source": "中文维基百科《棉鼠亚科》/《色鼠属》页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Oligoryzomys": {
+   "cn": "小啸鼠属",
+   "source": "中文维基百科《棉鼠亚科》/《色鼠属》页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Neacomys": {
+   "cn": "鬃鼠属",
+   "source": "中文维基百科《棉鼠亚科》/《色鼠属》页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Zygodontomys": {
+   "cn": "茎鼠属",
+   "source": "中文维基百科《棉鼠亚科》/《色鼠属》页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Holochilus": {
+   "cn": "泽鼠属",
+   "source": "中文维基百科《棉鼠亚科》/《色鼠属》页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Pseudoryzomys": {
+   "cn": "伪稻鼠属",
+   "source": "中文维基百科《棉鼠亚科》/《色鼠属》页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Geoxus": {
+   "cn": "地鸣鼠属",
+   "source": "中文维基百科《棉鼠亚科》/《色鼠属》页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Blarinomys": {
+   "cn": "巴西鼩鼠属",
+   "source": "中文维基百科《棉鼠亚科》/《色鼠属》页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Juscelinomys": {
+   "cn": "鳞尾原鼠属",
+   "source": "中文维基百科《棉鼠亚科》/《色鼠属》页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Oxymycterus": {
+   "cn": "洞鼠属",
+   "source": "中文维基百科《棉鼠亚科》/《色鼠属》页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Lenoxus": {
+   "cn": "秘鲁鼠属",
+   "source": "中文维基百科《棉鼠亚科》/《色鼠属》页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Scapteromys": {
+   "cn": "南美水鼠属",
+   "source": "中文维基百科《棉鼠亚科》/《色鼠属》页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Kunsia": {
+   "cn": "大长爪鼠属",
+   "source": "中文维基百科《棉鼠亚科》/《色鼠属》页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Calomys": {
+   "cn": "暮鼠属",
+   "source": "中文维基百科《棉鼠亚科》/《色鼠属》页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Eligmodontia": {
+   "cn": "芜鼠属",
+   "source": "中文维基百科《棉鼠亚科》/《色鼠属》页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Andalgalomys": {
+   "cn": "缠尾鼠属",
+   "source": "中文维基百科《棉鼠亚科》/《色鼠属》页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Graomys": {
+   "cn": "南美滩鼠属",
+   "source": "中文维基百科《棉鼠亚科》/《色鼠属》页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Salinomys": {
+   "cn": "萨林鼠属",
+   "source": "中文维基百科《棉鼠亚科》/《色鼠属》页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Phyllotis": {
+   "cn": "叶耳鼠属",
+   "source": "中文维基百科《棉鼠亚科》/《色鼠属》页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Auliscomys": {
+   "cn": "庭鼠属",
+   "source": "中文维基百科《棉鼠亚科》/《色鼠属》页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Galenomys": {
+   "cn": "寂鼠属",
+   "source": "中文维基百科《棉鼠亚科》/《色鼠属》页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Chinchillula": {
+   "cn": "灰鼠属",
+   "source": "中文维基百科《棉鼠亚科》/《色鼠属》页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Punomys": {
+   "cn": "秘鲁高原鼠属",
+   "source": "中文维基百科《棉鼠亚科》/《色鼠属》页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Andinomys": {
+   "cn": "安第斯鼠属",
+   "source": "中文维基百科《棉鼠亚科》/《色鼠属》页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Irenomys": {
+   "cn": "智利鼠属",
+   "source": "中文维基百科《棉鼠亚科》/《色鼠属》页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Euneomys": {
+   "cn": "巴塔戈尼亚灰鼠属",
+   "source": "中文维基百科《棉鼠亚科》/《色鼠属》页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Neotomys": {
+   "cn": "颖鼠属",
+   "source": "中文维基百科《棉鼠亚科》/《色鼠属》页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Reithrodon": {
+   "cn": "沟齿沙鼠属",
+   "source": "中文维基百科《棉鼠亚科》/《色鼠属》页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Neusticomys": {
+   "cn": "食鱼鼠属",
+   "source": "中文维基百科《棉鼠亚科》/《色鼠属》页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Rheomys": {
+   "cn": "涧鼠属",
+   "source": "中文维基百科《棉鼠亚科》/《色鼠属》页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Anotomys": {
+   "cn": "白耳渔鼠属",
+   "source": "中文维基百科《棉鼠亚科》/《色鼠属》页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Ichthyomys": {
+   "cn": "渔鼠属",
+   "source": "中文维基百科《棉鼠亚科》/《色鼠属》页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Abrothrix": {
+   "cn": "色鼠属",
+   "source": "中文维基百科《棉鼠亚科》/《色鼠属》页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Oecomys": {
+   "cn": "屋鼠属",
+   "source": "中文维基百科《棉鼠亚科》种类列表",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Microryzomys": {
+   "cn": "小稻鼠属",
+   "source": "中文维基百科《棉鼠亚科》种类列表",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Scolomys": {
+   "cn": "厄瓜多尔鬃鼠属",
+   "source": "中文维基百科《棉鼠亚科》种类列表",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Chilomys": {
+   "cn": "哥伦比亚林鼠属",
+   "source": "中文维基百科《棉鼠亚科》种类列表",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Abrawayaomys": {
+   "cn": "阔面仓鼠属",
+   "source": "中文维基百科《棉鼠亚科》种类列表",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Thomasomys": {
+   "cn": "南美岭鼠属",
+   "source": "中文维基百科《棉鼠亚科》种类列表",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Wilfredomys": {
+   "cn": "巴西岭鼠属",
+   "source": "中文维基百科《棉鼠亚科》种类列表",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Phaenomys": {
+   "cn": "里约稻鼠属",
+   "source": "中文维基百科《棉鼠亚科》种类列表",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Rhagomys": {
+   "cn": "桠鼠属",
+   "source": "中文维基百科《棉鼠亚科》种类列表",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Rhipidomys": {
+   "cn": "蹬鼠属",
+   "source": "中文维基百科《棉鼠亚科》种类列表",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Wiedomys": {
+   "cn": "红鼻鼠属",
+   "source": "中文维基百科《棉鼠亚科》种类列表",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Akodon": {
+   "cn": "南美原鼠属",
+   "source": "中文维基百科《棉鼠亚科》种类列表",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Bibimys": {
+   "cn": "绯鼻鼠属",
+   "source": "中文维基百科《棉鼠亚科》种类列表",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Podoxymys": {
+   "cn": "尖趾鼠属",
+   "source": "中文维基百科《棉鼠亚科》种类列表",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Thalpomys": {
+   "cn": "暖鼠属",
+   "source": "中文维基百科《棉鼠亚科》种类列表",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Notiomys": {
+   "cn": "南美长爪鼠属",
+   "source": "中文维基百科《棉鼠亚科》种类列表",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Baiomys": {
+   "cn": "侏鼠属",
+   "source": "中文维基百科《林鼠亚科》/《田鼠》页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Scotinomys": {
+   "cn": "褐鼷鼠属",
+   "source": "中文维基百科《林鼠亚科》/《田鼠》页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Neotoma": {
+   "cn": "林鼠属",
+   "source": "中文维基百科《林鼠亚科》/《田鼠》页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Xenomys": {
+   "cn": "白眉林鼠属",
+   "source": "中文维基百科《林鼠亚科》/《田鼠》页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Hodomys": {
+   "cn": "艾氏林鼠属",
+   "source": "中文维基百科《林鼠亚科》/《田鼠》页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Nelsonia": {
+   "cn": "纳氏林鼠属",
+   "source": "中文维基百科《林鼠亚科》/《田鼠》页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Ochrotomys": {
+   "cn": "赭鼠属",
+   "source": "中文维基百科《林鼠亚科》/《田鼠》页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Reithrodontomys": {
+   "cn": "美洲禾鼠属",
+   "source": "中文维基百科《林鼠亚科》/《田鼠》页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Onychomys": {
+   "cn": "沙居食蝗鼠属",
+   "source": "中文维基百科《林鼠亚科》/《田鼠》页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Neotomodon": {
+   "cn": "火山鼠属",
+   "source": "中文维基百科《林鼠亚科》/《田鼠》页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Podomys": {
+   "cn": "佛罗里达白足鼠属",
+   "source": "中文维基百科《林鼠亚科》/《田鼠》页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Isthmomys": {
+   "cn": "巴拿马鹿鼠属",
+   "source": "中文维基百科《林鼠亚科》/《田鼠》页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Habromys": {
+   "cn": "鹿鼠属",
+   "source": "中文维基百科《林鼠亚科》/《田鼠》页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Osgoodomys": {
+   "cn": "奥氏鼠属",
+   "source": "中文维基百科《林鼠亚科》/《田鼠》页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Arborimus": {
+   "cn": "赤树䶄属",
+   "source": "中文维基百科《林鼠亚科》/《田鼠》页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Chionomys": {
+   "cn": "白䶄属",
+   "source": "中文维基百科《林鼠亚科》/《田鼠》页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Dinaromys": {
+   "cn": "雪䶄属",
+   "source": "中文维基百科《林鼠亚科》/《田鼠》页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Hyperacrius": {
+   "cn": "长腿䶄属",
+   "source": "中文维基百科《林鼠亚科》/《田鼠》页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Lemmiscus": {
+   "cn": "灌丛田鼠属",
+   "source": "中文维基百科《林鼠亚科》/《田鼠》页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Neofiber": {
+   "cn": "圆尾麝鼠属",
+   "source": "中文维基百科《林鼠亚科》/《田鼠》页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Phenacomys": {
+   "cn": "树䶄属",
+   "source": "中文维基百科《林鼠亚科》/《田鼠》页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Prometheomys": {
+   "cn": "长爪䶄属",
+   "source": "中文维基百科《林鼠亚科》/《田鼠》页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Synaptomys": {
+   "cn": "泽旅鼠属",
+   "source": "中文维基百科《林鼠亚科》/《田鼠》页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Coleura": {
+   "cn": "东非鞘尾蝠属",
+   "source": "中文维基百科《鞘尾蝠科》/《犬吻蝠科》及属页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Cyttarops": {
+   "cn": "蜂眼蝠属",
+   "source": "中文维基百科《鞘尾蝠科》/《犬吻蝠科》及属页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Diclidurus": {
+   "cn": "灵蝠属",
+   "source": "中文维基百科《鞘尾蝠科》/《犬吻蝠科》及属页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Mosia": {
+   "cn": "暗鞘尾蝠属",
+   "source": "中文维基百科《鞘尾蝠科》/《犬吻蝠科》及属页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Saccolaimus": {
+   "cn": "囊喉墓蝠属",
+   "source": "中文维基百科《鞘尾蝠科》/《犬吻蝠科》及属页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Saccopteryx": {
+   "cn": "银线蝠属",
+   "source": "中文维基百科《鞘尾蝠科》/《犬吻蝠科》及属页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Molossus": {
+   "cn": "獒蝠属",
+   "source": "中文维基百科《鞘尾蝠科》/《犬吻蝠科》及属页面",
+   "status": "有维基页面依据",
+   "note": ""
+  },
+  "Choeropsis": {
+   "cn": "倭河马属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Tasmacetus": {
+   "cn": "塔喙鲸属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Alcelaphus": {
+   "cn": "礼氏狷羚属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Saiga": {
+   "cn": "高鼻羚羊属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Rupicapra": {
+   "cn": "臆羚属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Ovibos": {
+   "cn": "麝牛属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Philantomba": {
+   "cn": "侏麑羚属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Addax": {
+   "cn": "曲角羚属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Oryx": {
+   "cn": "长角羚属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Kobus": {
+   "cn": "水羚属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Tetracerus": {
+   "cn": "四角羚羊属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Blastocerus": {
+   "cn": "沼泽鹿属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Mazama": {
+   "cn": "短角鹿属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Hyemoschus": {
+   "cn": "水鼷鹿属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Moschiola": {
+   "cn": "斑鼷鹿属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Paramachaerodus": {
+   "cn": "副剑虎属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Myzopoda": {
+   "cn": "吸足蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Nycteris": {
+   "cn": "夜凹脸蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Mystacina": {
+   "cn": "短尾蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Diphylla": {
+   "cn": "毛腿吸血蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Phyllonycteris": {
+   "cn": "花蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Choeronycteris": {
+   "cn": "墨西哥长吻蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Hylonycteris": {
+   "cn": "长吻长舌蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Lichonycteris": {
+   "cn": "长齿长舌蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Musonycteris": {
+   "cn": "蕉蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Scleronycteris": {
+   "cn": "鼓颏长舌蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Lonchophylla": {
+   "cn": "尖叶长舌蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Platalina": {
+   "cn": "铲齿蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Lonchorhina": {
+   "cn": "剑鼻蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Macrotus": {
+   "cn": "美洲叶鼻蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Micronycteris": {
+   "cn": "南美大耳蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Trachops": {
+   "cn": "缨唇蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Phylloderma": {
+   "cn": "狭面矛吻蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Tonatia": {
+   "cn": "圆耳蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Chrotopterus": {
+   "cn": "绒假吸血蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Mimon": {
+   "cn": "美洲矛吻蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Rhinophylla": {
+   "cn": "叶吻蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Phyllops": {
+   "cn": "食花蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Pygoderma": {
+   "cn": "尾翼果蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Sphaeronycteris": {
+   "cn": "南美毬果蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Stenoderma": {
+   "cn": "红果蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Mesophylla": {
+   "cn": "间叶蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Sturnira": {
+   "cn": "黄肩蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Thyroptera": {
+   "cn": "盘翼蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Mormopterus": {
+   "cn": "怪翼犬吻蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Sauromys": {
+   "cn": "扁头蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Nyctiellus": {
+   "cn": "丽长腿蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Antrozous": {
+   "cn": "洞蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Rhogeessa": {
+   "cn": "美洲黄蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Hesperoptenus": {
+   "cn": "梓蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Nycticeius": {
+   "cn": "暮蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Scoteanax": {
+   "cn": "小蹄蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Scotozous": {
+   "cn": "拟伏翼属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Euderma": {
+   "cn": "花尾蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Mimetillus": {
+   "cn": "非洲偏颅蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Nyctophilus": {
+   "cn": "澳洲长耳蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Vespadelus": {
+   "cn": "澳洲林蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Aethalops": {
+   "cn": "菲果蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Alionycteris": {
+   "cn": "番果蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Balionycteris": {
+   "cn": "斑翅果蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Chironax": {
+   "cn": "黑冠果蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Dyacopterus": {
+   "cn": "棕榈果蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Haplonycteris": {
+   "cn": "简果蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Latidens": {
+   "cn": "偏齿果蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Otopteropus": {
+   "cn": "大耳果蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Penthetor": {
+   "cn": "短吻果蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Thoopterus": {
+   "cn": "捷果蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Ptenochirus": {
+   "cn": "沟齿果蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Eidolon": {
+   "cn": "黄毛果蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Epomophorus": {
+   "cn": "颈囊果蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Epomops": {
+   "cn": "饰肩果蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Hypsignathus": {
+   "cn": "锤头果蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Nanonycteris": {
+   "cn": "侏果蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Megaloglossus": {
+   "cn": "非洲长舌果蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Myonycteris": {
+   "cn": "领果蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Plerotes": {
+   "cn": "安氏果蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Casinycteris": {
+   "cn": "短腭果蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Scotonycteris": {
+   "cn": "灰果蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Aproteles": {
+   "cn": "豕果蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Dobsonia": {
+   "cn": "裸背果蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Boneia": {
+   "cn": "宽腭狐蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Harpyionycteris": {
+   "cn": "多尖齿果蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Syconycteris": {
+   "cn": "无花果蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Notopteris": {
+   "cn": "长尾果蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Nyctimene": {
+   "cn": "管鼻果蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Paranyctimene": {
+   "cn": "副管鼻果蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Melonycteris": {
+   "cn": "猪形果蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Pteralopex": {
+   "cn": "锥齿狐蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Acerodon": {
+   "cn": "利齿狐蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Neopteryx": {
+   "cn": "细齿狐蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Styloctenium": {
+   "cn": "花面狐蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Cloeotis": {
+   "cn": "非洲三叉蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Rhinonicteris": {
+   "cn": "金蹄蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Triaenops": {
+   "cn": "波斯叶鼻蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Rhinopoma": {
+   "cn": "鼠尾蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Chaetophractus": {
+   "cn": "毛犰狳属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Euphractus": {
+   "cn": "六带犰狳属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Zaedyus": {
+   "cn": "小犰狳属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Cabassous": {
+   "cn": "裸尾犰狳属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Priodontes": {
+   "cn": "大犰狳属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Tolypeutes": {
+   "cn": "三带犰狳属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Dasykaluta": {
+   "cn": "西澳袋鼬属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Neophascogale": {
+   "cn": "长爪袋鼬属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Parantechinus": {
+   "cn": "斑袋鼬属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Phascolosorex": {
+   "cn": "革囊袋鼬属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Pseudantechinus": {
+   "cn": "宽足带鼩属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Murexia": {
+   "cn": "林袋鼬属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Planigale": {
+   "cn": "侏袋鼬属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Ningaui": {
+   "cn": "里氏袋鼬属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Sminthopsis": {
+   "cn": "狭足袋鼩属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Myrmecobius": {
+   "cn": "袋食蚁兽属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Thylacinus": {
+   "cn": "袋狼属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Caluromys": {
+   "cn": "绵毛负鼠亚属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Caluromysiops": {
+   "cn": "黑肩负鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Chironectes": {
+   "cn": "蹼足负鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Didelphis": {
+   "cn": "负鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Lutreolina": {
+   "cn": "粗尾负鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Philander": {
+   "cn": "林负鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Marmosa": {
+   "cn": "鼠负鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Monodelphis": {
+   "cn": "短尾负鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Metachirus": {
+   "cn": "四眼负鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Chacodelphys": {
+   "cn": "倭负鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Cryptonanus": {
+   "cn": "新敏负鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Gracilinanus": {
+   "cn": "袋负鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Lestodelphys": {
+   "cn": "草地负鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Marmosops": {
+   "cn": "细负鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Thylamys": {
+   "cn": "粗尾鼠负鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Glironia": {
+   "cn": "雅负鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Burramys": {
+   "cn": "山袋貂属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Cercartetus": {
+   "cn": "侏袋貂属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Hypsiprymnodon": {
+   "cn": "麝袋鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Dendrolagus": {
+   "cn": "树袋鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Thylogale": {
+   "cn": "丛林袋鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Dorcopsis": {
+   "cn": "林袋鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Lagorchestes": {
+   "cn": "兔袋鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Onychogalea": {
+   "cn": "甲尾袋鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Setonix": {
+   "cn": "短尾矮袋鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Wallabia": {
+   "cn": "沙袋鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Aepyprymnus": {
+   "cn": "赤褐袋鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Bettongia": {
+   "cn": "草原袋鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Caloprymnus": {
+   "cn": "荒漠袋鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Potorous": {
+   "cn": "长鼻袋鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Acrobates": {
+   "cn": "树顶袋貂属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Distoechurus": {
+   "cn": "羽尾袋貂属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Dactylonax": {
+   "cn": "长指袋貂属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Gymnobelideus": {
+   "cn": "利氏袋鼯属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Hemibelideus": {
+   "cn": "粗尾袋貂属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Petauroides": {
+   "cn": "大袋鼯属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Tous": {
+   "cn": "滑翔袋鼯属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Pseudochirulus": {
+   "cn": "小环尾袋貂属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Tarsipes": {
+   "cn": "长吻袋貂属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Ailurops": {
+   "cn": "袋猫属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Spilocuscus": {
+   "cn": "斑卷尾袋貂属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Wyulda": {
+   "cn": "鳞尾袋狸属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Lasiorhinus": {
+   "cn": "毛吻袋熊属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Podogymnura": {
+   "cn": "裸足猬属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Diplomesodon": {
+   "cn": "斑麝鼩属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Feroculus": {
+   "cn": "长爪鼩属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Palawanosorex": {
+   "cn": "巴拉望苔鼩属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Paracrocidura": {
+   "cn": "斯里兰卡鼩鼱属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Ruwenzorisorex": {
+   "cn": "东非鼩鼱属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Scutisorex": {
+   "cn": "盔鼩鼱属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Solisorex": {
+   "cn": "斯里兰卡长爪鼩鼱属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Sylvisorex": {
+   "cn": "林鼩鼱属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Congosorex": {
+   "cn": "鼠鼩属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Myosorex": {
+   "cn": "鼠鼩鼱属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Surdisorex": {
+   "cn": "聋鼠鼩鼱属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Cryptotis": {
+   "cn": "南美小麝鼩属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Megasorex": {
+   "cn": "墨西哥大鼩鼱属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Notiosorex": {
+   "cn": "荒漠鼩鼱属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Condylura": {
+   "cn": "星鼻鼹属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Galemys": {
+   "cn": "鼬鼹属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Parascalops": {
+   "cn": "毛尾鼹属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Scalopus": {
+   "cn": "美洲鼹属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Scapanus": {
+   "cn": "西鼹属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Dymecodon": {
+   "cn": "毛吻鼩鼹属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Neurotrichus": {
+   "cn": "北美鼩鼹属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Urotrichus": {
+   "cn": "日本鼩鼹属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Nesophontes": {
+   "cn": "岛鼯属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Dendrohyrax": {
+   "cn": "树蹄兔属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Heterohyrax": {
+   "cn": "岩蹄兔属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Procavia": {
+   "cn": "蹄兔属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Caprolagus": {
+   "cn": "粗毛兔属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Nesolagus": {
+   "cn": "苏门答腊兔属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Prolagus": {
+   "cn": "原鼠兔属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Elephantulus": {
+   "cn": "象鼩属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Galegeeska": {
+   "cn": "索马里象鼩属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Macroscelides": {
+   "cn": "巨泡象鼩属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Petrodromus": {
+   "cn": "岩象鼩属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Rhynchocyon": {
+   "cn": "东非象鼩属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Ornithorhynchus": {
+   "cn": "鸭嘴兽属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Tachyglossus": {
+   "cn": "针鼹属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Notoryctes": {
+   "cn": "袋鼹属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Caenolestes": {
+   "cn": "鼩负鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Rhyncholestes": {
+   "cn": "智利袋鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Chaeropus": {
+   "cn": "豚足袋狸属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Microperoryctes": {
+   "cn": "鼠袋狸属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Rhynchomeles": {
+   "cn": "岛袋狸属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Perameles": {
+   "cn": "袋狸属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Peroryctes": {
+   "cn": "新几内亚袋狸属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Macrotis": {
+   "cn": "兔耳袋狸属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Dicerorhinus": {
+   "cn": "双角犀属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Diceros": {
+   "cn": "黑犀属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Choloepus": {
+   "cn": "二趾树懒属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Myrmecophaga": {
+   "cn": "食蚁兽属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Archaeolemur": {
+   "cn": "古狐猴属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Megaladapis": {
+   "cn": "巨狐猴属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Palaeopropithecus": {
+   "cn": "古原狐猴属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Ctenodactylus": {
+   "cn": "梳齿鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Felovia": {
+   "cn": "沟齿梳趾鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Massoutiera": {
+   "cn": "撒哈拉梳趾鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Pectinator": {
+   "cn": "软毛梳趾鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Galea": {
+   "cn": "黄齿豚鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Microcavia": {
+   "cn": "小豚鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Dolichotis": {
+   "cn": "长耳豚鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Myoprocta": {
+   "cn": "长尾刺豚鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Lagidium": {
+   "cn": "山毛绒鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Dinomys": {
+   "cn": "长尾豚鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Chaetomys": {
+   "cn": "细棘豪猪属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Coendou": {
+   "cn": "卷尾豪猪属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Abrocoma": {
+   "cn": "大栗鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Cuscomys": {
+   "cn": "库斯科栗鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Ctenomys": {
+   "cn": "栉鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Capromys": {
+   "cn": "硬毛鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Geocapromys": {
+   "cn": "短尾硬毛鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Mesocapromys": {
+   "cn": "黏巢硬毛鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Mysateles": {
+   "cn": "小巧硬毛鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Hexolobodon": {
+   "cn": "伪硬毛鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Isolobodon": {
+   "cn": "波多黎各鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Plagiodontia": {
+   "cn": "斜齿硬毛鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Carterodon": {
+   "cn": "强齿棘鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Dactylomys": {
+   "cn": "长指鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Diplomys": {
+   "cn": "棘鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Echimys": {
+   "cn": "树棘鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Isothrix": {
+   "cn": "匀棘鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Kannabateomys": {
+   "cn": "苇棘鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Lonchothrix": {
+   "cn": "簇尾树棘鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Makalata": {
+   "cn": "胄树棘鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Mesomys": {
+   "cn": "中棘鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Olallamys": {
+   "cn": "竹丛鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Pattonomys": {
+   "cn": "巴顿树鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Phyllomys": {
+   "cn": "大西洋树鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Santamartamys": {
+   "cn": "红冠树鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Toromys": {
+   "cn": "陶罗鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Callistomys": {
+   "cn": "树鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Hoplomys": {
+   "cn": "盔棘鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Myocastor": {
+   "cn": "海狸鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Proechimys": {
+   "cn": "地棘鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Thrichomys": {
+   "cn": "隐棘鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Clyomys": {
+   "cn": "喜棘鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Euryzygomatomys": {
+   "cn": "宽弓棘鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Trinomys": {
+   "cn": "大西洋棘鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Boromys": {
+   "cn": "古巴穴鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Brotomys": {
+   "cn": "可食鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Heteropsomys": {
+   "cn": "穴鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Aconaemys": {
+   "cn": "岩八齿鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Octodon": {
+   "cn": "八齿鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Octodontomys": {
+   "cn": "八齿栉鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Octomys": {
+   "cn": "毛绒鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Pipanacoctomys": {
+   "cn": "皮帕纳科毛绒鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Spalacopus": {
+   "cn": "鼢足鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Tympanoctomys": {
+   "cn": "鼓耳毛绒鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Bathyergus": {
+   "cn": "滨鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Cryptomys": {
+   "cn": "隐滨鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Fukomys": {
+   "cn": "富库滨鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Georychus": {
+   "cn": "开普敦滨鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Heliophobius": {
+   "cn": "银滨鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Heterocephalus": {
+   "cn": "裸滨鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Petromus": {
+   "cn": "岩鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Aplodontia": {
+   "cn": "山河狸属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Glirulus": {
+   "cn": "日本睡鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Graphiurus": {
+   "cn": "非洲睡鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Myomimus": {
+   "cn": "鼠尾睡鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Selevinia": {
+   "cn": "荒漠睡鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Exilisciurus": {
+   "cn": "平原矮松鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Prosciurillus": {
+   "cn": "西里伯斯松鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Ictidomys": {
+   "cn": "十三线地松鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Myosciurus": {
+   "cn": "非洲小松鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Atlantoxerus": {
+   "cn": "旱地松鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Anomalurus": {
+   "cn": "鳞尾松鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Idiurus": {
+   "cn": "小鳞尾飞鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Zenkerella": {
+   "cn": "无飞鳞尾松鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Pedetes": {
+   "cn": "跳兔属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Cratogeomys": {
+   "cn": "火山囊鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Geomys": {
+   "cn": "东囊鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Heterogeomys": {
+   "cn": "异囊鼠亚属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Orthogeomys": {
+   "cn": "粗毛囊鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Pappogeomys": {
+   "cn": "墨西哥囊鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Zygogeomys": {
+   "cn": "裸尾囊鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Thomomys": {
+   "cn": "平齿囊鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Dipodomys": {
+   "cn": "更格卢鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Microdipodops": {
+   "cn": "小更格卢鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Heteromys": {
+   "cn": "林棘鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Chaetodipus": {
+   "cn": "刚毛囊鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Perognathus": {
+   "cn": "小囊鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Allactodipus": {
+   "cn": "沙漠跳鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Eremodipus": {
+   "cn": "荒漠跳鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Paradipus": {
+   "cn": "梳趾跳鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Napaeozapus": {
+   "cn": "缘木林跳鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Zapus": {
+   "cn": "美洲林跳鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Calomyscus": {
+   "cn": "丽仓鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Stenocranius": {
+   "cn": "狭颅田鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Clethrionomys": {
+   "cn": "䶄属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Paynomys": {
+   "cn": "安第斯长爪鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Brucepattersonius": {
+   "cn": "布鲁斯鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Deltamys": {
+   "cn": "德尔塔侏稻鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Thaptomys": {
+   "cn": "塔普草鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Neomicroxus": {
+   "cn": "小体鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Aegialomys": {
+   "cn": "海岸稻鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Amphinectomys": {
+   "cn": "两栖鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Antillomys": {
+   "cn": "安的列斯稻鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Cerradomys": {
+   "cn": "塞拉多稻鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Drymoreomys": {
+   "cn": "德拉莫森林鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Eremoryzomys": {
+   "cn": "灰稻鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Euryoryzomys": {
+   "cn": "尤里稻鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Handleyomys": {
+   "cn": "汉氏稻鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Hylaeamys": {
+   "cn": "林稻鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Lundomys": {
+   "cn": "伦氏两栖鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Megalomys": {
+   "cn": "巨稻鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Microakodontomys": {
+   "cn": "过渡态小齿鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Mindomys": {
+   "cn": "明多稻鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Oreoryzomys": {
+   "cn": "奥利奥稻鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Sooretamys": {
+   "cn": "芦苇地稻鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Transandinomys": {
+   "cn": "长须稻鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Calassomys": {
+   "cn": "卡拉斯鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Loxodontomys": {
+   "cn": "大耳小攀鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Tapecomys": {
+   "cn": "塔派克鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Aepeomys": {
+   "cn": "隆鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Nyctomys": {
+   "cn": "夜鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Otonyctomys": {
+   "cn": "小齿夕鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Ototylomys": {
+   "cn": "大耳攀鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Tylomys": {
+   "cn": "美洲攀鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Deomys": {
+   "cn": "刚果攀鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Lophuromys": {
+   "cn": "刚毛鼠亚属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Uranomys": {
+   "cn": "白腹蓬毛鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Ammodillus": {
+   "cn": "鳞掌沙鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Desmodilliscus": {
+   "cn": "兜沙鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Pachyuromys": {
+   "cn": "肥尾沙鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Microdillus": {
+   "cn": "索马里沙鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Sekeetamys": {
+   "cn": "蓬尾沙鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Taterillus": {
+   "cn": "小裸跖沙鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Gerbilliscus": {
+   "cn": "非洲沙鼠亚属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Tatera": {
+   "cn": "大裸跖沙鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Leimacomys": {
+   "cn": "溜攀鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Lophiomys": {
+   "cn": "冠鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Tokudaia": {
+   "cn": "裔鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Dasymys": {
+   "cn": "非洲湿鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Dephomys": {
+   "cn": "西非大鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Desmomys": {
+   "cn": "束鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Golunda": {
+   "cn": "印度灌木鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Grammomys": {
+   "cn": "线鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Hybomys": {
+   "cn": "驼鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Lemniscomys": {
+   "cn": "条纹草鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Mylomys": {
+   "cn": "非洲沟齿鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Oenomys": {
+   "cn": "褐鼻鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Rhabdomys": {
+   "cn": "纹鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Stochomys": {
+   "cn": "矢鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Thallomys": {
+   "cn": "青毛鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Thamnomys": {
+   "cn": "灌丛鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Abeomelomys": {
+   "cn": "高原鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Anisomys": {
+   "cn": "新几内亚大鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Conilurus": {
+   "cn": "澳洲林鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Coryphomys": {
+   "cn": "盔鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Crossomys": {
+   "cn": "无耳水鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Haeromys": {
+   "cn": "倭树鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Hydromys": {
+   "cn": "水鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Hyomys": {
+   "cn": "粗尾鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Leggadina": {
+   "cn": "短吻蝠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Leporillus": {
+   "cn": "刺巢鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Leptomys": {
+   "cn": "长足水鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Lorentzimys": {
+   "cn": "新几内亚跳鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Macruromys": {
+   "cn": "小齿鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Mallomys": {
+   "cn": "滑尾鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Mammelomys": {
+   "cn": "麦马花尾鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Mastacomys": {
+   "cn": "宽齿鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Melomys": {
+   "cn": "裸尾鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Mesembriomys": {
+   "cn": "兔形鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Microhydromys": {
+   "cn": "小水鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Notomys": {
+   "cn": "澳洲弹鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Parahydromys": {
+   "cn": "粗毛水鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Paraleptomys": {
+   "cn": "新几内亚水鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Pseudomys": {
+   "cn": "拟鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Rhynchomys": {
+   "cn": "长吻鼩形鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Solomys": {
+   "cn": "阳鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Soricomys": {
+   "cn": "鼩鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Uromys": {
+   "cn": "大裸尾鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Xenuromys": {
+   "cn": "拟林鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Xeromys": {
+   "cn": "伪沼鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Malacomys": {
+   "cn": "非洲潭鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Diomys": {
+   "cn": "长嘴鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Millardia": {
+   "cn": "柔毛鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Otomys": {
+   "cn": "非洲沼鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Crateromys": {
+   "cn": "狐尾云鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Musseromys": {
+   "cn": "菲律宾树鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Colomys": {
+   "cn": "居鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Heimyscus": {
+   "cn": "非洲烟鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Hylomyscus": {
+   "cn": "林柔毛鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Mastomys": {
+   "cn": "多乳头鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Myomyscus": {
+   "cn": "软毛鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Nilopegamys": {
+   "cn": "尼罗鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Ochromyscus": {
+   "cn": "淡黄白爪鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Serengetimys": {
+   "cn": "矮多乳头鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Stenocephalemys": {
+   "cn": "狭颅鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Zelotomys": {
+   "cn": "妒鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Anonymomys": {
+   "cn": "棉兰老鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Crunomys": {
+   "cn": "井鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Diplothrix": {
+   "cn": "琉球鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Echiothrix": {
+   "cn": "西里伯斯刚毛鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Eropeplus": {
+   "cn": "西里伯斯柔毛鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Halmaheramys": {
+   "cn": "哈马黑拉鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Kadarsanomys": {
+   "cn": "爪哇鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Komodomys": {
+   "cn": "卡莫鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Lenomys": {
+   "cn": "纱罗鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Lenothrix": {
+   "cn": "柔毛犬鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Limnomys": {
+   "cn": "塘鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Margaretamys": {
+   "cn": "玛氏鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Melasmothrix": {
+   "cn": "小鼩鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Palawanomys": {
+   "cn": "巴拉望软毛鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Papagomys": {
+   "cn": "弗洛勒斯鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Paucidentomys": {
+   "cn": "寡齿鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Paulamys": {
+   "cn": "弗洛雷斯长鼻鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Srilankamys": {
+   "cn": "斯里兰卡鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Sundamys": {
+   "cn": "大巽他鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Taeromys": {
+   "cn": "西里伯斯鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Tarsomys": {
+   "cn": "扁颅鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Tateomys": {
+   "cn": "塔特鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Tryphomys": {
+   "cn": "娇鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Waiomys": {
+   "cn": "高山水鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Beamys": {
+   "cn": "长尾巨鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Dendroprionomys": {
+   "cn": "树攀鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Malacothrix": {
+   "cn": "长耳攀鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Megadendromus": {
+   "cn": "大攀鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Prionomys": {
+   "cn": "道氏攀鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Hypogeomys": {
+   "cn": "马岛仓鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Delanymys": {
+   "cn": "德拉尼鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Petromyscus": {
+   "cn": "岩攀鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Platacanthomys": {
+   "cn": "刺山鼠属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Ptilocercus": {
+   "cn": "笔尾树鼩属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Anathana": {
+   "cn": "印度树鼩属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Dendrogale": {
+   "cn": "细尾树鼩属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Hydrodamalis": {
+   "cn": "巨儒艮属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Trichechus": {
+   "cn": "海牛属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  },
+  "Orycteropus": {
+   "cn": "土豚属",
+   "source": "Wikidata P225 + 中文标签",
+   "status": "Wikidata中文标签",
+   "note": "由 Wikidata 中文标签批量导入；繁体已转简体"
+  }
+ }
+}

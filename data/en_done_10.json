@@ -1,0 +1,430 @@
+[
+    {
+        "cn": "智利臭鼬（吉布索尼亚种）",
+        "en": "Molina's Hog-nosed Skunk (subspecies gibsoni)"
+    },
+    {
+        "cn": "智利臭鼬（伊恩卡亚种）",
+        "en": "Molina's Hog-nosed Skunk (subspecies inca)"
+    },
+    {
+        "cn": "智利臭鼬（梅恩多苏斯亚种）",
+        "en": "Molina's Hog-nosed Skunk (subspecies mendosus)"
+    },
+    {
+        "cn": "智利臭鼬（普罗特乌斯亚种）",
+        "en": "Molina's Hog-nosed Skunk (subspecies proteus)"
+    },
+    {
+        "cn": "智利臭鼬（雷克斯亚种）",
+        "en": "Molina's Hog-nosed Skunk (subspecies rex)"
+    },
+    {
+        "cn": "智利臭鼬（苏福卡恩斯亚种）",
+        "en": "Molina's Hog-nosed Skunk (subspecies suffocans)"
+    },
+    {
+        "cn": "马来臭獾（指名亚种）",
+        "en": "Sunda Stink Badger (nominate subspecies)"
+    },
+    {
+        "cn": "马来臭獾（卢西费尔亚种）",
+        "en": "Sunda Stink Badger (subspecies lucifer)"
+    },
+    {
+        "cn": "马来臭獾（奥卢拉亚种）",
+        "en": "Sunda Stink Badger (subspecies ollula)"
+    },
+    {
+        "cn": "浣熊（指名亚种）",
+        "en": "Raccoon (nominate subspecies)"
+    },
+    {
+        "cn": "佛罗里达浣熊",
+        "en": "Florida Raccoon"
+    },
+    {
+        "cn": "墨西哥浣熊",
+        "en": "Mexican Raccoon"
+    },
+    {
+        "cn": "浣熊（奥斯皮卡图斯亚种）",
+        "en": "Raccoon (subspecies auspicatus)"
+    },
+    {
+        "cn": "浣熊（埃克斯塞尔苏斯亚种）",
+        "en": "Raccoon (subspecies excelsus)"
+    },
+    {
+        "cn": "浣熊（夫斯西佩斯亚种）",
+        "en": "Raccoon (subspecies fuscipes)"
+    },
+    {
+        "cn": "浣熊（格洛韦拉莱尼亚种）",
+        "en": "Raccoon (subspecies gloveralleni)"
+    },
+    {
+        "cn": "浣熊（格里内利亚种）",
+        "en": "Raccoon (subspecies grinnelli)"
+    },
+    {
+        "cn": "浣熊（希尔图斯亚种）",
+        "en": "Raccoon (subspecies hirtus)"
+    },
+    {
+        "cn": "浣熊（伊恩卡乌图斯亚种）",
+        "en": "Raccoon (subspecies incautus)"
+    },
+    {
+        "cn": "浣熊（伊内斯佩拉图斯亚种）",
+        "en": "Raccoon (subspecies inesperatus)"
+    },
+    {
+        "cn": "浣熊（伊恩苏拉里斯亚种）",
+        "en": "Raccoon (subspecies insularis)"
+    },
+    {
+        "cn": "浣熊（利托雷乌斯亚种）",
+        "en": "Raccoon (subspecies litoreus)"
+    },
+    {
+        "cn": "浣熊（马里努斯亚种）",
+        "en": "Raccoon (subspecies marinus)"
+    },
+    {
+        "cn": "浣熊（马伊纳尔迪亚种）",
+        "en": "Raccoon (subspecies maynardi)"
+    },
+    {
+        "cn": "浣熊（梅加洛多乌斯亚种）",
+        "en": "Raccoon (subspecies megalodous)"
+    },
+    {
+        "cn": "浣熊（帕西菲库斯亚种）",
+        "en": "Raccoon (subspecies pacificus)"
+    },
+    {
+        "cn": "浣熊（帕利杜斯亚种）",
+        "en": "Raccoon (subspecies pallidus)"
+    },
+    {
+        "cn": "浣熊（普索拉亚种）",
+        "en": "Raccoon (subspecies psora)"
+    },
+    {
+        "cn": "浣熊（普米卢斯亚种）",
+        "en": "Raccoon (subspecies pumilus)"
+    },
+    {
+        "cn": "浣熊（西穆斯亚种）",
+        "en": "Raccoon (subspecies simus)"
+    },
+    {
+        "cn": "浣熊（瓦恩科乌韦尔恩西斯亚种）",
+        "en": "Raccoon (subspecies vancouverensis)"
+    },
+    {
+        "cn": "食蟹浣熊（埃卡托里阿利斯亚种）",
+        "en": "Crab-eating Raccoon (subspecies aequatorialis)"
+    },
+    {
+        "cn": "食蟹浣熊（指名亚种）",
+        "en": "Crab-eating Raccoon (nominate subspecies)"
+    },
+    {
+        "cn": "食蟹浣熊（尼格里佩斯亚种）",
+        "en": "Crab-eating Raccoon (subspecies nigripes)"
+    },
+    {
+        "cn": "食蟹浣熊（帕纳姆恩西斯亚种）",
+        "en": "Crab-eating Raccoon (subspecies panamensis)"
+    },
+    {
+        "cn": "长鼻浣熊（指名亚种）",
+        "en": "South American Coati (nominate subspecies)"
+    },
+    {
+        "cn": "玻利维亚长鼻浣熊",
+        "en": "Bolivian South American Coati"
+    },
+    {
+        "cn": "巴拉圭长鼻浣熊",
+        "en": "Paraguayan South American Coati"
+    },
+    {
+        "cn": "长鼻浣熊（阿里卡纳亚种）",
+        "en": "South American Coati (subspecies aricana)"
+    },
+    {
+        "cn": "长鼻浣熊（卡恩达塞亚种）",
+        "en": "South American Coati (subspecies candace)"
+    },
+    {
+        "cn": "长鼻浣熊（西内拉斯塞恩斯亚种）",
+        "en": "South American Coati (subspecies cinerascens)"
+    },
+    {
+        "cn": "长鼻浣熊（多尔萨利斯亚种）",
+        "en": "South American Coati (subspecies dorsalis)"
+    },
+    {
+        "cn": "长鼻浣熊（马恩伊乌姆亚种）",
+        "en": "South American Coati (subspecies manium)"
+    },
+    {
+        "cn": "长鼻浣熊（莫恩塔纳亚种）",
+        "en": "South American Coati (subspecies montana)"
+    },
+    {
+        "cn": "长鼻浣熊（基库阿亚种）",
+        "en": "South American Coati (subspecies quichua)"
+    },
+    {
+        "cn": "长鼻浣熊（索利塔里斯亚种）",
+        "en": "South American Coati (subspecies solitaris)"
+    },
+    {
+        "cn": "长鼻浣熊（斯帕迪塞阿亚种）",
+        "en": "South American Coati (subspecies spadicea)"
+    },
+    {
+        "cn": "长鼻浣熊（维塔亚种）",
+        "en": "South American Coati (subspecies vittata)"
+    },
+    {
+        "cn": "白鼻浣熊（莫拉里斯亚种）",
+        "en": "White-nosed Coati (subspecies molaris)"
+    },
+    {
+        "cn": "白鼻浣熊（指名亚种）",
+        "en": "White-nosed Coati (nominate subspecies)"
+    },
+    {
+        "cn": "白鼻浣熊（内尔索尼亚种）",
+        "en": "White-nosed Coati (subspecies nelsoni)"
+    },
+    {
+        "cn": "白鼻浣熊（尤卡塔尼卡亚种）",
+        "en": "White-nosed Coati (subspecies yucatanica)"
+    },
+    {
+        "cn": "奥凌戈（赫尔斯赫克奥维特齐亚种）",
+        "en": "Olinguito (subspecies hershkovitzi)"
+    },
+    {
+        "cn": "奥凌戈（指名亚种）",
+        "en": "Olinguito (nominate subspecies)"
+    },
+    {
+        "cn": "奥凌戈（奥斯博尔尼亚种）",
+        "en": "Olinguito (subspecies osborni)"
+    },
+    {
+        "cn": "奥凌戈（鲁贝尔亚种）",
+        "en": "Olinguito (subspecies ruber)"
+    },
+    {
+        "cn": "安第斯犬浣熊（指名亚种）",
+        "en": "Andean Olingo (nominate subspecies)"
+    },
+    {
+        "cn": "安第斯犬浣熊（奥里诺穆斯亚种）",
+        "en": "Andean Olingo (subspecies orinomus)"
+    },
+    {
+        "cn": "巴拿马犬浣熊（指名亚种）",
+        "en": "Allen's Olingo (nominate subspecies)"
+    },
+    {
+        "cn": "巴拿马犬浣熊（贝达尔迪亚种）",
+        "en": "Allen's Olingo (subspecies beddardi)"
+    },
+    {
+        "cn": "蓬尾浣熊（阿里佐恩恩西斯亚种）",
+        "en": "Ring-tailed Cat (subspecies arizonensis)"
+    },
+    {
+        "cn": "蓬尾浣熊（指名亚种）",
+        "en": "Ring-tailed Cat (nominate subspecies)"
+    },
+    {
+        "cn": "蓬尾浣熊（博莱伊亚种）",
+        "en": "Ring-tailed Cat (subspecies bolei)"
+    },
+    {
+        "cn": "蓬尾浣熊（科恩西图斯亚种）",
+        "en": "Ring-tailed Cat (subspecies consitus)"
+    },
+    {
+        "cn": "蓬尾浣熊（弗拉武斯亚种）",
+        "en": "Ring-tailed Cat (subspecies flavus)"
+    },
+    {
+        "cn": "蓬尾浣熊（伊恩苏利科拉亚种）",
+        "en": "Ring-tailed Cat (subspecies insulicola)"
+    },
+    {
+        "cn": "蓬尾浣熊（马克多乌加利亚种）",
+        "en": "Ring-tailed Cat (subspecies macdougalli)"
+    },
+    {
+        "cn": "蓬尾浣熊（内瓦德恩西斯亚种）",
+        "en": "Ring-tailed Cat (subspecies nevadensis)"
+    },
+    {
+        "cn": "蓬尾浣熊（奥克塔武斯亚种）",
+        "en": "Ring-tailed Cat (subspecies octavus)"
+    },
+    {
+        "cn": "蓬尾浣熊（帕尔马里乌斯亚种）",
+        "en": "Ring-tailed Cat (subspecies palmarius)"
+    },
+    {
+        "cn": "蓬尾浣熊（拉普托尔亚种）",
+        "en": "Ring-tailed Cat (subspecies raptor)"
+    },
+    {
+        "cn": "蓬尾浣熊（萨克西科拉亚种）",
+        "en": "Ring-tailed Cat (subspecies saxicola)"
+    },
+    {
+        "cn": "蓬尾浣熊（维莱蒂亚种）",
+        "en": "Ring-tailed Cat (subspecies willetti)"
+    },
+    {
+        "cn": "蓬尾浣熊（尤马恩恩西斯亚种）",
+        "en": "Ring-tailed Cat (subspecies yumanensis)"
+    },
+    {
+        "cn": "中美洲环尾浣熊（拉特拉恩斯亚种）",
+        "en": "Cacomistle (subspecies latrans)"
+    },
+    {
+        "cn": "中美洲环尾浣熊（诺蒂努斯亚种）",
+        "en": "Cacomistle (subspecies notinus)"
+    },
+    {
+        "cn": "中美洲环尾浣熊（奥阿克萨克恩西斯亚种）",
+        "en": "Cacomistle (subspecies oaxacensis)"
+    },
+    {
+        "cn": "中美洲环尾浣熊（指名亚种）",
+        "en": "Cacomistle (nominate subspecies)"
+    },
+    {
+        "cn": "中美洲环尾浣熊（瓦里阿比利斯亚种）",
+        "en": "Cacomistle (subspecies variabilis)"
+    },
+    {
+        "cn": "蜜熊（指名亚种）",
+        "en": "Kinkajou (nominate subspecies)"
+    },
+    {
+        "cn": "中美蜜熊",
+        "en": "Central American Kinkajou"
+    },
+    {
+        "cn": "蜜熊（卡帕德恩西斯亚种）",
+        "en": "Kinkajou (subspecies chapadensis)"
+    },
+    {
+        "cn": "蜜熊（梅加洛图斯亚种）",
+        "en": "Kinkajou (subspecies megalotus)"
+    },
+    {
+        "cn": "蜜熊（梅里德恩西斯亚种）",
+        "en": "Kinkajou (subspecies meridensis)"
+    },
+    {
+        "cn": "蜜熊（莫德斯图斯亚种）",
+        "en": "Kinkajou (subspecies modestus)"
+    },
+    {
+        "cn": "蜜熊（诺克图尔努斯亚种）",
+        "en": "Kinkajou (subspecies nocturnus)"
+    },
+    {
+        "cn": "蜜熊（普雷赫恩西利斯亚种）",
+        "en": "Kinkajou (subspecies prehensilis)"
+    },
+    {
+        "cn": "小熊猫（指名亚种）",
+        "en": "Red Panda (nominate subspecies)"
+    },
+    {
+        "cn": "西部北海狮",
+        "en": "Western Steller Sea Lion"
+    },
+    {
+        "cn": "东部北海狮",
+        "en": "Eastern Steller Sea Lion"
+    },
+    {
+        "cn": "海狗（指名亚种）",
+        "en": "Northern Fur Seal (nominate subspecies)"
+    },
+    {
+        "cn": "阿拉斯加海狗",
+        "en": "Alaskan Northern Fur Seal"
+    },
+    {
+        "cn": "南非海狗（多里费鲁斯亚种）",
+        "en": "Cape Fur Seal (subspecies doriferus)"
+    },
+    {
+        "cn": "南非海狗（指名亚种）",
+        "en": "Cape Fur Seal (nominate subspecies)"
+    },
+    {
+        "cn": "太平洋海象",
+        "en": "Pacific Walrus"
+    },
+    {
+        "cn": "大西洋海象",
+        "en": "Atlantic Walrus"
+    },
+    {
+        "cn": "港海豹（梅洛恩埃亚种）",
+        "en": "Harbour Seal (subspecies mellonae)"
+    },
+    {
+        "cn": "港海豹（里卡尔德伊亚种）",
+        "en": "Harbour Seal (subspecies richardii)"
+    },
+    {
+        "cn": "港海豹（指名亚种）",
+        "en": "Harbour Seal (nominate subspecies)"
+    },
+    {
+        "cn": "环斑海豹（指名亚种）",
+        "en": "Ringed Seal (nominate subspecies)"
+    },
+    {
+        "cn": "波的尼亚环斑海豹",
+        "en": "Bothnian Ringed Seal"
+    },
+    {
+        "cn": "拉多加环斑海豹",
+        "en": "Ladoga Ringed Seal"
+    },
+    {
+        "cn": "鄂霍次克环斑海豹",
+        "en": "Okhotsk Ringed Seal"
+    },
+    {
+        "cn": "髯海豹（指名亚种）",
+        "en": "Bearded Seal (nominate subspecies)"
+    },
+    {
+        "cn": "髯海豹（纳乌蒂库斯亚种）",
+        "en": "Bearded Seal (subspecies nauticus)"
+    },
+    {
+        "cn": "灰海豹（阿特拉恩蒂库斯亚种）",
+        "en": "Grey Seal (subspecies atlanticus)"
+    },
+    {
+        "cn": "灰海豹（指名亚种）",
+        "en": "Grey Seal (nominate subspecies)"
+    }
+]

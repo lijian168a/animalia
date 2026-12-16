@@ -1,0 +1,740 @@
+{
+ "狮": {
+  "parent": "狮",
+  "subs": [
+   {
+    "cn": "亚洲狮",
+    "la": "Panthera leo leo",
+    "parent": "狮",
+    "count": 93,
+    "continents": {
+     "ASIA": 30
+    },
+    "countries": {
+     "IN": 30
+    },
+    "countryFill": [
+     "IN"
+    ],
+    "points": [],
+    "polar": "",
+    "type": "subrecord",
+    "status": "ok"
+   },
+   {
+    "cn": "非洲狮",
+    "la": "Panthera leo melanochaita",
+    "parent": "狮",
+    "count": 2012,
+    "continents": {
+     "AFRICA": 2006
+    },
+    "countries": {
+     "ZA": 764,
+     "TZ": 421,
+     "KE": 415,
+     "BW": 178,
+     "NA": 108,
+     "ZW": 55,
+     "ZM": 35,
+     "MW": 23,
+     "RW": 6
+    },
+    "countryFill": [],
+    "points": [],
+    "polar": "",
+    "type": "subrecord",
+    "status": "ok"
+   }
+  ]
+ },
+ "岛屿灰狐": {
+  "parent": "岛屿灰狐",
+  "subs": [
+   {
+    "cn": "岛屿灰狐（指名亚种）",
+    "la": "Urocyon littoralis littoralis",
+    "parent": "岛屿灰狐",
+    "count": 112,
+    "continents": {},
+    "countries": {
+     "US": 111
+    },
+    "countryFill": [],
+    "points": [
+     [
+      -120.37,
+      34.04,
+      "圣米格尔岛"
+     ]
+    ],
+    "polar": "",
+    "type": "subrecord",
+    "status": "ok"
+   },
+   {
+    "cn": "圣尼古拉斯岛屿灰狐",
+    "la": "Urocyon littoralis dickeyi",
+    "parent": "岛屿灰狐",
+    "count": 1056,
+    "continents": {},
+    "countries": {
+     "US": 1056
+    },
+    "countryFill": [],
+    "points": [
+     [
+      -119.5,
+      33.24,
+      "圣尼古拉斯岛"
+     ]
+    ],
+    "polar": "",
+    "type": "subrecord",
+    "status": "ok"
+   },
+   {
+    "cn": "岛屿灰狐（卡塔利恩埃亚种）",
+    "la": "Urocyon littoralis catalinae",
+    "parent": "岛屿灰狐",
+    "count": 202,
+    "continents": {},
+    "countries": {
+     "US": 202
+    },
+    "countryFill": [],
+    "points": [
+     [
+      -118.42,
+      33.39,
+      "圣卡塔利娜岛"
+     ]
+    ],
+    "polar": "",
+    "type": "subrecord",
+    "status": "ok"
+   },
+   {
+    "cn": "岛屿灰狐（克莱梅恩特埃亚种）",
+    "la": "Urocyon littoralis clementae",
+    "parent": "岛屿灰狐",
+    "count": 153,
+    "continents": {},
+    "countries": {
+     "US": 153
+    },
+    "countryFill": [],
+    "points": [
+     [
+      -118.5,
+      32.9,
+      "圣克莱门特岛"
+     ]
+    ],
+    "polar": "",
+    "type": "subrecord",
+    "status": "ok"
+   },
+   {
+    "cn": "岛屿灰狐（萨恩塔克鲁兹埃亚种）",
+    "la": "Urocyon littoralis santacruzae",
+    "parent": "岛屿灰狐",
+    "count": 1002,
+    "continents": {},
+    "countries": {
+     "US": 1002
+    },
+    "countryFill": [],
+    "points": [
+     [
+      -119.72,
+      34.01,
+      "圣克鲁兹岛"
+     ]
+    ],
+    "polar": "",
+    "type": "subrecord",
+    "status": "ok"
+   },
+   {
+    "cn": "岛屿灰狐（萨恩塔罗斯埃亚种）",
+    "la": "Urocyon littoralis santarosae",
+    "parent": "岛屿灰狐",
+    "count": 161,
+    "continents": {},
+    "countries": {
+     "US": 161
+    },
+    "countryFill": [],
+    "points": [
+     [
+      -120.1,
+      33.95,
+      "圣罗莎岛"
+     ]
+    ],
+    "polar": "",
+    "type": "subrecord",
+    "status": "ok"
+   }
+  ]
+ },
+ "懒熊": {
+  "parent": "懒熊",
+  "subs": [
+   {
+    "cn": "懒熊（指名亚种）",
+    "la": "Melursus ursinus ursinus",
+    "parent": "懒熊",
+    "count": 126,
+    "continents": {
+     "ASIA": 91
+    },
+    "countries": {
+     "IN": 81,
+     "NP": 9
+    },
+    "countryFill": [],
+    "points": [],
+    "polar": "",
+    "type": "subrecord",
+    "status": "ok"
+   },
+   {
+    "cn": "斯里兰卡懒熊",
+    "la": "Melursus ursinus inornatus",
+    "parent": "懒熊",
+    "count": 35,
+    "continents": {
+     "ASIA": 31
+    },
+    "countries": {
+     "LK": 32
+    },
+    "countryFill": [
+     "LK"
+    ],
+    "points": [],
+    "polar": "",
+    "type": "subrecord",
+    "status": "ok"
+   }
+  ]
+ },
+ "美洲貂": {
+  "parent": "美洲貂",
+  "subs": [
+   {
+    "cn": "纽芬兰貂",
+    "la": "Martes americana atrata",
+    "parent": "美洲貂",
+    "count": 46,
+    "continents": {
+     "NORTH_AMERICA": 45
+    },
+    "countries": {
+     "CA": 45
+    },
+    "countryFill": [],
+    "points": [],
+    "polar": "",
+    "type": "subrecord",
+    "status": "ok"
+   },
+   {
+    "cn": "美洲貂（阿比埃蒂诺伊德斯亚种）",
+    "la": "Martes americana abietinoides",
+    "parent": "美洲貂",
+    "count": 572,
+    "continents": {
+     "NORTH_AMERICA": 572
+    },
+    "countries": {
+     "CA": 541,
+     "US": 31
+    },
+    "countryFill": [],
+    "points": [],
+    "polar": "",
+    "type": "subrecord",
+    "status": "ok"
+   },
+   {
+    "cn": "美洲貂（阿克图奥萨亚种）",
+    "la": "Martes americana actuosa",
+    "parent": "美洲貂",
+    "count": 1433,
+    "continents": {
+     "NORTH_AMERICA": 1420
+    },
+    "countries": {
+     "US": 846,
+     "CA": 587
+    },
+    "countryFill": [],
+    "points": [],
+    "polar": "",
+    "type": "subrecord",
+    "status": "ok"
+   },
+   {
+    "cn": "美洲貂（指名亚种）",
+    "la": "Martes americana americana",
+    "parent": "美洲貂",
+    "count": 548,
+    "continents": {
+     "NORTH_AMERICA": 543
+    },
+    "countries": {
+     "CA": 318,
+     "US": 226
+    },
+    "countryFill": [],
+    "points": [],
+    "polar": "",
+    "type": "subrecord",
+    "status": "ok"
+   },
+   {
+    "cn": "美洲貂（凯纳伊恩西斯亚种）",
+    "la": "Martes americana kenaiensis",
+    "parent": "美洲貂",
+    "count": 50,
+    "continents": {
+     "NORTH_AMERICA": 42
+    },
+    "countries": {
+     "US": 50
+    },
+    "countryFill": [],
+    "points": [],
+    "polar": "",
+    "type": "subrecord",
+    "status": "ok"
+   }
+  ]
+ },
+ "渔貂": {
+  "parent": "渔貂",
+  "subs": [
+   {
+    "cn": "渔貂（科卢姆比阿纳亚种）",
+    "la": "Pekania pennanti columbiana",
+    "parent": "渔貂",
+    "count": 151,
+    "continents": {
+     "NORTH_AMERICA": 151
+    },
+    "countries": {
+     "CA": 150
+    },
+    "countryFill": [],
+    "points": [],
+    "polar": "",
+    "type": "subrecord",
+    "status": "ok"
+   },
+   {
+    "cn": "渔貂（帕西菲卡亚种）",
+    "la": "Pekania pennanti pacifica",
+    "parent": "渔貂",
+    "count": 111,
+    "continents": {
+     "NORTH_AMERICA": 110
+    },
+    "countries": {
+     "US": 106,
+     "CA": 5
+    },
+    "countryFill": [],
+    "points": [],
+    "polar": "",
+    "type": "subrecord",
+    "status": "ok"
+   },
+   {
+    "cn": "渔貂（指名亚种）",
+    "la": "Pekania pennanti pennanti",
+    "parent": "渔貂",
+    "count": 2637,
+    "continents": {
+     "NORTH_AMERICA": 2450
+    },
+    "countries": {
+     "US": 2093,
+     "CA": 421
+    },
+    "countryFill": [],
+    "points": [],
+    "polar": "",
+    "type": "subrecord",
+    "status": "ok"
+   }
+  ]
+ },
+ "长尾水獭": {
+  "parent": "长尾水獭",
+  "subs": [
+   {
+    "cn": "长尾水獭（埃努德里斯亚种）",
+    "la": "Lontra longicaudis enudris",
+    "parent": "长尾水獭",
+    "count": 60,
+    "continents": {
+     "SOUTH_AMERICA": 56
+    },
+    "countries": {
+     "SR": 10,
+     "BR": 9,
+     "GY": 8,
+     "PE": 8,
+     "VE": 6,
+     "CO": 5,
+     "BO": 3
+    },
+    "countryFill": [],
+    "points": [],
+    "polar": "",
+    "type": "subrecord",
+    "status": "ok"
+   },
+   {
+    "cn": "长尾水獭（指名亚种）",
+    "la": "Lontra longicaudis longicaudis",
+    "parent": "长尾水獭",
+    "count": 127,
+    "continents": {
+     "SOUTH_AMERICA": 74
+    },
+    "countries": {
+     "BR": 45,
+     "AR": 12,
+     "BO": 2,
+     "EC": 2,
+     "GY": 2,
+     "PE": 2
+    },
+    "countryFill": [],
+    "points": [],
+    "polar": "",
+    "type": "subrecord",
+    "status": "ok"
+   }
+  ]
+ },
+ "海獭": {
+  "parent": "海獭",
+  "subs": [
+   {
+    "cn": "海獭（指名亚种）",
+    "la": "Enhydra lutris lutris",
+    "parent": "海獭",
+    "count": 758,
+    "continents": {
+     "NORTH_AMERICA": 703,
+     "ASIA": 36
+    },
+    "countries": {
+     "US": 714,
+     "JP": 12,
+     "CA": 3
+    },
+    "countryFill": [],
+    "points": [],
+    "polar": "",
+    "type": "subrecord",
+    "status": "ok"
+   },
+   {
+    "cn": "阿拉斯加海獭",
+    "la": "Enhydra lutris kenyoni",
+    "parent": "海獭",
+    "count": 786,
+    "continents": {
+     "NORTH_AMERICA": 578
+    },
+    "countries": {
+     "US": 542,
+     "CA": 239
+    },
+    "countryFill": [],
+    "points": [],
+    "polar": "",
+    "type": "subrecord",
+    "status": "ok"
+   },
+   {
+    "cn": "加州海獭",
+    "la": "Enhydra lutris nereis",
+    "parent": "海獭",
+    "count": 4453,
+    "continents": {
+     "NORTH_AMERICA": 4315
+    },
+    "countries": {
+     "US": 4441,
+     "MX": 2
+    },
+    "countryFill": [],
+    "points": [],
+    "polar": "",
+    "type": "subrecord",
+    "status": "ok"
+   }
+  ]
+ },
+ "斑臭鼬": {
+  "parent": "斑臭鼬",
+  "subs": [
+   {
+    "cn": "斑臭鼬（指名亚种）",
+    "la": "Spilogale putorius putorius",
+    "parent": "斑臭鼬",
+    "count": 174,
+    "continents": {
+     "NORTH_AMERICA": 145
+    },
+    "countries": {
+     "US": 171
+    },
+    "countryFill": [],
+    "points": [],
+    "polar": "",
+    "type": "subrecord",
+    "status": "ok"
+   },
+   {
+    "cn": "斑臭鼬（阿姆巴尔瓦利斯亚种）",
+    "la": "Spilogale putorius ambarvalis",
+    "parent": "斑臭鼬",
+    "count": 91,
+    "continents": {
+     "NORTH_AMERICA": 83
+    },
+    "countries": {
+     "US": 90
+    },
+    "countryFill": [],
+    "points": [],
+    "polar": "",
+    "type": "subrecord",
+    "status": "ok"
+   }
+  ]
+ },
+ "白鼻浣熊": {
+  "parent": "白鼻浣熊",
+  "subs": [
+   {
+    "cn": "白鼻浣熊（莫拉里斯亚种）",
+    "la": "Nasua narica molaris",
+    "parent": "白鼻浣熊",
+    "count": 611,
+    "continents": {
+     "NORTH_AMERICA": 588
+    },
+    "countries": {
+     "MX": 561,
+     "US": 26
+    },
+    "countryFill": [],
+    "points": [],
+    "polar": "",
+    "type": "subrecord",
+    "status": "ok"
+   },
+   {
+    "cn": "白鼻浣熊（指名亚种）",
+    "la": "Nasua narica narica",
+    "parent": "白鼻浣熊",
+    "count": 427,
+    "continents": {
+     "NORTH_AMERICA": 407
+    },
+    "countries": {
+     "MX": 221,
+     "PA": 76,
+     "CR": 33,
+     "NI": 30,
+     "SV": 21,
+     "GT": 16,
+     "HN": 6,
+     "BZ": 4
+    },
+    "countryFill": [],
+    "points": [],
+    "polar": "",
+    "type": "subrecord",
+    "status": "ok"
+   },
+   {
+    "cn": "白鼻浣熊（内尔索尼亚种）",
+    "la": "Nasua narica nelsoni",
+    "parent": "白鼻浣熊",
+    "count": 202,
+    "continents": {
+     "NORTH_AMERICA": 199
+    },
+    "countries": {
+     "MX": 198
+    },
+    "countryFill": [],
+    "points": [],
+    "polar": "",
+    "type": "subrecord",
+    "status": "ok"
+   },
+   {
+    "cn": "白鼻浣熊（尤卡塔尼卡亚种）",
+    "la": "Nasua narica yucatanica",
+    "parent": "白鼻浣熊",
+    "count": 138,
+    "continents": {
+     "NORTH_AMERICA": 130
+    },
+    "countries": {
+     "MX": 115,
+     "GT": 10,
+     "BZ": 5
+    },
+    "countryFill": [],
+    "points": [],
+    "polar": "",
+    "type": "subrecord",
+    "status": "ok"
+   }
+  ]
+ },
+ "南非海狗": {
+  "parent": "南非海狗",
+  "subs": [
+   {
+    "cn": "南非海狗（多里费鲁斯亚种）",
+    "la": "Arctocephalus pusillus doriferus",
+    "parent": "南非海狗",
+    "count": 3284,
+    "continents": {
+     "OCEANIA": 3163
+    },
+    "countries": {
+     "AU": 3256
+    },
+    "countryFill": [
+     "AU"
+    ],
+    "points": [],
+    "polar": "",
+    "type": "subrecord",
+    "status": "ok"
+   },
+   {
+    "cn": "南非海狗（指名亚种）",
+    "la": "Arctocephalus pusillus pusillus",
+    "parent": "南非海狗",
+    "count": 628,
+    "continents": {
+     "AFRICA": 618
+    },
+    "countries": {
+     "ZA": 522,
+     "NA": 101
+    },
+    "countryFill": [],
+    "points": [],
+    "polar": "",
+    "type": "subrecord",
+    "status": "ok"
+   }
+  ]
+ },
+ "海象": {
+  "parent": "海象",
+  "subs": [
+   {
+    "cn": "太平洋海象",
+    "la": "Odobenus rosmarus divergens",
+    "parent": "海象",
+    "count": 794,
+    "continents": {
+     "NORTH_AMERICA": 99,
+     "ASIA": 13
+    },
+    "countries": {
+     "US": 287,
+     "CA": 3
+    },
+    "countryFill": [],
+    "points": [],
+    "polar": "arctic",
+    "type": "subrecord",
+    "status": "ok"
+   },
+   {
+    "cn": "大西洋海象",
+    "la": "Odobenus rosmarus rosmarus",
+    "parent": "海象",
+    "count": 786,
+    "continents": {
+     "NORTH_AMERICA": 255,
+     "EUROPE": 199
+    },
+    "countries": {
+     "CA": 250,
+     "GL": 220,
+     "IS": 18,
+     "GB": 9,
+     "RU": 7,
+     "FI": 3,
+     "DK": 2
+    },
+    "countryFill": [],
+    "points": [],
+    "polar": "arctic",
+    "type": "subrecord",
+    "status": "ok"
+   }
+  ]
+ },
+ "髯海豹": {
+  "parent": "髯海豹",
+  "subs": [
+   {
+    "cn": "髯海豹（指名亚种）",
+    "la": "Erignathus barbatus barbatus",
+    "parent": "髯海豹",
+    "count": 53,
+    "continents": {
+     "NORTH_AMERICA": 38,
+     "EUROPE": 12
+    },
+    "countries": {
+     "CA": 28,
+     "GL": 14
+    },
+    "countryFill": [],
+    "points": [],
+    "polar": "arctic",
+    "type": "subrecord",
+    "status": "ok"
+   },
+   {
+    "cn": "髯海豹（纳乌蒂库斯亚种）",
+    "la": "Erignathus barbatus nauticus",
+    "parent": "髯海豹",
+    "count": 57,
+    "continents": {
+     "NORTH_AMERICA": 46,
+     "ASIA": 3
+    },
+    "countries": {
+     "US": 46
+    },
+    "countryFill": [],
+    "points": [],
+    "polar": "arctic",
+    "type": "subrecord",
+    "status": "ok"
+   }
+  ]
+ }
+}

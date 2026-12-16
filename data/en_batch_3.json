@@ -1,0 +1,692 @@
+[
+ {
+  "cn": "索马里细尾獴（夫尔维迪奥尔亚种）",
+  "la": "Herpestes ochraceus fulvidior",
+  "parent_en": "Somali Slender Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "索马里细尾獴（指名亚种）",
+  "la": "Herpestes ochraceus ochraceus",
+  "parent_en": "Somali Slender Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "索马里细尾獴（佩尔夫尔维杜斯亚种）",
+  "la": "Herpestes ochraceus perfulvidus",
+  "parent_en": "Somali Slender Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "南非獴（巴苏蒂库斯亚种）",
+  "la": "Herpestes pulverulentus basuticus",
+  "parent_en": "Cape Gray Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "南非獴（指名亚种）",
+  "la": "Herpestes pulverulentus pulverulentus",
+  "parent_en": "Cape Gray Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "南非獴（鲁迪亚种）",
+  "la": "Herpestes pulverulentus ruddi",
+  "parent_en": "Cape Gray Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "沼泽獴（古伊内恩西斯亚种）",
+  "la": "Atilax paludinosus guineensis",
+  "parent_en": "Marsh Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "沼泽獴（马克罗多恩亚种）",
+  "la": "Atilax paludinosus macrodon",
+  "parent_en": "Marsh Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "沼泽獴（米蒂斯亚种）",
+  "la": "Atilax paludinosus mitis",
+  "parent_en": "Marsh Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "沼泽獴（莫尔达克斯亚种）",
+  "la": "Atilax paludinosus mordax",
+  "parent_en": "Marsh Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "沼泽獴（指名亚种）",
+  "la": "Atilax paludinosus paludinosus",
+  "parent_en": "Marsh Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "沼泽獴（普卢托亚种）",
+  "la": "Atilax paludinosus pluto",
+  "parent_en": "Marsh Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "沼泽獴（罗布斯图斯亚种）",
+  "la": "Atilax paludinosus robustus",
+  "parent_en": "Marsh Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "沼泽獴（鲁贝卢斯亚种）",
+  "la": "Atilax paludinosus rubellus",
+  "parent_en": "Marsh Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "沼泽獴（鲁贝斯塞恩斯亚种）",
+  "la": "Atilax paludinosus rubescens",
+  "parent_en": "Marsh Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "沼泽獴（斯帕迪塞乌斯亚种）",
+  "la": "Atilax paludinosus spadiceus",
+  "parent_en": "Marsh Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "沼泽獴（特拉恩斯夫阿尔恩西斯亚种）",
+  "la": "Atilax paludinosus transvaalensis",
+  "parent_en": "Marsh Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "粗尾黑脚獴（指名亚种）",
+  "la": "Bdeogale crassicauda crassicauda",
+  "parent_en": "Bushy-tailed Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "粗尾黑脚獴（尼格雷斯塞恩斯亚种）",
+  "la": "Bdeogale crassicauda nigrescens",
+  "parent_en": "Bushy-tailed Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "粗尾黑脚獴（普伊萨亚种）",
+  "la": "Bdeogale crassicauda puisa",
+  "parent_en": "Bushy-tailed Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "粗尾黑脚獴（特努伊斯亚种）",
+  "la": "Bdeogale crassicauda tenuis",
+  "parent_en": "Bushy-tailed Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蒙哥（贝库阿恩埃亚种）",
+  "la": "Cynictis penicillata bechuanae",
+  "parent_en": "Yellow Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蒙哥（布拉克约多恩亚种）",
+  "la": "Cynictis penicillata brachyodon",
+  "parent_en": "Yellow Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蒙哥（布拉克尤拉亚种）",
+  "la": "Cynictis penicillata brachyura",
+  "parent_en": "Yellow Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蒙哥（布拉德菲埃尔迪亚种）",
+  "la": "Cynictis penicillata bradfieldi",
+  "parent_en": "Yellow Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蒙哥（西恩德雷拉亚种）",
+  "la": "Cynictis penicillata cinderella",
+  "parent_en": "Yellow Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蒙哥（科奥姆布斯伊亚种）",
+  "la": "Cynictis penicillata coombsi",
+  "parent_en": "Yellow Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蒙哥（伊恩特恩萨亚种）",
+  "la": "Cynictis penicillata intensa",
+  "parent_en": "Yellow Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蒙哥（卡拉哈里卡亚种）",
+  "la": "Cynictis penicillata kalaharica",
+  "parent_en": "Yellow Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蒙哥（卡拉斯恩西斯亚种）",
+  "la": "Cynictis penicillata karasensis",
+  "parent_en": "Yellow Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蒙哥（莱普图拉亚种）",
+  "la": "Cynictis penicillata leptura",
+  "parent_en": "Yellow Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蒙哥（奥吉尔布伊伊亚种）",
+  "la": "Cynictis penicillata ogilbyii",
+  "parent_en": "Yellow Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蒙哥（帕利迪奥尔亚种）",
+  "la": "Cynictis penicillata pallidior",
+  "parent_en": "Yellow Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蒙哥（指名亚种）",
+  "la": "Cynictis penicillata penicillata",
+  "parent_en": "Yellow Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "姆氏獴（拉恩吉亚种）",
+  "la": "Rhynchogale melleri langi",
+  "parent_en": "Meller's Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "姆氏獴（指名亚种）",
+  "la": "Rhynchogale melleri melleri",
+  "parent_en": "Meller's Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "塞尔氏獴（贝库阿恩埃亚种）",
+  "la": "Paracynictis selousi bechuanae",
+  "parent_en": "Selous' Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "塞尔氏獴（恩加米恩西斯亚种）",
+  "la": "Paracynictis selousi ngamiensis",
+  "parent_en": "Selous' Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "塞尔氏獴（指名亚种）",
+  "la": "Paracynictis selousi selousi",
+  "parent_en": "Selous' Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "塞尔氏獴（塞恩加阿尼亚种）",
+  "la": "Paracynictis selousi sengaani",
+  "parent_en": "Selous' Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "安氏长鼻獴（指名亚种）",
+  "la": "Crossarchus ansorgei ansorgei",
+  "parent_en": "Ansorge's Cusimanse",
+  "rank": "亚种"
+ },
+ {
+  "cn": "安氏长鼻獴（尼格里科洛尔亚种）",
+  "la": "Crossarchus ansorgei nigricolor",
+  "parent_en": "Ansorge's Cusimanse",
+  "rank": "亚种"
+ },
+ {
+  "cn": "侏獴（阿特基恩索尼亚种）",
+  "la": "Helogale parvula atkinsoni",
+  "parent_en": "Common Dwarf Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "侏獴（伊沃里亚种）",
+  "la": "Helogale parvula ivori",
+  "parent_en": "Common Dwarf Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "侏獴（马克米拉尼亚种）",
+  "la": "Helogale parvula macmillani",
+  "parent_en": "Common Dwarf Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "侏獴（米梅特拉亚种）",
+  "la": "Helogale parvula mimetra",
+  "parent_en": "Common Dwarf Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "侏獴（内罗亚种）",
+  "la": "Helogale parvula nero",
+  "parent_en": "Common Dwarf Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "侏獴（奥克拉塞阿亚种）",
+  "la": "Helogale parvula ochracea",
+  "parent_en": "Common Dwarf Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "侏獴（指名亚种）",
+  "la": "Helogale parvula parvula",
+  "parent_en": "Common Dwarf Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "侏獴（鲁菲塞普斯亚种）",
+  "la": "Helogale parvula ruficeps",
+  "parent_en": "Common Dwarf Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "侏獴（鲁夫拉亚种）",
+  "la": "Helogale parvula rufula",
+  "parent_en": "Common Dwarf Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "侏獴（乌恩杜拉塔亚种）",
+  "la": "Helogale parvula undulata",
+  "parent_en": "Common Dwarf Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "侏獴（瓦里阿亚种）",
+  "la": "Helogale parvula varia",
+  "parent_en": "Common Dwarf Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "侏獴（韦图拉亚种）",
+  "la": "Helogale parvula vetula",
+  "parent_en": "Common Dwarf Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "侏獴（维克托里纳亚种）",
+  "la": "Helogale parvula victorina",
+  "parent_en": "Common Dwarf Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "埃塞俄比亚侏獴（阿赫尔斯埃利亚种）",
+  "la": "Helogale hirtula ahlselli",
+  "parent_en": "Ethiopian Dwarf Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "埃塞俄比亚侏獴（阿努拉塔亚种）",
+  "la": "Helogale hirtula annulata",
+  "parent_en": "Ethiopian Dwarf Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "埃塞俄比亚侏獴（指名亚种）",
+  "la": "Helogale hirtula hirtula",
+  "parent_en": "Ethiopian Dwarf Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "埃塞俄比亚侏獴（卢特斯塞恩斯亚种）",
+  "la": "Helogale hirtula lutescens",
+  "parent_en": "Ethiopian Dwarf Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "埃塞俄比亚侏獴（佩尔西瓦利亚种）",
+  "la": "Helogale hirtula percivali",
+  "parent_en": "Ethiopian Dwarf Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "埃塞俄比亚侏獴（波韦利亚种）",
+  "la": "Helogale hirtula powelli",
+  "parent_en": "Ethiopian Dwarf Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "环颈獴（博罗尔恩西斯亚种）",
+  "la": "Mungos mungo bororensis",
+  "parent_en": "Banded Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "环颈獴（卡乌里努斯亚种）",
+  "la": "Mungos mungo caurinus",
+  "parent_en": "Banded Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "环颈獴（科洛努斯亚种）",
+  "la": "Mungos mungo colonus",
+  "parent_en": "Banded Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "环颈獴（达马尔恩西斯亚种）",
+  "la": "Mungos mungo damarensis",
+  "parent_en": "Banded Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "环颈獴（格里索纳克斯亚种）",
+  "la": "Mungos mungo grisonax",
+  "parent_en": "Banded Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "环颈獴（莱乌科斯特蒂库斯亚种）",
+  "la": "Mungos mungo leucostethicus",
+  "parent_en": "Banded Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "环颈獴（马克鲁斯亚种）",
+  "la": "Mungos mungo macrurus",
+  "parent_en": "Banded Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "环颈獴（马恩德杰阿鲁姆亚种）",
+  "la": "Mungos mungo mandjarum",
+  "parent_en": "Banded Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "环颈獴（指名亚种）",
+  "la": "Mungos mungo mungo",
+  "parent_en": "Banded Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "环颈獴（恩加米恩西斯亚种）",
+  "la": "Mungos mungo ngamiensis",
+  "parent_en": "Banded Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "环颈獴（帕利迪佩斯亚种）",
+  "la": "Mungos mungo pallidipes",
+  "parent_en": "Banded Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "环颈獴（罗西亚种）",
+  "la": "Mungos mungo rossi",
+  "parent_en": "Banded Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "环颈獴（塞内斯塞恩斯亚种）",
+  "la": "Mungos mungo senescens",
+  "parent_en": "Banded Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "环颈獴（索马利库斯亚种）",
+  "la": "Mungos mungo somalicus",
+  "parent_en": "Banded Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "环颈獴（塔尔博蒂亚种）",
+  "la": "Mungos mungo talboti",
+  "parent_en": "Banded Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "环颈獴（泽布拉亚种）",
+  "la": "Mungos mungo zebra",
+  "parent_en": "Banded Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "环颈獴（泽布罗伊德斯亚种）",
+  "la": "Mungos mungo zebroides",
+  "parent_en": "Banded Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "条纹林狸（指名亚种）",
+  "la": "Prionodon linsang linsang",
+  "parent_en": "Banded Linsang",
+  "rank": "亚种"
+ },
+ {
+  "cn": "婆罗洲林狸",
+  "la": "Prionodon linsang gracilis",
+  "parent_en": "Banded Linsang",
+  "rank": "亚种"
+ },
+ {
+  "cn": "斑林狸（指名亚种）",
+  "la": "Prionodon pardicolor pardicolor",
+  "parent_en": "Spotted Linsang",
+  "rank": "亚种"
+ },
+ {
+  "cn": "斑林狸（普雷西努斯亚种）",
+  "la": "Prionodon pardicolor presinus",
+  "parent_en": "Spotted Linsang",
+  "rank": "亚种"
+ },
+ {
+  "cn": "非洲椰子狸（指名亚种）",
+  "la": "Nandinia binotata binotata",
+  "parent_en": "African Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "东非椰子狸",
+  "la": "Nandinia binotata arborea",
+  "parent_en": "African Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "非洲椰子狸（格拉尔迪亚种）",
+  "la": "Nandinia binotata gerrardi",
+  "parent_en": "African Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "非洲椰子狸（伊恩特恩萨亚种）",
+  "la": "Nandinia binotata intensa",
+  "parent_en": "African Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "小齿獴（指名亚种）",
+  "la": "Eupleres goudotii goudotii",
+  "parent_en": "Falanouc",
+  "rank": "亚种"
+ },
+ {
+  "cn": "西部小齿獴",
+  "la": "Eupleres goudotii major",
+  "parent_en": "Falanouc",
+  "rank": "亚种"
+ },
+ {
+  "cn": "环尾獴（达姆布尔恩西斯亚种）",
+  "la": "Galidia elegans dambrensis",
+  "parent_en": "Ring-tailed Vontsira",
+  "rank": "亚种"
+ },
+ {
+  "cn": "环尾獴（指名亚种）",
+  "la": "Galidia elegans elegans",
+  "parent_en": "Ring-tailed Vontsira",
+  "rank": "亚种"
+ },
+ {
+  "cn": "环尾獴（奥西德恩塔利斯亚种）",
+  "la": "Galidia elegans occidentalis",
+  "parent_en": "Ring-tailed Vontsira",
+  "rank": "亚种"
+ },
+ {
+  "cn": "宽带獴（指名亚种）",
+  "la": "Galidictis fasciata fasciata",
+  "parent_en": "Broad-striped Vontsira",
+  "rank": "亚种"
+ },
+ {
+  "cn": "宽带獴（斯特里阿塔亚种）",
+  "la": "Galidictis fasciata striata",
+  "parent_en": "Broad-striped Vontsira",
+  "rank": "亚种"
+ },
+ {
+  "cn": "马岛窄纹獴（指名亚种）",
+  "la": "Mungotictis decemlineata decemlineata",
+  "parent_en": "Narrow-striped Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "马岛窄纹獴（利内阿塔亚种）",
+  "la": "Mungotictis decemlineata lineata",
+  "parent_en": "Narrow-striped Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "欧亚狼",
+  "la": "Canis lupus lupus",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "苔原狼",
+  "la": "Canis lupus tundrarum",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "北极狼",
+  "la": "Canis lupus arctos",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "育空狼",
+  "la": "Canis lupus pambasileus",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "大平原狼",
+  "la": "Canis lupus nubilus",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "墨西哥狼",
+  "la": "Canis lupus baileyi",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "阿拉伯狼",
+  "la": "Canis lupus arabs",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "印度狼",
+  "la": "Canis lupus pallipes",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "藏狼",
+  "la": "Canis lupus chanco",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "家犬",
+  "la": "Canis lupus familiaris",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "澳洲野犬",
+  "la": "Canis lupus dingo",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "意大利狼",
+  "la": "Canis lupus italicus",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "麦肯齐狼",
+  "la": "Canis lupus occidentalis",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "纽芬兰狼",
+  "la": "Canis lupus beothucus",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "西伯利亚森林狼",
+  "la": "Canis lupus altaicus",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狼（阿尔布斯亚种）",
+  "la": "Canis lupus albus",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狼（阿尔塞斯亚种）",
+  "la": "Canis lupus alces",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狼（巴尔恩恩西斯亚种）",
+  "la": "Canis lupus barnensis",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狼（贝尔纳尔迪亚种）",
+  "la": "Canis lupus bernardi",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狼（卡姆佩斯特里斯亚种）",
+  "la": "Canis lupus campestris",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ }
+]

@@ -1,0 +1,462 @@
+[
+ {
+  "cn": "黄喉貂（指名亚种）",
+  "en": "Yellow-throated Marten (nominate subspecies)"
+ },
+ {
+  "cn": "台湾黄喉貂",
+  "en": "Taiwan Yellow-throated Marten"
+ },
+ {
+  "cn": "海南黄喉貂",
+  "en": "Hainan Yellow-throated Marten"
+ },
+ {
+  "cn": "黄喉貂（阿特里马亚种）",
+  "en": "Yellow-throated Marten (subspecies aterrima)"
+ },
+ {
+  "cn": "黄喉貂（博雷阿利斯亚种）",
+  "en": "Yellow-throated Marten (subspecies borealis)"
+ },
+ {
+  "cn": "黄喉貂（赫恩里西亚种）",
+  "en": "Yellow-throated Marten (subspecies henrici)"
+ },
+ {
+  "cn": "黄喉貂（伊恩多基恩恩西斯亚种）",
+  "en": "Yellow-throated Marten (subspecies indochinensis)"
+ },
+ {
+  "cn": "黄喉貂（佩尼恩苏拉里斯亚种）",
+  "en": "Yellow-throated Marten (subspecies peninsularis)"
+ },
+ {
+  "cn": "黄喉貂（罗比恩索尼亚种）",
+  "en": "Yellow-throated Marten (subspecies robinsoni)"
+ },
+ {
+  "cn": "黄喉貂（萨巴亚种）",
+  "en": "Yellow-throated Marten (subspecies saba)"
+ },
+ {
+  "cn": "黄喉貂（特伊尔阿努斯亚种）",
+  "en": "Yellow-throated Marten (subspecies tyrannus)"
+ },
+ {
+  "cn": "石貂（博斯尼阿卡亚种）",
+  "en": "Beech Marten (subspecies bosniaca)"
+ },
+ {
+  "cn": "石貂（布尼特斯亚种）",
+  "en": "Beech Marten (subspecies bunites)"
+ },
+ {
+  "cn": "石貂（指名亚种）",
+  "en": "Beech Marten (nominate subspecies)"
+ },
+ {
+  "cn": "石貂（伊恩特尔梅迪阿亚种）",
+  "en": "Beech Marten (subspecies intermedia)"
+ },
+ {
+  "cn": "石貂（科兹洛维亚种）",
+  "en": "Beech Marten (subspecies kozlovi)"
+ },
+ {
+  "cn": "石貂（梅迪特拉内阿亚种）",
+  "en": "Beech Marten (subspecies mediterranea)"
+ },
+ {
+  "cn": "石貂（米莱里亚种）",
+  "en": "Beech Marten (subspecies milleri)"
+ },
+ {
+  "cn": "石貂（内赫里恩吉亚种）",
+  "en": "Beech Marten (subspecies nehringi)"
+ },
+ {
+  "cn": "石貂（奥格内维亚种）",
+  "en": "Beech Marten (subspecies ognevi)"
+ },
+ {
+  "cn": "石貂（帕拉埃斯伊尔亚卡亚种）",
+  "en": "Beech Marten (subspecies palaesyriaca)"
+ },
+ {
+  "cn": "石貂（罗萨诺维亚种）",
+  "en": "Beech Marten (subspecies rosanowi)"
+ },
+ {
+  "cn": "石貂（斯伊尔亚卡亚种）",
+  "en": "Beech Marten (subspecies syriaca)"
+ },
+ {
+  "cn": "石貂（托乌福埃阿亚种）",
+  "en": "Beech Marten (subspecies toufoea)"
+ },
+ {
+  "cn": "松貂（库兹内特索维亚种）",
+  "en": "Pine Marten (subspecies kuznetsovi)"
+ },
+ {
+  "cn": "松貂（拉蒂恩奥鲁姆亚种）",
+  "en": "Pine Marten (subspecies latinorum)"
+ },
+ {
+  "cn": "松貂（洛雷恩齐亚种）",
+  "en": "Pine Marten (subspecies lorenzi)"
+ },
+ {
+  "cn": "松貂（指名亚种）",
+  "en": "Pine Marten (nominate subspecies)"
+ },
+ {
+  "cn": "松貂（米诺里克恩西斯亚种）",
+  "en": "Pine Marten (subspecies minoricensis)"
+ },
+ {
+  "cn": "松貂（诺蒂阿利斯亚种）",
+  "en": "Pine Marten (subspecies notialis)"
+ },
+ {
+  "cn": "松貂（鲁特纳亚种）",
+  "en": "Pine Marten (subspecies ruthena)"
+ },
+ {
+  "cn": "松貂（乌拉尔恩西斯亚种）",
+  "en": "Pine Marten (subspecies uralensis)"
+ },
+ {
+  "cn": "纽芬兰貂",
+  "en": "Newfoundland Marten"
+ },
+ {
+  "cn": "美洲貂（阿比埃蒂诺伊德斯亚种）",
+  "en": "American Marten (subspecies abietinoides)"
+ },
+ {
+  "cn": "美洲貂（阿克图奥萨亚种）",
+  "en": "American Marten (subspecies actuosa)"
+ },
+ {
+  "cn": "美洲貂（指名亚种）",
+  "en": "American Marten (nominate subspecies)"
+ },
+ {
+  "cn": "美洲貂（凯纳伊恩西斯亚种）",
+  "en": "American Marten (subspecies kenaiensis)"
+ },
+ {
+  "cn": "日本貂（科雷恩西斯亚种）",
+  "en": "Japanese Marten (subspecies coreensis)"
+ },
+ {
+  "cn": "日本貂（指名亚种）",
+  "en": "Japanese Marten (nominate subspecies)"
+ },
+ {
+  "cn": "日本貂（特苏恩西斯亚种）",
+  "en": "Japanese Marten (subspecies tsuensis)"
+ },
+ {
+  "cn": "北美貂（指名亚种）",
+  "en": "Pacific Marten (nominate subspecies)"
+ },
+ {
+  "cn": "北美貂（胡姆博尔德特恩西斯亚种）",
+  "en": "Pacific Marten (subspecies humboldtensis)"
+ },
+ {
+  "cn": "北美貂（内索菲拉亚种）",
+  "en": "Pacific Marten (subspecies nesophila)"
+ },
+ {
+  "cn": "北美貂（诺比利斯亚种）",
+  "en": "Pacific Marten (subspecies nobilis)"
+ },
+ {
+  "cn": "渔貂（科卢姆比阿纳亚种）",
+  "en": "Fisher (subspecies columbiana)"
+ },
+ {
+  "cn": "渔貂（帕西菲卡亚种）",
+  "en": "Fisher (subspecies pacifica)"
+ },
+ {
+  "cn": "渔貂（指名亚种）",
+  "en": "Fisher (nominate subspecies)"
+ },
+ {
+  "cn": "欧亚貂熊",
+  "en": "Eurasian Wolverine"
+ },
+ {
+  "cn": "北美貂熊",
+  "en": "North American Wolverine"
+ },
+ {
+  "cn": "貂熊（阿尔布斯亚种）",
+  "en": "Wolverine (subspecies albus)"
+ },
+ {
+  "cn": "貂熊（贝雷莱克伊亚种）",
+  "en": "Wolverine (subspecies berelechii)"
+ },
+ {
+  "cn": "貂熊（贾库特恩西斯亚种）",
+  "en": "Wolverine (subspecies jacutensis)"
+ },
+ {
+  "cn": "貂熊（卡特斯克埃马克恩西斯亚种）",
+  "en": "Wolverine (subspecies katschemakensis)"
+ },
+ {
+  "cn": "貂熊（卢特乌斯亚种）",
+  "en": "Wolverine (subspecies luteus)"
+ },
+ {
+  "cn": "貂熊（斯佩拉埃乌斯亚种）",
+  "en": "Wolverine (subspecies spelaeus)"
+ },
+ {
+  "cn": "貂熊（瓦恩科乌韦尔恩西斯亚种）",
+  "en": "Wolverine (subspecies vancouverensis)"
+ },
+ {
+  "cn": "条纹鼬（阿尔贝斯塞恩斯亚种）",
+  "en": "Striped Polecat (subspecies albescens)"
+ },
+ {
+  "cn": "条纹鼬（阿雷纳里乌斯亚种）",
+  "en": "Striped Polecat (subspecies arenarius)"
+ },
+ {
+  "cn": "条纹鼬（埃尔戈尼斯亚种）",
+  "en": "Striped Polecat (subspecies elgonis)"
+ },
+ {
+  "cn": "条纹鼬（埃尔伊特尔阿埃乌斯亚种）",
+  "en": "Striped Polecat (subspecies erythraeus)"
+ },
+ {
+  "cn": "条纹鼬（加恩西恩西斯亚种）",
+  "en": "Striped Polecat (subspecies ghansiensis)"
+ },
+ {
+  "cn": "条纹鼬（吉加恩特乌斯亚种）",
+  "en": "Striped Polecat (subspecies giganteus)"
+ },
+ {
+  "cn": "条纹鼬（伊恩特尔梅迪乌斯亚种）",
+  "en": "Striped Polecat (subspecies intermedius)"
+ },
+ {
+  "cn": "条纹鼬（卡拉哈里库斯亚种）",
+  "en": "Striped Polecat (subspecies kalaharicus)"
+ },
+ {
+  "cn": "条纹鼬（拉恩卡斯特里亚种）",
+  "en": "Striped Polecat (subspecies lancasteri)"
+ },
+ {
+  "cn": "条纹鼬（利姆波恩西斯亚种）",
+  "en": "Striped Polecat (subspecies limpopoensis)"
+ },
+ {
+  "cn": "条纹鼬（马克西穆斯亚种）",
+  "en": "Striped Polecat (subspecies maximus)"
+ },
+ {
+  "cn": "条纹鼬（奥布斯克乌拉图斯亚种）",
+  "en": "Striped Polecat (subspecies obscuratus)"
+ },
+ {
+  "cn": "条纹鼬（奥拉恩吉埃亚种）",
+  "en": "Striped Polecat (subspecies orangiae)"
+ },
+ {
+  "cn": "条纹鼬（奥瓦姆博恩西斯亚种）",
+  "en": "Striped Polecat (subspecies ovamboensis)"
+ },
+ {
+  "cn": "条纹鼬（普雷托里埃亚种）",
+  "en": "Striped Polecat (subspecies pretoriae)"
+ },
+ {
+  "cn": "条纹鼬（塞内加尔恩西斯亚种）",
+  "en": "Striped Polecat (subspecies senegalensis)"
+ },
+ {
+  "cn": "条纹鼬（斯霍埃亚种）",
+  "en": "Striped Polecat (subspecies shoae)"
+ },
+ {
+  "cn": "条纹鼬（斯霍尔特里德格伊亚种）",
+  "en": "Striped Polecat (subspecies shortridgei)"
+ },
+ {
+  "cn": "条纹鼬（指名亚种）",
+  "en": "Striped Polecat (nominate subspecies)"
+ },
+ {
+  "cn": "利比亚鼬（指名亚种）",
+  "en": "Saharan Striped Polecat (nominate subspecies)"
+ },
+ {
+  "cn": "利比亚鼬（米诺尔亚种）",
+  "en": "Saharan Striped Polecat (subspecies minor)"
+ },
+ {
+  "cn": "利比亚鼬（穆尔蒂维塔亚种）",
+  "en": "Saharan Striped Polecat (subspecies multivittata)"
+ },
+ {
+  "cn": "利比亚鼬（奥拉利斯亚种）",
+  "en": "Saharan Striped Polecat (subspecies oralis)"
+ },
+ {
+  "cn": "利比亚鼬（罗特斯克伊尔迪亚种）",
+  "en": "Saharan Striped Polecat (subspecies rothschildi)"
+ },
+ {
+  "cn": "白颈鼬（指名亚种）",
+  "en": "African Striped Weasel (nominate subspecies)"
+ },
+ {
+  "cn": "白颈鼬（贝库阿恩埃亚种）",
+  "en": "African Striped Weasel (subspecies bechuanae)"
+ },
+ {
+  "cn": "白颈鼬（多格蒂亚种）",
+  "en": "African Striped Weasel (subspecies doggetti)"
+ },
+ {
+  "cn": "白颈鼬（莱博姆博亚种）",
+  "en": "African Striped Weasel (subspecies lebombo)"
+ },
+ {
+  "cn": "白颈鼬（特拉恩斯夫阿尔恩西斯亚种）",
+  "en": "African Striped Weasel (subspecies transvaalensis)"
+ },
+ {
+  "cn": "小耳鼬（指名亚种）",
+  "en": "Lesser Grison (nominate subspecies)"
+ },
+ {
+  "cn": "小耳鼬（夫拉克斯亚种）",
+  "en": "Lesser Grison (subspecies furax)"
+ },
+ {
+  "cn": "小耳鼬（胡罗纳克斯亚种）",
+  "en": "Lesser Grison (subspecies huronax)"
+ },
+ {
+  "cn": "小耳鼬（卢特奥拉亚种）",
+  "en": "Lesser Grison (subspecies luteola)"
+ },
+ {
+  "cn": "大耳鼬（阿恩迪纳亚种）",
+  "en": "Greater Grison (subspecies andina)"
+ },
+ {
+  "cn": "大耳鼬（布拉西利恩西斯亚种）",
+  "en": "Greater Grison (subspecies brasiliensis)"
+ },
+ {
+  "cn": "大耳鼬（卡纳斯特拉亚种）",
+  "en": "Greater Grison (subspecies canastra)"
+ },
+ {
+  "cn": "大耳鼬（指名亚种）",
+  "en": "Greater Grison (nominate subspecies)"
+ },
+ {
+  "cn": "虎鼬（科斯赫沃尼科维亚种）",
+  "en": "Marbled Polecat (subspecies koshewnikowi)"
+ },
+ {
+  "cn": "虎鼬（指名亚种）",
+  "en": "Marbled Polecat (nominate subspecies)"
+ },
+ {
+  "cn": "狐鼬（指名亚种）",
+  "en": "Tayra (nominate subspecies)"
+ },
+ {
+  "cn": "狐鼬（比奥洛吉埃亚种）",
+  "en": "Tayra (subspecies biologiae)"
+ },
+ {
+  "cn": "狐鼬（伊恩塞尔塔亚种）",
+  "en": "Tayra (subspecies inserta)"
+ },
+ {
+  "cn": "狐鼬（马德伊尔恩西斯亚种）",
+  "en": "Tayra (subspecies madeirensis)"
+ },
+ {
+  "cn": "狐鼬（佩鲁阿纳亚种）",
+  "en": "Tayra (subspecies peruana)"
+ },
+ {
+  "cn": "狐鼬（波利奥塞法拉亚种）",
+  "en": "Tayra (subspecies poliocephala)"
+ },
+ {
+  "cn": "狐鼬（塞内克斯亚种）",
+  "en": "Tayra (subspecies senex)"
+ },
+ {
+  "cn": "狐鼬（塞尼利斯亚种）",
+  "en": "Tayra (subspecies senilis)"
+ },
+ {
+  "cn": "狐鼬（西努恩西斯亚种）",
+  "en": "Tayra (subspecies sinuensis)"
+ },
+ {
+  "cn": "南美鼬（指名亚种）",
+  "en": "Patagonian Weasel (nominate subspecies)"
+ },
+ {
+  "cn": "南美鼬（托马西亚种）",
+  "en": "Patagonian Weasel (subspecies thomasi)"
+ },
+ {
+  "cn": "狗獾（指名亚种）",
+  "en": "European Badger (nominate subspecies)"
+ },
+ {
+  "cn": "亚洲狗獾",
+  "en": "Asian European Badger"
+ },
+ {
+  "cn": "狗獾（阿塔瓦亚种）",
+  "en": "European Badger (subspecies atava)"
+ },
+ {
+  "cn": "狗獾（米莱里亚种）",
+  "en": "European Badger (subspecies milleri)"
+ },
+ {
+  "cn": "狗獾（塔克苏斯亚种）",
+  "en": "European Badger (subspecies taxus)"
+ },
+ {
+  "cn": "亚洲獾（阿雷纳里阿亚种）",
+  "en": "Asian Badger (subspecies arenaria)"
+ },
+ {
+  "cn": "亚洲獾（指名亚种）",
+  "en": "Asian Badger (nominate subspecies)"
+ },
+ {
+  "cn": "亚洲獾（西比里卡亚种）",
+  "en": "Asian Badger (subspecies sibirica)"
+ },
+ {
+  "cn": "亚洲獾（蒂阿恩斯克阿恩恩西斯亚种）",
+  "en": "Asian Badger (subspecies tianschanensis)"
+ }
+]

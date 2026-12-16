@@ -1,0 +1,692 @@
+[
+ {
+  "cn": "黄喉貂（指名亚种）",
+  "la": "Martes flavigula flavigula",
+  "parent_en": "Yellow-throated Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "台湾黄喉貂",
+  "la": "Martes flavigula chrysospila",
+  "parent_en": "Yellow-throated Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "海南黄喉貂",
+  "la": "Martes flavigula hainana",
+  "parent_en": "Yellow-throated Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "黄喉貂（阿特里马亚种）",
+  "la": "Martes flavigula aterrima",
+  "parent_en": "Yellow-throated Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "黄喉貂（博雷阿利斯亚种）",
+  "la": "Martes flavigula borealis",
+  "parent_en": "Yellow-throated Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "黄喉貂（赫恩里西亚种）",
+  "la": "Martes flavigula henrici",
+  "parent_en": "Yellow-throated Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "黄喉貂（伊恩多基恩恩西斯亚种）",
+  "la": "Martes flavigula indochinensis",
+  "parent_en": "Yellow-throated Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "黄喉貂（佩尼恩苏拉里斯亚种）",
+  "la": "Martes flavigula peninsularis",
+  "parent_en": "Yellow-throated Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "黄喉貂（罗比恩索尼亚种）",
+  "la": "Martes flavigula robinsoni",
+  "parent_en": "Yellow-throated Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "黄喉貂（萨巴亚种）",
+  "la": "Martes flavigula saba",
+  "parent_en": "Yellow-throated Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "黄喉貂（特伊尔阿努斯亚种）",
+  "la": "Martes flavigula tyrannus",
+  "parent_en": "Yellow-throated Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "石貂（博斯尼阿卡亚种）",
+  "la": "Martes foina bosniaca",
+  "parent_en": "Beech Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "石貂（布尼特斯亚种）",
+  "la": "Martes foina bunites",
+  "parent_en": "Beech Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "石貂（指名亚种）",
+  "la": "Martes foina foina",
+  "parent_en": "Beech Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "石貂（伊恩特尔梅迪阿亚种）",
+  "la": "Martes foina intermedia",
+  "parent_en": "Beech Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "石貂（科兹洛维亚种）",
+  "la": "Martes foina kozlovi",
+  "parent_en": "Beech Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "石貂（梅迪特拉内阿亚种）",
+  "la": "Martes foina mediterranea",
+  "parent_en": "Beech Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "石貂（米莱里亚种）",
+  "la": "Martes foina milleri",
+  "parent_en": "Beech Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "石貂（内赫里恩吉亚种）",
+  "la": "Martes foina nehringi",
+  "parent_en": "Beech Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "石貂（奥格内维亚种）",
+  "la": "Martes foina ognevi",
+  "parent_en": "Beech Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "石貂（帕拉埃斯伊尔亚卡亚种）",
+  "la": "Martes foina palaesyriaca",
+  "parent_en": "Beech Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "石貂（罗萨诺维亚种）",
+  "la": "Martes foina rosanowi",
+  "parent_en": "Beech Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "石貂（斯伊尔亚卡亚种）",
+  "la": "Martes foina syriaca",
+  "parent_en": "Beech Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "石貂（托乌福埃阿亚种）",
+  "la": "Martes foina toufoea",
+  "parent_en": "Beech Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "松貂（库兹内特索维亚种）",
+  "la": "Martes martes kuznetsovi",
+  "parent_en": "Pine Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "松貂（拉蒂恩奥鲁姆亚种）",
+  "la": "Martes martes latinorum",
+  "parent_en": "Pine Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "松貂（洛雷恩齐亚种）",
+  "la": "Martes martes lorenzi",
+  "parent_en": "Pine Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "松貂（指名亚种）",
+  "la": "Martes martes martes",
+  "parent_en": "Pine Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "松貂（米诺里克恩西斯亚种）",
+  "la": "Martes martes minoricensis",
+  "parent_en": "Pine Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "松貂（诺蒂阿利斯亚种）",
+  "la": "Martes martes notialis",
+  "parent_en": "Pine Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "松貂（鲁特纳亚种）",
+  "la": "Martes martes ruthena",
+  "parent_en": "Pine Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "松貂（乌拉尔恩西斯亚种）",
+  "la": "Martes martes uralensis",
+  "parent_en": "Pine Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "纽芬兰貂",
+  "la": "Martes americana atrata",
+  "parent_en": "American Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲貂（阿比埃蒂诺伊德斯亚种）",
+  "la": "Martes americana abietinoides",
+  "parent_en": "American Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲貂（阿克图奥萨亚种）",
+  "la": "Martes americana actuosa",
+  "parent_en": "American Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲貂（指名亚种）",
+  "la": "Martes americana americana",
+  "parent_en": "American Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲貂（凯纳伊恩西斯亚种）",
+  "la": "Martes americana kenaiensis",
+  "parent_en": "American Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "日本貂（科雷恩西斯亚种）",
+  "la": "Martes melampus coreensis",
+  "parent_en": "Japanese Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "日本貂（指名亚种）",
+  "la": "Martes melampus melampus",
+  "parent_en": "Japanese Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "日本貂（特苏恩西斯亚种）",
+  "la": "Martes melampus tsuensis",
+  "parent_en": "Japanese Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "北美貂（指名亚种）",
+  "la": "Martes caurina caurina",
+  "parent_en": "Pacific Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "北美貂（胡姆博尔德特恩西斯亚种）",
+  "la": "Martes caurina humboldtensis",
+  "parent_en": "Pacific Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "北美貂（内索菲拉亚种）",
+  "la": "Martes caurina nesophila",
+  "parent_en": "Pacific Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "北美貂（诺比利斯亚种）",
+  "la": "Martes caurina nobilis",
+  "parent_en": "Pacific Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "渔貂（科卢姆比阿纳亚种）",
+  "la": "Pekania pennanti columbiana",
+  "parent_en": "Fisher",
+  "rank": "亚种"
+ },
+ {
+  "cn": "渔貂（帕西菲卡亚种）",
+  "la": "Pekania pennanti pacifica",
+  "parent_en": "Fisher",
+  "rank": "亚种"
+ },
+ {
+  "cn": "渔貂（指名亚种）",
+  "la": "Pekania pennanti pennanti",
+  "parent_en": "Fisher",
+  "rank": "亚种"
+ },
+ {
+  "cn": "欧亚貂熊",
+  "la": "Gulo gulo gulo",
+  "parent_en": "Wolverine",
+  "rank": "亚种"
+ },
+ {
+  "cn": "北美貂熊",
+  "la": "Gulo gulo luscus",
+  "parent_en": "Wolverine",
+  "rank": "亚种"
+ },
+ {
+  "cn": "貂熊（阿尔布斯亚种）",
+  "la": "Gulo gulo albus",
+  "parent_en": "Wolverine",
+  "rank": "亚种"
+ },
+ {
+  "cn": "貂熊（贝雷莱克伊亚种）",
+  "la": "Gulo gulo berelechii",
+  "parent_en": "Wolverine",
+  "rank": "亚种"
+ },
+ {
+  "cn": "貂熊（贾库特恩西斯亚种）",
+  "la": "Gulo gulo jacutensis",
+  "parent_en": "Wolverine",
+  "rank": "亚种"
+ },
+ {
+  "cn": "貂熊（卡特斯克埃马克恩西斯亚种）",
+  "la": "Gulo gulo katschemakensis",
+  "parent_en": "Wolverine",
+  "rank": "亚种"
+ },
+ {
+  "cn": "貂熊（卢特乌斯亚种）",
+  "la": "Gulo gulo luteus",
+  "parent_en": "Wolverine",
+  "rank": "亚种"
+ },
+ {
+  "cn": "貂熊（斯佩拉埃乌斯亚种）",
+  "la": "Gulo gulo spelaeus",
+  "parent_en": "Wolverine",
+  "rank": "亚种"
+ },
+ {
+  "cn": "貂熊（瓦恩科乌韦尔恩西斯亚种）",
+  "la": "Gulo gulo vancouverensis",
+  "parent_en": "Wolverine",
+  "rank": "亚种"
+ },
+ {
+  "cn": "条纹鼬（阿尔贝斯塞恩斯亚种）",
+  "la": "Ictonyx striatus albescens",
+  "parent_en": "Striped Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "条纹鼬（阿雷纳里乌斯亚种）",
+  "la": "Ictonyx striatus arenarius",
+  "parent_en": "Striped Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "条纹鼬（埃尔戈尼斯亚种）",
+  "la": "Ictonyx striatus elgonis",
+  "parent_en": "Striped Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "条纹鼬（埃尔伊特尔阿埃乌斯亚种）",
+  "la": "Ictonyx striatus erythraeus",
+  "parent_en": "Striped Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "条纹鼬（加恩西恩西斯亚种）",
+  "la": "Ictonyx striatus ghansiensis",
+  "parent_en": "Striped Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "条纹鼬（吉加恩特乌斯亚种）",
+  "la": "Ictonyx striatus giganteus",
+  "parent_en": "Striped Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "条纹鼬（伊恩特尔梅迪乌斯亚种）",
+  "la": "Ictonyx striatus intermedius",
+  "parent_en": "Striped Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "条纹鼬（卡拉哈里库斯亚种）",
+  "la": "Ictonyx striatus kalaharicus",
+  "parent_en": "Striped Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "条纹鼬（拉恩卡斯特里亚种）",
+  "la": "Ictonyx striatus lancasteri",
+  "parent_en": "Striped Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "条纹鼬（利姆波恩西斯亚种）",
+  "la": "Ictonyx striatus limpopoensis",
+  "parent_en": "Striped Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "条纹鼬（马克西穆斯亚种）",
+  "la": "Ictonyx striatus maximus",
+  "parent_en": "Striped Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "条纹鼬（奥布斯克乌拉图斯亚种）",
+  "la": "Ictonyx striatus obscuratus",
+  "parent_en": "Striped Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "条纹鼬（奥拉恩吉埃亚种）",
+  "la": "Ictonyx striatus orangiae",
+  "parent_en": "Striped Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "条纹鼬（奥瓦姆博恩西斯亚种）",
+  "la": "Ictonyx striatus ovamboensis",
+  "parent_en": "Striped Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "条纹鼬（普雷托里埃亚种）",
+  "la": "Ictonyx striatus pretoriae",
+  "parent_en": "Striped Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "条纹鼬（塞内加尔恩西斯亚种）",
+  "la": "Ictonyx striatus senegalensis",
+  "parent_en": "Striped Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "条纹鼬（斯霍埃亚种）",
+  "la": "Ictonyx striatus shoae",
+  "parent_en": "Striped Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "条纹鼬（斯霍尔特里德格伊亚种）",
+  "la": "Ictonyx striatus shortridgei",
+  "parent_en": "Striped Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "条纹鼬（指名亚种）",
+  "la": "Ictonyx striatus striatus",
+  "parent_en": "Striped Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "利比亚鼬（指名亚种）",
+  "la": "Poecilictis libyca libyca",
+  "parent_en": "Saharan Striped Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "利比亚鼬（米诺尔亚种）",
+  "la": "Poecilictis libyca minor",
+  "parent_en": "Saharan Striped Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "利比亚鼬（穆尔蒂维塔亚种）",
+  "la": "Poecilictis libyca multivittata",
+  "parent_en": "Saharan Striped Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "利比亚鼬（奥拉利斯亚种）",
+  "la": "Poecilictis libyca oralis",
+  "parent_en": "Saharan Striped Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "利比亚鼬（罗特斯克伊尔迪亚种）",
+  "la": "Poecilictis libyca rothschildi",
+  "parent_en": "Saharan Striped Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白颈鼬（指名亚种）",
+  "la": "Poecilogale albinucha albinucha",
+  "parent_en": "African Striped Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白颈鼬（贝库阿恩埃亚种）",
+  "la": "Poecilogale albinucha bechuanae",
+  "parent_en": "African Striped Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白颈鼬（多格蒂亚种）",
+  "la": "Poecilogale albinucha doggetti",
+  "parent_en": "African Striped Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白颈鼬（莱博姆博亚种）",
+  "la": "Poecilogale albinucha lebombo",
+  "parent_en": "African Striped Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白颈鼬（特拉恩斯夫阿尔恩西斯亚种）",
+  "la": "Poecilogale albinucha transvaalensis",
+  "parent_en": "African Striped Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "小耳鼬（指名亚种）",
+  "la": "Galictis cuja cuja",
+  "parent_en": "Lesser Grison",
+  "rank": "亚种"
+ },
+ {
+  "cn": "小耳鼬（夫拉克斯亚种）",
+  "la": "Galictis cuja furax",
+  "parent_en": "Lesser Grison",
+  "rank": "亚种"
+ },
+ {
+  "cn": "小耳鼬（胡罗纳克斯亚种）",
+  "la": "Galictis cuja huronax",
+  "parent_en": "Lesser Grison",
+  "rank": "亚种"
+ },
+ {
+  "cn": "小耳鼬（卢特奥拉亚种）",
+  "la": "Galictis cuja luteola",
+  "parent_en": "Lesser Grison",
+  "rank": "亚种"
+ },
+ {
+  "cn": "大耳鼬（阿恩迪纳亚种）",
+  "la": "Galictis vittata andina",
+  "parent_en": "Greater Grison",
+  "rank": "亚种"
+ },
+ {
+  "cn": "大耳鼬（布拉西利恩西斯亚种）",
+  "la": "Galictis vittata brasiliensis",
+  "parent_en": "Greater Grison",
+  "rank": "亚种"
+ },
+ {
+  "cn": "大耳鼬（卡纳斯特拉亚种）",
+  "la": "Galictis vittata canastra",
+  "parent_en": "Greater Grison",
+  "rank": "亚种"
+ },
+ {
+  "cn": "大耳鼬（指名亚种）",
+  "la": "Galictis vittata vittata",
+  "parent_en": "Greater Grison",
+  "rank": "亚种"
+ },
+ {
+  "cn": "虎鼬（科斯赫沃尼科维亚种）",
+  "la": "Vormela peregusna koshewnikowi",
+  "parent_en": "Marbled Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "虎鼬（指名亚种）",
+  "la": "Vormela peregusna peregusna",
+  "parent_en": "Marbled Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狐鼬（指名亚种）",
+  "la": "Eira barbara barbara",
+  "parent_en": "Tayra",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狐鼬（比奥洛吉埃亚种）",
+  "la": "Eira barbara biologiae",
+  "parent_en": "Tayra",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狐鼬（伊恩塞尔塔亚种）",
+  "la": "Eira barbara inserta",
+  "parent_en": "Tayra",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狐鼬（马德伊尔恩西斯亚种）",
+  "la": "Eira barbara madeirensis",
+  "parent_en": "Tayra",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狐鼬（佩鲁阿纳亚种）",
+  "la": "Eira barbara peruana",
+  "parent_en": "Tayra",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狐鼬（波利奥塞法拉亚种）",
+  "la": "Eira barbara poliocephala",
+  "parent_en": "Tayra",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狐鼬（塞内克斯亚种）",
+  "la": "Eira barbara senex",
+  "parent_en": "Tayra",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狐鼬（塞尼利斯亚种）",
+  "la": "Eira barbara senilis",
+  "parent_en": "Tayra",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狐鼬（西努恩西斯亚种）",
+  "la": "Eira barbara sinuensis",
+  "parent_en": "Tayra",
+  "rank": "亚种"
+ },
+ {
+  "cn": "南美鼬（指名亚种）",
+  "la": "Lyncodon patagonicus patagonicus",
+  "parent_en": "Patagonian Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "南美鼬（托马西亚种）",
+  "la": "Lyncodon patagonicus thomasi",
+  "parent_en": "Patagonian Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狗獾（指名亚种）",
+  "la": "Meles meles meles",
+  "parent_en": "European Badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "亚洲狗獾",
+  "la": "Meles meles leptorhynchus",
+  "parent_en": "European Badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狗獾（阿塔瓦亚种）",
+  "la": "Meles meles atava",
+  "parent_en": "European Badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狗獾（米莱里亚种）",
+  "la": "Meles meles milleri",
+  "parent_en": "European Badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狗獾（塔克苏斯亚种）",
+  "la": "Meles meles taxus",
+  "parent_en": "European Badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "亚洲獾（阿雷纳里阿亚种）",
+  "la": "Meles leucurus arenaria",
+  "parent_en": "Asian Badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "亚洲獾（指名亚种）",
+  "la": "Meles leucurus leucurus",
+  "parent_en": "Asian Badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "亚洲獾（西比里卡亚种）",
+  "la": "Meles leucurus sibirica",
+  "parent_en": "Asian Badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "亚洲獾（蒂阿恩斯克阿恩恩西斯亚种）",
+  "la": "Meles leucurus tianschanensis",
+  "parent_en": "Asian Badger",
+  "rank": "亚种"
+ }
+]

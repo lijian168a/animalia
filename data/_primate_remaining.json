@@ -1,0 +1,2518 @@
+{
+ "remaining": [
+  {
+   "sciName": "Allenopithecus_nigroviridis",
+   "mainCommonName": "Allen's Swamp Monkey",
+   "family": "Cercopithecidae",
+   "genus": "Allenopithecus"
+  },
+  {
+   "sciName": "Allochrocebus_lhoesti",
+   "mainCommonName": "L'Hoest's Monkey",
+   "family": "Cercopithecidae",
+   "genus": "Allochrocebus"
+  },
+  {
+   "sciName": "Allochrocebus_preussi",
+   "mainCommonName": "Preuss's Monkey",
+   "family": "Cercopithecidae",
+   "genus": "Allochrocebus"
+  },
+  {
+   "sciName": "Allochrocebus_solatus",
+   "mainCommonName": "Sun-tailed Monkey",
+   "family": "Cercopithecidae",
+   "genus": "Allochrocebus"
+  },
+  {
+   "sciName": "Cercopithecus_ascanius",
+   "mainCommonName": "Red-tailed Monkey",
+   "family": "Cercopithecidae",
+   "genus": "Cercopithecus"
+  },
+  {
+   "sciName": "Cercopithecus_campbelli",
+   "mainCommonName": "Campbell's Monkey",
+   "family": "Cercopithecidae",
+   "genus": "Cercopithecus"
+  },
+  {
+   "sciName": "Cercopithecus_cephus",
+   "mainCommonName": "Mustached Monkey",
+   "family": "Cercopithecidae",
+   "genus": "Cercopithecus"
+  },
+  {
+   "sciName": "Cercopithecus_denti",
+   "mainCommonName": "Dent's Monkey",
+   "family": "Cercopithecidae",
+   "genus": "Cercopithecus"
+  },
+  {
+   "sciName": "Cercopithecus_diana",
+   "mainCommonName": "Diana Monkey",
+   "family": "Cercopithecidae",
+   "genus": "Cercopithecus"
+  },
+  {
+   "sciName": "Cercopithecus_erythrogaster",
+   "mainCommonName": "Red-bellied Monkey",
+   "family": "Cercopithecidae",
+   "genus": "Cercopithecus"
+  },
+  {
+   "sciName": "Cercopithecus_erythrotis",
+   "mainCommonName": "Red-eared Monkey",
+   "family": "Cercopithecidae",
+   "genus": "Cercopithecus"
+  },
+  {
+   "sciName": "Cercopithecus_hamlyni",
+   "mainCommonName": "Owl-faced Monkey",
+   "family": "Cercopithecidae",
+   "genus": "Cercopithecus"
+  },
+  {
+   "sciName": "Cercopithecus_lomamiensis",
+   "mainCommonName": "Lesula",
+   "family": "Cercopithecidae",
+   "genus": "Cercopithecus"
+  },
+  {
+   "sciName": "Cercopithecus_lowei",
+   "mainCommonName": "Lowe's Monkey",
+   "family": "Cercopithecidae",
+   "genus": "Cercopithecus"
+  },
+  {
+   "sciName": "Cercopithecus_mitis",
+   "mainCommonName": "Blue Monkey",
+   "family": "Cercopithecidae",
+   "genus": "Cercopithecus"
+  },
+  {
+   "sciName": "Cercopithecus_mona",
+   "mainCommonName": "Mona Monkey",
+   "family": "Cercopithecidae",
+   "genus": "Cercopithecus"
+  },
+  {
+   "sciName": "Cercopithecus_neglectus",
+   "mainCommonName": "De Brazza's Monkey",
+   "family": "Cercopithecidae",
+   "genus": "Cercopithecus"
+  },
+  {
+   "sciName": "Cercopithecus_nictitans",
+   "mainCommonName": "Putty-nosed Monkey",
+   "family": "Cercopithecidae",
+   "genus": "Cercopithecus"
+  },
+  {
+   "sciName": "Cercopithecus_petaurista",
+   "mainCommonName": "Spot-nosed Monkey",
+   "family": "Cercopithecidae",
+   "genus": "Cercopithecus"
+  },
+  {
+   "sciName": "Cercopithecus_pogonias",
+   "mainCommonName": "Crowned Monkey",
+   "family": "Cercopithecidae",
+   "genus": "Cercopithecus"
+  },
+  {
+   "sciName": "Cercopithecus_roloway",
+   "mainCommonName": "Roloway Monkey",
+   "family": "Cercopithecidae",
+   "genus": "Cercopithecus"
+  },
+  {
+   "sciName": "Cercopithecus_sclateri",
+   "mainCommonName": "Sclater's Monkey",
+   "family": "Cercopithecidae",
+   "genus": "Cercopithecus"
+  },
+  {
+   "sciName": "Cercopithecus_wolfi",
+   "mainCommonName": "Wolf's Monkey",
+   "family": "Cercopithecidae",
+   "genus": "Cercopithecus"
+  },
+  {
+   "sciName": "Chlorocebus_aethiops",
+   "mainCommonName": "Grivet Monkey",
+   "family": "Cercopithecidae",
+   "genus": "Chlorocebus"
+  },
+  {
+   "sciName": "Chlorocebus_cynosuros",
+   "mainCommonName": "Malbrouck Monkey",
+   "family": "Cercopithecidae",
+   "genus": "Chlorocebus"
+  },
+  {
+   "sciName": "Chlorocebus_djamdjamensis",
+   "mainCommonName": "Bale Mountains Monkey",
+   "family": "Cercopithecidae",
+   "genus": "Chlorocebus"
+  },
+  {
+   "sciName": "Chlorocebus_dryas",
+   "mainCommonName": "Dryas Monkey",
+   "family": "Cercopithecidae",
+   "genus": "Chlorocebus"
+  },
+  {
+   "sciName": "Chlorocebus_pygerythrus",
+   "mainCommonName": "Vervet Monkey",
+   "family": "Cercopithecidae",
+   "genus": "Chlorocebus"
+  },
+  {
+   "sciName": "Chlorocebus_sabaeus",
+   "mainCommonName": "Green Monkey",
+   "family": "Cercopithecidae",
+   "genus": "Chlorocebus"
+  },
+  {
+   "sciName": "Chlorocebus_tantalus",
+   "mainCommonName": "Tantalus Monkey",
+   "family": "Cercopithecidae",
+   "genus": "Chlorocebus"
+  },
+  {
+   "sciName": "Erythrocebus_baumstarki",
+   "mainCommonName": "Southern Patas Monkey",
+   "family": "Cercopithecidae",
+   "genus": "Erythrocebus"
+  },
+  {
+   "sciName": "Erythrocebus_patas",
+   "mainCommonName": "Common Patas Monkey",
+   "family": "Cercopithecidae",
+   "genus": "Erythrocebus"
+  },
+  {
+   "sciName": "Erythrocebus_poliophaeus",
+   "mainCommonName": "Blue Nile Patas Monkey",
+   "family": "Cercopithecidae",
+   "genus": "Erythrocebus"
+  },
+  {
+   "sciName": "Miopithecus_ogouensis",
+   "mainCommonName": "Northern Talapoin Monkey",
+   "family": "Cercopithecidae",
+   "genus": "Miopithecus"
+  },
+  {
+   "sciName": "Miopithecus_talapoin",
+   "mainCommonName": "Southern Talapoin Monkey",
+   "family": "Cercopithecidae",
+   "genus": "Miopithecus"
+  },
+  {
+   "sciName": "Cercocebus_agilis",
+   "mainCommonName": "Agile Mangabey",
+   "family": "Cercopithecidae",
+   "genus": "Cercocebus"
+  },
+  {
+   "sciName": "Cercocebus_atys",
+   "mainCommonName": "Sooty Mangabey",
+   "family": "Cercopithecidae",
+   "genus": "Cercocebus"
+  },
+  {
+   "sciName": "Cercocebus_chrysogaster",
+   "mainCommonName": "Golden-bellied Mangabey",
+   "family": "Cercopithecidae",
+   "genus": "Cercocebus"
+  },
+  {
+   "sciName": "Cercocebus_galeritus",
+   "mainCommonName": "Tana River Mangabey",
+   "family": "Cercopithecidae",
+   "genus": "Cercocebus"
+  },
+  {
+   "sciName": "Cercocebus_lunulatus",
+   "mainCommonName": "White-naped Mangabey",
+   "family": "Cercopithecidae",
+   "genus": "Cercocebus"
+  },
+  {
+   "sciName": "Cercocebus_sanjei",
+   "mainCommonName": "Sanje River Mangabey",
+   "family": "Cercopithecidae",
+   "genus": "Cercocebus"
+  },
+  {
+   "sciName": "Cercocebus_torquatus",
+   "mainCommonName": "Red-capped Mangabey",
+   "family": "Cercopithecidae",
+   "genus": "Cercocebus"
+  },
+  {
+   "sciName": "Lophocebus_albigena",
+   "mainCommonName": "Gray-cheeked Mangabey",
+   "family": "Cercopithecidae",
+   "genus": "Lophocebus"
+  },
+  {
+   "sciName": "Lophocebus_aterrimus",
+   "mainCommonName": "Black Crested Mangabey",
+   "family": "Cercopithecidae",
+   "genus": "Lophocebus"
+  },
+  {
+   "sciName": "Lophocebus_johnstoni",
+   "mainCommonName": "Johnston's Mangabey",
+   "family": "Cercopithecidae",
+   "genus": "Lophocebus"
+  },
+  {
+   "sciName": "Lophocebus_opdenboschi",
+   "mainCommonName": "Southern Black Crested Mangabey",
+   "family": "Cercopithecidae",
+   "genus": "Lophocebus"
+  },
+  {
+   "sciName": "Lophocebus_osmani",
+   "mainCommonName": "Rusty-Mantled Mangabey",
+   "family": "Cercopithecidae",
+   "genus": "Lophocebus"
+  },
+  {
+   "sciName": "Lophocebus_ugandae",
+   "mainCommonName": "Ugandan Crested Mangabey",
+   "family": "Cercopithecidae",
+   "genus": "Lophocebus"
+  },
+  {
+   "sciName": "Macaca_arctoides",
+   "mainCommonName": "Stump-tailed Macaque",
+   "family": "Cercopithecidae",
+   "genus": "Macaca"
+  },
+  {
+   "sciName": "Macaca_assamensis",
+   "mainCommonName": "Assamese Macaque",
+   "family": "Cercopithecidae",
+   "genus": "Macaca"
+  },
+  {
+   "sciName": "Macaca_brunnescens",
+   "mainCommonName": "Buton Macaque",
+   "family": "Cercopithecidae",
+   "genus": "Macaca"
+  },
+  {
+   "sciName": "Macaca_cyclopis",
+   "mainCommonName": "Taiwanese Macaque",
+   "family": "Cercopithecidae",
+   "genus": "Macaca"
+  },
+  {
+   "sciName": "Macaca_fascicularis",
+   "mainCommonName": "Long-tailed Macaque",
+   "family": "Cercopithecidae",
+   "genus": "Macaca"
+  },
+  {
+   "sciName": "Macaca_fuscata",
+   "mainCommonName": "Japanese Macaque",
+   "family": "Cercopithecidae",
+   "genus": "Macaca"
+  },
+  {
+   "sciName": "Macaca_hecki",
+   "mainCommonName": "Heck's Macaque",
+   "family": "Cercopithecidae",
+   "genus": "Macaca"
+  },
+  {
+   "sciName": "Macaca_leonina",
+   "mainCommonName": "Northern Pig-tailed Macaque",
+   "family": "Cercopithecidae",
+   "genus": "Macaca"
+  },
+  {
+   "sciName": "Macaca_leucogenys",
+   "mainCommonName": "White-cheeked Macaque",
+   "family": "Cercopithecidae",
+   "genus": "Macaca"
+  },
+  {
+   "sciName": "Macaca_maura",
+   "mainCommonName": "Moor Macaque",
+   "family": "Cercopithecidae",
+   "genus": "Macaca"
+  },
+  {
+   "sciName": "Macaca_mulatta",
+   "mainCommonName": "Rhesus Macaque",
+   "family": "Cercopithecidae",
+   "genus": "Macaca"
+  },
+  {
+   "sciName": "Macaca_munzala",
+   "mainCommonName": "Arunachal Macaque",
+   "family": "Cercopithecidae",
+   "genus": "Macaca"
+  },
+  {
+   "sciName": "Macaca_nemestrina",
+   "mainCommonName": "Southern Pig-tailed Macaque",
+   "family": "Cercopithecidae",
+   "genus": "Macaca"
+  },
+  {
+   "sciName": "Macaca_nigra",
+   "mainCommonName": "Crested Macaque",
+   "family": "Cercopithecidae",
+   "genus": "Macaca"
+  },
+  {
+   "sciName": "Macaca_nigrescens",
+   "mainCommonName": "Gorontalo Macaque",
+   "family": "Cercopithecidae",
+   "genus": "Macaca"
+  },
+  {
+   "sciName": "Macaca_ochreata",
+   "mainCommonName": "Booted Macaque",
+   "family": "Cercopithecidae",
+   "genus": "Macaca"
+  },
+  {
+   "sciName": "Macaca_pagensis",
+   "mainCommonName": "Pagai Macaque",
+   "family": "Cercopithecidae",
+   "genus": "Macaca"
+  },
+  {
+   "sciName": "Macaca_radiata",
+   "mainCommonName": "Bonnet Macaque",
+   "family": "Cercopithecidae",
+   "genus": "Macaca"
+  },
+  {
+   "sciName": "Macaca_selai",
+   "mainCommonName": "Sela Macaque",
+   "family": "Cercopithecidae",
+   "genus": "Macaca"
+  },
+  {
+   "sciName": "Macaca_siberu",
+   "mainCommonName": "Siberut Macaque",
+   "family": "Cercopithecidae",
+   "genus": "Macaca"
+  },
+  {
+   "sciName": "Macaca_silenus",
+   "mainCommonName": "Lion-tailed Macaque",
+   "family": "Cercopithecidae",
+   "genus": "Macaca"
+  },
+  {
+   "sciName": "Macaca_sinica",
+   "mainCommonName": "Toque Macaque",
+   "family": "Cercopithecidae",
+   "genus": "Macaca"
+  },
+  {
+   "sciName": "Macaca_sylvanus",
+   "mainCommonName": "Barbary Macaque",
+   "family": "Cercopithecidae",
+   "genus": "Macaca"
+  },
+  {
+   "sciName": "Macaca_thibetana",
+   "mainCommonName": "Tibetan Macaque",
+   "family": "Cercopithecidae",
+   "genus": "Macaca"
+  },
+  {
+   "sciName": "Macaca_tonkeana",
+   "mainCommonName": "Tonkean Macaque",
+   "family": "Cercopithecidae",
+   "genus": "Macaca"
+  },
+  {
+   "sciName": "Mandrillus_leucophaeus",
+   "mainCommonName": "Drill",
+   "family": "Cercopithecidae",
+   "genus": "Mandrillus"
+  },
+  {
+   "sciName": "Mandrillus_sphinx",
+   "mainCommonName": "Mandrill",
+   "family": "Cercopithecidae",
+   "genus": "Mandrillus"
+  },
+  {
+   "sciName": "Papio_anubis",
+   "mainCommonName": "Olive Baboon",
+   "family": "Cercopithecidae",
+   "genus": "Papio"
+  },
+  {
+   "sciName": "Papio_cynocephalus",
+   "mainCommonName": "Yellow Baboon",
+   "family": "Cercopithecidae",
+   "genus": "Papio"
+  },
+  {
+   "sciName": "Papio_hamadryas",
+   "mainCommonName": "Hamadryas Baboon",
+   "family": "Cercopithecidae",
+   "genus": "Papio"
+  },
+  {
+   "sciName": "Papio_kindae",
+   "mainCommonName": "Kinda Baboon",
+   "family": "Cercopithecidae",
+   "genus": "Papio"
+  },
+  {
+   "sciName": "Papio_papio",
+   "mainCommonName": "Guinea Baboon",
+   "family": "Cercopithecidae",
+   "genus": "Papio"
+  },
+  {
+   "sciName": "Papio_ursinus",
+   "mainCommonName": "Chacma Baboon",
+   "family": "Cercopithecidae",
+   "genus": "Papio"
+  },
+  {
+   "sciName": "Rungwecebus_kipunji",
+   "mainCommonName": "Kipunji",
+   "family": "Cercopithecidae",
+   "genus": "Rungwecebus"
+  },
+  {
+   "sciName": "Theropithecus_gelada",
+   "mainCommonName": "Gelada",
+   "family": "Cercopithecidae",
+   "genus": "Theropithecus"
+  },
+  {
+   "sciName": "Colobus_angolensis",
+   "mainCommonName": "Angolan Colobus",
+   "family": "Cercopithecidae",
+   "genus": "Colobus"
+  },
+  {
+   "sciName": "Colobus_congoensis",
+   "mainCommonName": "Likweli",
+   "family": "Cercopithecidae",
+   "genus": "Colobus"
+  },
+  {
+   "sciName": "Colobus_guereza",
+   "mainCommonName": "Guereza",
+   "family": "Cercopithecidae",
+   "genus": "Colobus"
+  },
+  {
+   "sciName": "Colobus_polykomos",
+   "mainCommonName": "King Colobus",
+   "family": "Cercopithecidae",
+   "genus": "Colobus"
+  },
+  {
+   "sciName": "Colobus_satanas",
+   "mainCommonName": "Black Colobus",
+   "family": "Cercopithecidae",
+   "genus": "Colobus"
+  },
+  {
+   "sciName": "Colobus_vellerosus",
+   "mainCommonName": "White-thighed Colobus",
+   "family": "Cercopithecidae",
+   "genus": "Colobus"
+  },
+  {
+   "sciName": "Piliocolobus_badius",
+   "mainCommonName": "Upper Guinea Red Colobus",
+   "family": "Cercopithecidae",
+   "genus": "Piliocolobus"
+  },
+  {
+   "sciName": "Piliocolobus_bouvieri",
+   "mainCommonName": "Bouvier's Red Colobus",
+   "family": "Cercopithecidae",
+   "genus": "Piliocolobus"
+  },
+  {
+   "sciName": "Piliocolobus_epieni",
+   "mainCommonName": "Niger Delta Red Colobus",
+   "family": "Cercopithecidae",
+   "genus": "Piliocolobus"
+  },
+  {
+   "sciName": "Piliocolobus_foai",
+   "mainCommonName": "Foa's Red Colobus",
+   "family": "Cercopithecidae",
+   "genus": "Piliocolobus"
+  },
+  {
+   "sciName": "Piliocolobus_gordonorum",
+   "mainCommonName": "Udzungwa Red Colobus",
+   "family": "Cercopithecidae",
+   "genus": "Piliocolobus"
+  },
+  {
+   "sciName": "Piliocolobus_kirkii",
+   "mainCommonName": "Zanzibar Red Colobus",
+   "family": "Cercopithecidae",
+   "genus": "Piliocolobus"
+  },
+  {
+   "sciName": "Piliocolobus_langi",
+   "mainCommonName": "Lang's Red Colobus",
+   "family": "Cercopithecidae",
+   "genus": "Piliocolobus"
+  },
+  {
+   "sciName": "Piliocolobus_oustaleti",
+   "mainCommonName": "Oustalet's Red Colobus",
+   "family": "Cercopithecidae",
+   "genus": "Piliocolobus"
+  },
+  {
+   "sciName": "Piliocolobus_parmentieri",
+   "mainCommonName": "Lomami Red Colobus",
+   "family": "Cercopithecidae",
+   "genus": "Piliocolobus"
+  },
+  {
+   "sciName": "Piliocolobus_pennantii",
+   "mainCommonName": "Pennant's Red Colobus",
+   "family": "Cercopithecidae",
+   "genus": "Piliocolobus"
+  },
+  {
+   "sciName": "Piliocolobus_preussi",
+   "mainCommonName": "Preuss's Red Colobus",
+   "family": "Cercopithecidae",
+   "genus": "Piliocolobus"
+  },
+  {
+   "sciName": "Piliocolobus_rufomitratus",
+   "mainCommonName": "Tana River Red Colobus",
+   "family": "Cercopithecidae",
+   "genus": "Piliocolobus"
+  },
+  {
+   "sciName": "Piliocolobus_semlikiensis",
+   "mainCommonName": "Semliki Red Colobus",
+   "family": "Cercopithecidae",
+   "genus": "Piliocolobus"
+  },
+  {
+   "sciName": "Piliocolobus_tephrosceles",
+   "mainCommonName": "Ashy Red Colobus",
+   "family": "Cercopithecidae",
+   "genus": "Piliocolobus"
+  },
+  {
+   "sciName": "Piliocolobus_tholloni",
+   "mainCommonName": "Tshuapa Red Colobus",
+   "family": "Cercopithecidae",
+   "genus": "Piliocolobus"
+  },
+  {
+   "sciName": "Piliocolobus_waldroni",
+   "mainCommonName": "Miss Waldron's Red Colobus",
+   "family": "Cercopithecidae",
+   "genus": "Piliocolobus"
+  },
+  {
+   "sciName": "Procolobus_verus",
+   "mainCommonName": "Olive Colobus",
+   "family": "Cercopithecidae",
+   "genus": "Procolobus"
+  },
+  {
+   "sciName": "Nasalis_larvatus",
+   "mainCommonName": "Proboscis Monkey",
+   "family": "Cercopithecidae",
+   "genus": "Nasalis"
+  },
+  {
+   "sciName": "Presbytis_bicolor",
+   "mainCommonName": "Black-and-white Langur",
+   "family": "Cercopithecidae",
+   "genus": "Presbytis"
+  },
+  {
+   "sciName": "Presbytis_canicrus",
+   "mainCommonName": "Miller's Langur",
+   "family": "Cercopithecidae",
+   "genus": "Presbytis"
+  },
+  {
+   "sciName": "Presbytis_chrysomelas",
+   "mainCommonName": "Cross-marked Langur",
+   "family": "Cercopithecidae",
+   "genus": "Presbytis"
+  },
+  {
+   "sciName": "Presbytis_comata",
+   "mainCommonName": "Javan Grizzled Langur",
+   "family": "Cercopithecidae",
+   "genus": "Presbytis"
+  },
+  {
+   "sciName": "Presbytis_femoralis",
+   "mainCommonName": "Raffles's Banded Langur",
+   "family": "Cercopithecidae",
+   "genus": "Presbytis"
+  },
+  {
+   "sciName": "Presbytis_fredericae",
+   "mainCommonName": "Javan Fuscous Langur",
+   "family": "Cercopithecidae",
+   "genus": "Presbytis"
+  },
+  {
+   "sciName": "Presbytis_frontata",
+   "mainCommonName": "White-fronted Langur",
+   "family": "Cercopithecidae",
+   "genus": "Presbytis"
+  },
+  {
+   "sciName": "Presbytis_hosei",
+   "mainCommonName": "Hose's Langur",
+   "family": "Cercopithecidae",
+   "genus": "Presbytis"
+  },
+  {
+   "sciName": "Presbytis_melalophos",
+   "mainCommonName": "Black-crested Sumatran Langur",
+   "family": "Cercopithecidae",
+   "genus": "Presbytis"
+  },
+  {
+   "sciName": "Presbytis_mitrata",
+   "mainCommonName": "Mitered Langur",
+   "family": "Cercopithecidae",
+   "genus": "Presbytis"
+  },
+  {
+   "sciName": "Presbytis_natunae",
+   "mainCommonName": "Natuna Islands Langur",
+   "family": "Cercopithecidae",
+   "genus": "Presbytis"
+  },
+  {
+   "sciName": "Presbytis_percura",
+   "mainCommonName": "East Sumatran Banded Langur",
+   "family": "Cercopithecidae",
+   "genus": "Presbytis"
+  },
+  {
+   "sciName": "Presbytis_potenziani",
+   "mainCommonName": "Mentawai Langur",
+   "family": "Cercopithecidae",
+   "genus": "Presbytis"
+  },
+  {
+   "sciName": "Presbytis_robinsoni",
+   "mainCommonName": "Robinson's Banded Langur",
+   "family": "Cercopithecidae",
+   "genus": "Presbytis"
+  },
+  {
+   "sciName": "Presbytis_rubicunda",
+   "mainCommonName": "Maroon Langur",
+   "family": "Cercopithecidae",
+   "genus": "Presbytis"
+  },
+  {
+   "sciName": "Presbytis_sabana",
+   "mainCommonName": "Sabah Grizzled Langur",
+   "family": "Cercopithecidae",
+   "genus": "Presbytis"
+  },
+  {
+   "sciName": "Presbytis_siamensis",
+   "mainCommonName": "Pale-thighed Langur",
+   "family": "Cercopithecidae",
+   "genus": "Presbytis"
+  },
+  {
+   "sciName": "Presbytis_siberu",
+   "mainCommonName": "Siberut Langur",
+   "family": "Cercopithecidae",
+   "genus": "Presbytis"
+  },
+  {
+   "sciName": "Presbytis_sumatrana",
+   "mainCommonName": "Black Sumatran Langur",
+   "family": "Cercopithecidae",
+   "genus": "Presbytis"
+  },
+  {
+   "sciName": "Presbytis_thomasi",
+   "mainCommonName": "Thomas's Langur",
+   "family": "Cercopithecidae",
+   "genus": "Presbytis"
+  },
+  {
+   "sciName": "Pygathrix_cinerea",
+   "mainCommonName": "Gray-shanked Douc",
+   "family": "Cercopithecidae",
+   "genus": "Pygathrix"
+  },
+  {
+   "sciName": "Pygathrix_nemaeus",
+   "mainCommonName": "Red-shanked Douc",
+   "family": "Cercopithecidae",
+   "genus": "Pygathrix"
+  },
+  {
+   "sciName": "Pygathrix_nigripes",
+   "mainCommonName": "Black-shanked Douc",
+   "family": "Cercopithecidae",
+   "genus": "Pygathrix"
+  },
+  {
+   "sciName": "Rhinopithecus_avunculus",
+   "mainCommonName": "Tonkin Snub-nosed Monkey",
+   "family": "Cercopithecidae",
+   "genus": "Rhinopithecus"
+  },
+  {
+   "sciName": "Rhinopithecus_bieti",
+   "mainCommonName": "Yunnan Snub-nosed Monkey",
+   "family": "Cercopithecidae",
+   "genus": "Rhinopithecus"
+  },
+  {
+   "sciName": "Rhinopithecus_brelichi",
+   "mainCommonName": "Guizhou Snub-nosed Monkey",
+   "family": "Cercopithecidae",
+   "genus": "Rhinopithecus"
+  },
+  {
+   "sciName": "Rhinopithecus_roxellana",
+   "mainCommonName": "Golden Snub-nosed Monkey",
+   "family": "Cercopithecidae",
+   "genus": "Rhinopithecus"
+  },
+  {
+   "sciName": "Rhinopithecus_strykeri",
+   "mainCommonName": "Stryker's Snub-nosed Monkey",
+   "family": "Cercopithecidae",
+   "genus": "Rhinopithecus"
+  },
+  {
+   "sciName": "Semnopithecus_ajax",
+   "mainCommonName": "Chamba Sacred Langur",
+   "family": "Cercopithecidae",
+   "genus": "Semnopithecus"
+  },
+  {
+   "sciName": "Semnopithecus_entellus",
+   "mainCommonName": "Bengal Sacred Langur",
+   "family": "Cercopithecidae",
+   "genus": "Semnopithecus"
+  },
+  {
+   "sciName": "Semnopithecus_hector",
+   "mainCommonName": "Terai Sacred Langur",
+   "family": "Cercopithecidae",
+   "genus": "Semnopithecus"
+  },
+  {
+   "sciName": "Semnopithecus_hypoleucos",
+   "mainCommonName": "Malabar Sacred Langur",
+   "family": "Cercopithecidae",
+   "genus": "Semnopithecus"
+  },
+  {
+   "sciName": "Semnopithecus_johnii",
+   "mainCommonName": "Nilgiri Langur",
+   "family": "Cercopithecidae",
+   "genus": "Semnopithecus"
+  },
+  {
+   "sciName": "Semnopithecus_priam",
+   "mainCommonName": "Tufted Gray Langur",
+   "family": "Cercopithecidae",
+   "genus": "Semnopithecus"
+  },
+  {
+   "sciName": "Semnopithecus_schistaceus",
+   "mainCommonName": "Nepal Sacred Langur",
+   "family": "Cercopithecidae",
+   "genus": "Semnopithecus"
+  },
+  {
+   "sciName": "Semnopithecus_vetulus",
+   "mainCommonName": "Purple-faced Langur",
+   "family": "Cercopithecidae",
+   "genus": "Semnopithecus"
+  },
+  {
+   "sciName": "Simias_concolor",
+   "mainCommonName": "Pig-tailed Langur",
+   "family": "Cercopithecidae",
+   "genus": "Simias"
+  },
+  {
+   "sciName": "Trachypithecus_auratus",
+   "mainCommonName": "East Javan Langur",
+   "family": "Cercopithecidae",
+   "genus": "Trachypithecus"
+  },
+  {
+   "sciName": "Trachypithecus_barbei",
+   "mainCommonName": "Tenasserim Langur",
+   "family": "Cercopithecidae",
+   "genus": "Trachypithecus"
+  },
+  {
+   "sciName": "Trachypithecus_crepusculus",
+   "mainCommonName": "Indochinese Gray Langur",
+   "family": "Cercopithecidae",
+   "genus": "Trachypithecus"
+  },
+  {
+   "sciName": "Trachypithecus_cristatus",
+   "mainCommonName": "Sunda Silvery Langur",
+   "family": "Cercopithecidae",
+   "genus": "Trachypithecus"
+  },
+  {
+   "sciName": "Trachypithecus_delacouri",
+   "mainCommonName": "Delacour's Langur",
+   "family": "Cercopithecidae",
+   "genus": "Trachypithecus"
+  },
+  {
+   "sciName": "Trachypithecus_ebenus",
+   "mainCommonName": "Black Langur",
+   "family": "Cercopithecidae",
+   "genus": "Trachypithecus"
+  },
+  {
+   "sciName": "Trachypithecus_francoisi",
+   "mainCommonName": "François's Langur",
+   "family": "Cercopithecidae",
+   "genus": "Trachypithecus"
+  },
+  {
+   "sciName": "Trachypithecus_geei",
+   "mainCommonName": "Golden Langur",
+   "family": "Cercopithecidae",
+   "genus": "Trachypithecus"
+  },
+  {
+   "sciName": "Trachypithecus_germaini",
+   "mainCommonName": "Germain's Langur",
+   "family": "Cercopithecidae",
+   "genus": "Trachypithecus"
+  },
+  {
+   "sciName": "Trachypithecus_hatinhensis",
+   "mainCommonName": "Hatinh Langur",
+   "family": "Cercopithecidae",
+   "genus": "Trachypithecus"
+  },
+  {
+   "sciName": "Trachypithecus_laotum",
+   "mainCommonName": "Laos Langur",
+   "family": "Cercopithecidae",
+   "genus": "Trachypithecus"
+  },
+  {
+   "sciName": "Trachypithecus_leucocephalus",
+   "mainCommonName": "White-headed Langur",
+   "family": "Cercopithecidae",
+   "genus": "Trachypithecus"
+  },
+  {
+   "sciName": "Trachypithecus_margarita",
+   "mainCommonName": "Annamese Langur",
+   "family": "Cercopithecidae",
+   "genus": "Trachypithecus"
+  },
+  {
+   "sciName": "Trachypithecus_mauritius",
+   "mainCommonName": "West Javan Langur",
+   "family": "Cercopithecidae",
+   "genus": "Trachypithecus"
+  },
+  {
+   "sciName": "Trachypithecus_melamera",
+   "mainCommonName": "Shan Langur",
+   "family": "Cercopithecidae",
+   "genus": "Trachypithecus"
+  },
+  {
+   "sciName": "Trachypithecus_obscurus",
+   "mainCommonName": "Dusky Langur",
+   "family": "Cercopithecidae",
+   "genus": "Trachypithecus"
+  },
+  {
+   "sciName": "Trachypithecus_phayrei",
+   "mainCommonName": "Phayre's Langur",
+   "family": "Cercopithecidae",
+   "genus": "Trachypithecus"
+  },
+  {
+   "sciName": "Trachypithecus_pileatus",
+   "mainCommonName": "Capped Langur",
+   "family": "Cercopithecidae",
+   "genus": "Trachypithecus"
+  },
+  {
+   "sciName": "Trachypithecus_poliocephalus",
+   "mainCommonName": "Cat Ba Langur",
+   "family": "Cercopithecidae",
+   "genus": "Trachypithecus"
+  },
+  {
+   "sciName": "Trachypithecus_popa",
+   "mainCommonName": "Popa Langur",
+   "family": "Cercopithecidae",
+   "genus": "Trachypithecus"
+  },
+  {
+   "sciName": "Trachypithecus_selangorensis",
+   "mainCommonName": "Selangor Silvery Langur",
+   "family": "Cercopithecidae",
+   "genus": "Trachypithecus"
+  },
+  {
+   "sciName": "Trachypithecus_shortridgei",
+   "mainCommonName": "Shortridge's Langur",
+   "family": "Cercopithecidae",
+   "genus": "Trachypithecus"
+  },
+  {
+   "sciName": "Gorilla_beringei",
+   "mainCommonName": "Eastern Gorilla",
+   "family": "Hominidae",
+   "genus": "Gorilla"
+  },
+  {
+   "sciName": "Gorilla_gorilla",
+   "mainCommonName": "Western Gorilla",
+   "family": "Hominidae",
+   "genus": "Gorilla"
+  },
+  {
+   "sciName": "Homo_sapiens",
+   "mainCommonName": "Human",
+   "family": "Hominidae",
+   "genus": "Homo"
+  },
+  {
+   "sciName": "Pan_paniscus",
+   "mainCommonName": "Bonobo",
+   "family": "Hominidae",
+   "genus": "Pan"
+  },
+  {
+   "sciName": "Pan_troglodytes",
+   "mainCommonName": "Chimpanzee",
+   "family": "Hominidae",
+   "genus": "Pan"
+  },
+  {
+   "sciName": "Pongo_abelii",
+   "mainCommonName": "Sumatran Orangutan",
+   "family": "Hominidae",
+   "genus": "Pongo"
+  },
+  {
+   "sciName": "Pongo_pygmaeus",
+   "mainCommonName": "Bornean Orangutan",
+   "family": "Hominidae",
+   "genus": "Pongo"
+  },
+  {
+   "sciName": "Pongo_tapanuliensis",
+   "mainCommonName": "Tapanuli Orangutan",
+   "family": "Hominidae",
+   "genus": "Pongo"
+  },
+  {
+   "sciName": "Aotus_azarae",
+   "mainCommonName": "Azara's Night Monkey",
+   "family": "Aotidae",
+   "genus": "Aotus"
+  },
+  {
+   "sciName": "Aotus_brumbacki",
+   "mainCommonName": "Brumback's Night Monkey",
+   "family": "Aotidae",
+   "genus": "Aotus"
+  },
+  {
+   "sciName": "Aotus_griseimembra",
+   "mainCommonName": "Gray-legged Night Monkey",
+   "family": "Aotidae",
+   "genus": "Aotus"
+  },
+  {
+   "sciName": "Aotus_lemurinus",
+   "mainCommonName": "Lemurine Night Monkey",
+   "family": "Aotidae",
+   "genus": "Aotus"
+  },
+  {
+   "sciName": "Aotus_miconax",
+   "mainCommonName": "Andean Night Monkey",
+   "family": "Aotidae",
+   "genus": "Aotus"
+  },
+  {
+   "sciName": "Aotus_nancymai",
+   "mainCommonName": "Ma's Night Monkey",
+   "family": "Aotidae",
+   "genus": "Aotus"
+  },
+  {
+   "sciName": "Aotus_nigriceps",
+   "mainCommonName": "Black-headed Night Monkey",
+   "family": "Aotidae",
+   "genus": "Aotus"
+  },
+  {
+   "sciName": "Aotus_trivirgatus",
+   "mainCommonName": "Humboldt's Night Monkey",
+   "family": "Aotidae",
+   "genus": "Aotus"
+  },
+  {
+   "sciName": "Aotus_vociferans",
+   "mainCommonName": "Spix's Night Monkey",
+   "family": "Aotidae",
+   "genus": "Aotus"
+  },
+  {
+   "sciName": "Aotus_zonalis",
+   "mainCommonName": "Panamanian Night Monkey",
+   "family": "Aotidae",
+   "genus": "Aotus"
+  },
+  {
+   "sciName": "Alouatta_arctoidea",
+   "mainCommonName": "Ursine Red Howler",
+   "family": "Atelidae",
+   "genus": "Alouatta"
+  },
+  {
+   "sciName": "Alouatta_belzebul",
+   "mainCommonName": "Eastern Red-handed Howler",
+   "family": "Atelidae",
+   "genus": "Alouatta"
+  },
+  {
+   "sciName": "Alouatta_caraya",
+   "mainCommonName": "Black-and-gold Howler",
+   "family": "Atelidae",
+   "genus": "Alouatta"
+  },
+  {
+   "sciName": "Alouatta_discolor",
+   "mainCommonName": "Spix's Red-handed Howler",
+   "family": "Atelidae",
+   "genus": "Alouatta"
+  },
+  {
+   "sciName": "Alouatta_guariba",
+   "mainCommonName": "Brown Howler",
+   "family": "Atelidae",
+   "genus": "Alouatta"
+  },
+  {
+   "sciName": "Alouatta_macconnelli",
+   "mainCommonName": "Guianan Red Howler",
+   "family": "Atelidae",
+   "genus": "Alouatta"
+  },
+  {
+   "sciName": "Alouatta_nigerrima",
+   "mainCommonName": "Amazon Black Howler",
+   "family": "Atelidae",
+   "genus": "Alouatta"
+  },
+  {
+   "sciName": "Alouatta_palliata",
+   "mainCommonName": "Mantled Howler",
+   "family": "Atelidae",
+   "genus": "Alouatta"
+  },
+  {
+   "sciName": "Alouatta_pigra",
+   "mainCommonName": "Central American Black Howler",
+   "family": "Atelidae",
+   "genus": "Alouatta"
+  },
+  {
+   "sciName": "Alouatta_sara",
+   "mainCommonName": "Bolivian Red Howler",
+   "family": "Atelidae",
+   "genus": "Alouatta"
+  },
+  {
+   "sciName": "Alouatta_seniculus",
+   "mainCommonName": "Colombian Red Howler",
+   "family": "Atelidae",
+   "genus": "Alouatta"
+  },
+  {
+   "sciName": "Alouatta_ululata",
+   "mainCommonName": "Maranhão Red-handed Howler",
+   "family": "Atelidae",
+   "genus": "Alouatta"
+  },
+  {
+   "sciName": "Ateles_belzebuth",
+   "mainCommonName": "White-bellied Spider Monkey",
+   "family": "Atelidae",
+   "genus": "Ateles"
+  },
+  {
+   "sciName": "Ateles_chamek",
+   "mainCommonName": "Black Spider Monkey",
+   "family": "Atelidae",
+   "genus": "Ateles"
+  },
+  {
+   "sciName": "Ateles_fusciceps",
+   "mainCommonName": "Brown-headed Spider Monkey",
+   "family": "Atelidae",
+   "genus": "Ateles"
+  },
+  {
+   "sciName": "Ateles_geoffroyi",
+   "mainCommonName": "Central American Spider Monkey",
+   "family": "Atelidae",
+   "genus": "Ateles"
+  },
+  {
+   "sciName": "Ateles_hybridus",
+   "mainCommonName": "Variegated Spider Monkey",
+   "family": "Atelidae",
+   "genus": "Ateles"
+  },
+  {
+   "sciName": "Ateles_marginatus",
+   "mainCommonName": "White-whiskered Spider Monkey",
+   "family": "Atelidae",
+   "genus": "Ateles"
+  },
+  {
+   "sciName": "Ateles_paniscus",
+   "mainCommonName": "Red-faced Black Spider Monkey",
+   "family": "Atelidae",
+   "genus": "Ateles"
+  },
+  {
+   "sciName": "Brachyteles_arachnoides",
+   "mainCommonName": "Southern Muriqui",
+   "family": "Atelidae",
+   "genus": "Brachyteles"
+  },
+  {
+   "sciName": "Brachyteles_hypoxanthus",
+   "mainCommonName": "Northern Muriqui",
+   "family": "Atelidae",
+   "genus": "Brachyteles"
+  },
+  {
+   "sciName": "Lagothrix_flavicauda",
+   "mainCommonName": "Yellow-tailed Woolly Monkey",
+   "family": "Atelidae",
+   "genus": "Lagothrix"
+  },
+  {
+   "sciName": "Lagothrix_lagothricha",
+   "mainCommonName": "Common Woolly Monkey",
+   "family": "Atelidae",
+   "genus": "Lagothrix"
+  },
+  {
+   "sciName": "Callimico_goeldii",
+   "mainCommonName": "Goeldi's Monkey",
+   "family": "Callitrichidae",
+   "genus": "Callimico"
+  },
+  {
+   "sciName": "Callithrix_aurita",
+   "mainCommonName": "Buffy-tufted-ear Marmoset",
+   "family": "Callitrichidae",
+   "genus": "Callithrix"
+  },
+  {
+   "sciName": "Callithrix_flaviceps",
+   "mainCommonName": "Buffy-headed Marmoset",
+   "family": "Callitrichidae",
+   "genus": "Callithrix"
+  },
+  {
+   "sciName": "Callithrix_geoffroyi",
+   "mainCommonName": "Geoffroy's Tufted-ear Marmoset",
+   "family": "Callitrichidae",
+   "genus": "Callithrix"
+  },
+  {
+   "sciName": "Callithrix_jacchus",
+   "mainCommonName": "Common Marmoset",
+   "family": "Callitrichidae",
+   "genus": "Callithrix"
+  },
+  {
+   "sciName": "Callithrix_kuhlii",
+   "mainCommonName": "Wied's Marmoset",
+   "family": "Callitrichidae",
+   "genus": "Callithrix"
+  },
+  {
+   "sciName": "Callithrix_penicillata",
+   "mainCommonName": "Black-tufted-ear Marmoset",
+   "family": "Callitrichidae",
+   "genus": "Callithrix"
+  },
+  {
+   "sciName": "Cebuella_niveiventris",
+   "mainCommonName": "Southern Pygmy Marmoset",
+   "family": "Callitrichidae",
+   "genus": "Cebuella"
+  },
+  {
+   "sciName": "Cebuella_pygmaea",
+   "mainCommonName": "Northern Pygmy Marmoset",
+   "family": "Callitrichidae",
+   "genus": "Cebuella"
+  },
+  {
+   "sciName": "Leontopithecus_caissara",
+   "mainCommonName": "Black-faced Lion Tamarin",
+   "family": "Callitrichidae",
+   "genus": "Leontopithecus"
+  },
+  {
+   "sciName": "Leontopithecus_chrysomelas",
+   "mainCommonName": "Golden-headed Lion Tamarin",
+   "family": "Callitrichidae",
+   "genus": "Leontopithecus"
+  },
+  {
+   "sciName": "Leontopithecus_chrysopygus",
+   "mainCommonName": "Black Lion Tamarin",
+   "family": "Callitrichidae",
+   "genus": "Leontopithecus"
+  },
+  {
+   "sciName": "Leontopithecus_rosalia",
+   "mainCommonName": "Golden Lion Tamarin",
+   "family": "Callitrichidae",
+   "genus": "Leontopithecus"
+  },
+  {
+   "sciName": "Mico_acariensis",
+   "mainCommonName": "Rio Acarí Marmoset",
+   "family": "Callitrichidae",
+   "genus": "Mico"
+  },
+  {
+   "sciName": "Mico_argentatus",
+   "mainCommonName": "Silvery Marmoset",
+   "family": "Callitrichidae",
+   "genus": "Mico"
+  },
+  {
+   "sciName": "Mico_chrysoleucos",
+   "mainCommonName": "Golden-white Tassel-ear Marmoset",
+   "family": "Callitrichidae",
+   "genus": "Mico"
+  },
+  {
+   "sciName": "Mico_emiliae",
+   "mainCommonName": "Snethlage's Marmoset",
+   "family": "Callitrichidae",
+   "genus": "Mico"
+  },
+  {
+   "sciName": "Mico_humeralifer",
+   "mainCommonName": "Santarém Marmoset",
+   "family": "Callitrichidae",
+   "genus": "Mico"
+  },
+  {
+   "sciName": "Mico_humilis",
+   "mainCommonName": "Black-crowned Dwarf Marmoset",
+   "family": "Callitrichidae",
+   "genus": "Mico"
+  },
+  {
+   "sciName": "Mico_intermedius",
+   "mainCommonName": "Rio Aripuanã Marmoset",
+   "family": "Callitrichidae",
+   "genus": "Mico"
+  },
+  {
+   "sciName": "Mico_leucippe",
+   "mainCommonName": "Golden-white Bare-ear Marmoset",
+   "family": "Callitrichidae",
+   "genus": "Mico"
+  },
+  {
+   "sciName": "Mico_marcai",
+   "mainCommonName": "Marca's Marmoset",
+   "family": "Callitrichidae",
+   "genus": "Mico"
+  },
+  {
+   "sciName": "Mico_mauesi",
+   "mainCommonName": "Maués Marmoset",
+   "family": "Callitrichidae",
+   "genus": "Mico"
+  },
+  {
+   "sciName": "Mico_melanurus",
+   "mainCommonName": "Black-tailed Marmoset",
+   "family": "Callitrichidae",
+   "genus": "Mico"
+  },
+  {
+   "sciName": "Mico_munduruku",
+   "mainCommonName": "Munduruku Marmoset",
+   "family": "Callitrichidae",
+   "genus": "Mico"
+  },
+  {
+   "sciName": "Mico_nigriceps",
+   "mainCommonName": "Black-headed Marmoset",
+   "family": "Callitrichidae",
+   "genus": "Mico"
+  },
+  {
+   "sciName": "Mico_rondoni",
+   "mainCommonName": "Rondon's Marmoset",
+   "family": "Callitrichidae",
+   "genus": "Mico"
+  },
+  {
+   "sciName": "Mico_saterei",
+   "mainCommonName": "Sateré Marmoset",
+   "family": "Callitrichidae",
+   "genus": "Mico"
+  },
+  {
+   "sciName": "Mico_schneideri",
+   "mainCommonName": "Schneider's Marmoset",
+   "family": "Callitrichidae",
+   "genus": "Mico"
+  },
+  {
+   "sciName": "Saguinus_bicolor",
+   "mainCommonName": "Pied Bare-faced Tamarin",
+   "family": "Callitrichidae",
+   "genus": "Saguinus"
+  },
+  {
+   "sciName": "Saguinus_cruzlimai",
+   "mainCommonName": "Cruz Lima's Saddle-back Tamarin",
+   "family": "Callitrichidae",
+   "genus": "Saguinus"
+  },
+  {
+   "sciName": "Saguinus_fuscicollis",
+   "mainCommonName": "Spix's Saddle-back Tamarin",
+   "family": "Callitrichidae",
+   "genus": "Saguinus"
+  },
+  {
+   "sciName": "Saguinus_fuscus",
+   "mainCommonName": "Lesson's Saddle-back Tamarin",
+   "family": "Callitrichidae",
+   "genus": "Saguinus"
+  },
+  {
+   "sciName": "Saguinus_geoffroyi",
+   "mainCommonName": "Geoffroy's Tamarin",
+   "family": "Callitrichidae",
+   "genus": "Saguinus"
+  },
+  {
+   "sciName": "Saguinus_illigeri",
+   "mainCommonName": "Illiger's Saddle-back Tamarin",
+   "family": "Callitrichidae",
+   "genus": "Saguinus"
+  },
+  {
+   "sciName": "Saguinus_imperator",
+   "mainCommonName": "Black-chinned Emperor Tamarin",
+   "family": "Callitrichidae",
+   "genus": "Saguinus"
+  },
+  {
+   "sciName": "Saguinus_inustus",
+   "mainCommonName": "Mottled-face Tamarin",
+   "family": "Callitrichidae",
+   "genus": "Saguinus"
+  },
+  {
+   "sciName": "Saguinus_kulina",
+   "mainCommonName": "Kulinas' Mustached Tamarin",
+   "family": "Callitrichidae",
+   "genus": "Saguinus"
+  },
+  {
+   "sciName": "Saguinus_labiatus",
+   "mainCommonName": "Red-bellied Tamarin",
+   "family": "Callitrichidae",
+   "genus": "Saguinus"
+  },
+  {
+   "sciName": "Saguinus_lagonotus",
+   "mainCommonName": "Red-mantled Saddle-back Tamarin",
+   "family": "Callitrichidae",
+   "genus": "Saguinus"
+  },
+  {
+   "sciName": "Saguinus_leucogenys",
+   "mainCommonName": "Andean Saddle-back Tamarin",
+   "family": "Callitrichidae",
+   "genus": "Saguinus"
+  },
+  {
+   "sciName": "Saguinus_leucopus",
+   "mainCommonName": "White-footed Tamarin",
+   "family": "Callitrichidae",
+   "genus": "Saguinus"
+  },
+  {
+   "sciName": "Saguinus_martinsi",
+   "mainCommonName": "Martins's Bare-faced Tamarin",
+   "family": "Callitrichidae",
+   "genus": "Saguinus"
+  },
+  {
+   "sciName": "Saguinus_midas",
+   "mainCommonName": "Midas Tamarin",
+   "family": "Callitrichidae",
+   "genus": "Saguinus"
+  },
+  {
+   "sciName": "Saguinus_mystax",
+   "mainCommonName": "Spix's Mustached Tamarin",
+   "family": "Callitrichidae",
+   "genus": "Saguinus"
+  },
+  {
+   "sciName": "Saguinus_niger",
+   "mainCommonName": "Western Black-handed Tamarin",
+   "family": "Callitrichidae",
+   "genus": "Saguinus"
+  },
+  {
+   "sciName": "Saguinus_nigricollis",
+   "mainCommonName": "Black-mantled Tamarin",
+   "family": "Callitrichidae",
+   "genus": "Saguinus"
+  },
+  {
+   "sciName": "Saguinus_nigrifrons",
+   "mainCommonName": "Geoffroy's Saddle-back Tamarin",
+   "family": "Callitrichidae",
+   "genus": "Saguinus"
+  },
+  {
+   "sciName": "Saguinus_oedipus",
+   "mainCommonName": "Cotton-top Tamarin",
+   "family": "Callitrichidae",
+   "genus": "Saguinus"
+  },
+  {
+   "sciName": "Saguinus_pileatus",
+   "mainCommonName": "Red-cap Mustached Tamarin",
+   "family": "Callitrichidae",
+   "genus": "Saguinus"
+  },
+  {
+   "sciName": "Saguinus_subgrisescens",
+   "mainCommonName": "Bearded Emperor Tamarin",
+   "family": "Callitrichidae",
+   "genus": "Saguinus"
+  },
+  {
+   "sciName": "Saguinus_tripartitus",
+   "mainCommonName": "Golden-mantled Saddle-back Tamarin",
+   "family": "Callitrichidae",
+   "genus": "Saguinus"
+  },
+  {
+   "sciName": "Saguinus_ursula",
+   "mainCommonName": "Eastern Black-handed Tamarin",
+   "family": "Callitrichidae",
+   "genus": "Saguinus"
+  },
+  {
+   "sciName": "Saguinus_weddellii",
+   "mainCommonName": "Weddell's Saddle-back Tamarin",
+   "family": "Callitrichidae",
+   "genus": "Saguinus"
+  },
+  {
+   "sciName": "Cebus_albifrons",
+   "mainCommonName": "White-fronted Capuchin",
+   "family": "Cebidae",
+   "genus": "Cebus"
+  },
+  {
+   "sciName": "Cebus_capucinus",
+   "mainCommonName": "White-faced Capuchin",
+   "family": "Cebidae",
+   "genus": "Cebus"
+  },
+  {
+   "sciName": "Cebus_kaapori",
+   "mainCommonName": "Ka'apor Capuchin",
+   "family": "Cebidae",
+   "genus": "Cebus"
+  },
+  {
+   "sciName": "Cebus_olivaceus",
+   "mainCommonName": "Weeper Capuchin",
+   "family": "Cebidae",
+   "genus": "Cebus"
+  },
+  {
+   "sciName": "Sapajus_apella",
+   "mainCommonName": "Brown Capuchin",
+   "family": "Cebidae",
+   "genus": "Sapajus"
+  },
+  {
+   "sciName": "Sapajus_cay",
+   "mainCommonName": "Hooded Capuchin",
+   "family": "Cebidae",
+   "genus": "Sapajus"
+  },
+  {
+   "sciName": "Sapajus_flavius",
+   "mainCommonName": "Blond Capuchin",
+   "family": "Cebidae",
+   "genus": "Sapajus"
+  },
+  {
+   "sciName": "Sapajus_libidinosus",
+   "mainCommonName": "Bearded Capuchin",
+   "family": "Cebidae",
+   "genus": "Sapajus"
+  },
+  {
+   "sciName": "Sapajus_nigritus",
+   "mainCommonName": "Black-horned Capuchin",
+   "family": "Cebidae",
+   "genus": "Sapajus"
+  },
+  {
+   "sciName": "Sapajus_robustus",
+   "mainCommonName": "Crested Capuchin",
+   "family": "Cebidae",
+   "genus": "Sapajus"
+  },
+  {
+   "sciName": "Sapajus_xanthosternos",
+   "mainCommonName": "Yellow-breasted Capuchin",
+   "family": "Cebidae",
+   "genus": "Sapajus"
+  },
+  {
+   "sciName": "Saimiri_boliviensis",
+   "mainCommonName": "Black-capped Squirrel Monkey",
+   "family": "Cebidae",
+   "genus": "Saimiri"
+  },
+  {
+   "sciName": "Saimiri_cassiquiarensis",
+   "mainCommonName": "Humboldt's Squirrel Monkey",
+   "family": "Cebidae",
+   "genus": "Saimiri"
+  },
+  {
+   "sciName": "Saimiri_collinsi",
+   "mainCommonName": "Collins's Squirrel Monkey",
+   "family": "Cebidae",
+   "genus": "Saimiri"
+  },
+  {
+   "sciName": "Saimiri_macrodon",
+   "mainCommonName": "Ecuadorian Squirrel Monkey",
+   "family": "Cebidae",
+   "genus": "Saimiri"
+  },
+  {
+   "sciName": "Saimiri_oerstedii",
+   "mainCommonName": "Central American Squirrel Monkey",
+   "family": "Cebidae",
+   "genus": "Saimiri"
+  },
+  {
+   "sciName": "Saimiri_sciureus",
+   "mainCommonName": "Guianan Squirrel Monkey",
+   "family": "Cebidae",
+   "genus": "Saimiri"
+  },
+  {
+   "sciName": "Saimiri_ustus",
+   "mainCommonName": "Golden-backed Squirrel Monkey",
+   "family": "Cebidae",
+   "genus": "Saimiri"
+  },
+  {
+   "sciName": "Saimiri_vanzolinii",
+   "mainCommonName": "Black-headed Squirrel Monkey",
+   "family": "Cebidae",
+   "genus": "Saimiri"
+  },
+  {
+   "sciName": "Callicebus_barbarabrownae",
+   "mainCommonName": "Blond Titi",
+   "family": "Pitheciidae",
+   "genus": "Callicebus"
+  },
+  {
+   "sciName": "Callicebus_coimbrai",
+   "mainCommonName": "Coimbra-Filho's Titi",
+   "family": "Pitheciidae",
+   "genus": "Callicebus"
+  },
+  {
+   "sciName": "Callicebus_melanochir",
+   "mainCommonName": "Southern Bahian Titi",
+   "family": "Pitheciidae",
+   "genus": "Callicebus"
+  },
+  {
+   "sciName": "Callicebus_nigrifrons",
+   "mainCommonName": "Black-fronted Titi",
+   "family": "Pitheciidae",
+   "genus": "Callicebus"
+  },
+  {
+   "sciName": "Callicebus_personatus",
+   "mainCommonName": "Masked Titi",
+   "family": "Pitheciidae",
+   "genus": "Callicebus"
+  },
+  {
+   "sciName": "Cheracebus_aquinoi",
+   "mainCommonName": "Aquino's Titi",
+   "family": "Pitheciidae",
+   "genus": "Cheracebus"
+  },
+  {
+   "sciName": "Cheracebus_lucifer",
+   "mainCommonName": "Yellow-handed Titi",
+   "family": "Pitheciidae",
+   "genus": "Cheracebus"
+  },
+  {
+   "sciName": "Cheracebus_lugens",
+   "mainCommonName": "White-chested Titi",
+   "family": "Pitheciidae",
+   "genus": "Cheracebus"
+  },
+  {
+   "sciName": "Cheracebus_medemi",
+   "mainCommonName": "Medem's Titi",
+   "family": "Pitheciidae",
+   "genus": "Cheracebus"
+  },
+  {
+   "sciName": "Cheracebus_regulus",
+   "mainCommonName": "Rio Juruá Collared Titi",
+   "family": "Pitheciidae",
+   "genus": "Cheracebus"
+  },
+  {
+   "sciName": "Cheracebus_torquatus",
+   "mainCommonName": "White-collared Titi",
+   "family": "Pitheciidae",
+   "genus": "Cheracebus"
+  },
+  {
+   "sciName": "Plecturocebus_baptista",
+   "mainCommonName": "Lake Baptista Titi",
+   "family": "Pitheciidae",
+   "genus": "Plecturocebus"
+  },
+  {
+   "sciName": "Plecturocebus_bernhardi",
+   "mainCommonName": "Prince Bernhard's Titi",
+   "family": "Pitheciidae",
+   "genus": "Plecturocebus"
+  },
+  {
+   "sciName": "Plecturocebus_brunneus",
+   "mainCommonName": "Brown Titi",
+   "family": "Pitheciidae",
+   "genus": "Plecturocebus"
+  },
+  {
+   "sciName": "Plecturocebus_caligatus",
+   "mainCommonName": "Chestnut-bellied Titi",
+   "family": "Pitheciidae",
+   "genus": "Plecturocebus"
+  },
+  {
+   "sciName": "Plecturocebus_caquetensis",
+   "mainCommonName": "Caquetá Titi",
+   "family": "Pitheciidae",
+   "genus": "Plecturocebus"
+  },
+  {
+   "sciName": "Plecturocebus_cinerascens",
+   "mainCommonName": "Ashy Titi",
+   "family": "Pitheciidae",
+   "genus": "Plecturocebus"
+  },
+  {
+   "sciName": "Plecturocebus_cupreus",
+   "mainCommonName": "Coppery Titi",
+   "family": "Pitheciidae",
+   "genus": "Plecturocebus"
+  },
+  {
+   "sciName": "Plecturocebus_donacophilus",
+   "mainCommonName": "White-eared Titi",
+   "family": "Pitheciidae",
+   "genus": "Plecturocebus"
+  },
+  {
+   "sciName": "Plecturocebus_grovesi",
+   "mainCommonName": "Groves's Titi",
+   "family": "Pitheciidae",
+   "genus": "Plecturocebus"
+  },
+  {
+   "sciName": "Plecturocebus_hoffmannsi",
+   "mainCommonName": "Hoffmanns's Titi",
+   "family": "Pitheciidae",
+   "genus": "Plecturocebus"
+  },
+  {
+   "sciName": "Plecturocebus_leucometopus",
+   "mainCommonName": "Red-crowned Titi",
+   "family": "Pitheciidae",
+   "genus": "Plecturocebus"
+  },
+  {
+   "sciName": "Plecturocebus_miltoni",
+   "mainCommonName": "Milton's Titi",
+   "family": "Pitheciidae",
+   "genus": "Plecturocebus"
+  },
+  {
+   "sciName": "Plecturocebus_modestus",
+   "mainCommonName": "Río Beni Titi",
+   "family": "Pitheciidae",
+   "genus": "Plecturocebus"
+  },
+  {
+   "sciName": "Plecturocebus_moloch",
+   "mainCommonName": "Red-bellied Titi",
+   "family": "Pitheciidae",
+   "genus": "Plecturocebus"
+  },
+  {
+   "sciName": "Plecturocebus_oenanthe",
+   "mainCommonName": "San Martín Titi",
+   "family": "Pitheciidae",
+   "genus": "Plecturocebus"
+  },
+  {
+   "sciName": "Plecturocebus_olallae",
+   "mainCommonName": "Olallas' Titi",
+   "family": "Pitheciidae",
+   "genus": "Plecturocebus"
+  },
+  {
+   "sciName": "Plecturocebus_ornatus",
+   "mainCommonName": "Ornate Titi",
+   "family": "Pitheciidae",
+   "genus": "Plecturocebus"
+  },
+  {
+   "sciName": "Plecturocebus_pallescens",
+   "mainCommonName": "Pale Titi",
+   "family": "Pitheciidae",
+   "genus": "Plecturocebus"
+  },
+  {
+   "sciName": "Plecturocebus_parecis",
+   "mainCommonName": "Parecis Titi",
+   "family": "Pitheciidae",
+   "genus": "Plecturocebus"
+  },
+  {
+   "sciName": "Plecturocebus_toppini",
+   "mainCommonName": "Toppin's Titi",
+   "family": "Pitheciidae",
+   "genus": "Plecturocebus"
+  },
+  {
+   "sciName": "Plecturocebus_urubambensis",
+   "mainCommonName": "Urubamba Brown Titi",
+   "family": "Pitheciidae",
+   "genus": "Plecturocebus"
+  },
+  {
+   "sciName": "Plecturocebus_vieirai",
+   "mainCommonName": "Vieira's Titi",
+   "family": "Pitheciidae",
+   "genus": "Plecturocebus"
+  },
+  {
+   "sciName": "Cacajao_amuna",
+   "mainCommonName": "Kanamari White Uacari",
+   "family": "Pitheciidae",
+   "genus": "Cacajao"
+  },
+  {
+   "sciName": "Cacajao_ayresi",
+   "mainCommonName": "Araçá Uacari",
+   "family": "Pitheciidae",
+   "genus": "Cacajao"
+  },
+  {
+   "sciName": "Cacajao_calvus",
+   "mainCommonName": "White Bald Uacari",
+   "family": "Pitheciidae",
+   "genus": "Cacajao"
+  },
+  {
+   "sciName": "Cacajao_hosomi",
+   "mainCommonName": "Neblina Uacari",
+   "family": "Pitheciidae",
+   "genus": "Cacajao"
+  },
+  {
+   "sciName": "Cacajao_melanocephalus",
+   "mainCommonName": "Golden-brown Uacari",
+   "family": "Pitheciidae",
+   "genus": "Cacajao"
+  },
+  {
+   "sciName": "Cacajao_novaesi",
+   "mainCommonName": "Novaes's Bald Uacari",
+   "family": "Pitheciidae",
+   "genus": "Cacajao"
+  },
+  {
+   "sciName": "Cacajao_rubicundus",
+   "mainCommonName": "Red Bald Uacari",
+   "family": "Pitheciidae",
+   "genus": "Cacajao"
+  },
+  {
+   "sciName": "Cacajao_ucayalii",
+   "mainCommonName": "Ucayali Bald Uacari",
+   "family": "Pitheciidae",
+   "genus": "Cacajao"
+  },
+  {
+   "sciName": "Chiropotes_albinasus",
+   "mainCommonName": "Red-nosed Bearded Saki",
+   "family": "Pitheciidae",
+   "genus": "Chiropotes"
+  },
+  {
+   "sciName": "Chiropotes_chiropotes",
+   "mainCommonName": "Rio Negro Bearded Saki",
+   "family": "Pitheciidae",
+   "genus": "Chiropotes"
+  },
+  {
+   "sciName": "Chiropotes_sagulatus",
+   "mainCommonName": "Guianan Bearded Saki",
+   "family": "Pitheciidae",
+   "genus": "Chiropotes"
+  },
+  {
+   "sciName": "Chiropotes_satanas",
+   "mainCommonName": "Black Bearded Saki",
+   "family": "Pitheciidae",
+   "genus": "Chiropotes"
+  },
+  {
+   "sciName": "Chiropotes_utahicki",
+   "mainCommonName": "Uta Hick's Bearded Saki",
+   "family": "Pitheciidae",
+   "genus": "Chiropotes"
+  },
+  {
+   "sciName": "Pithecia_aequatorialis",
+   "mainCommonName": "Equatorial Saki",
+   "family": "Pitheciidae",
+   "genus": "Pithecia"
+  },
+  {
+   "sciName": "Pithecia_albicans",
+   "mainCommonName": "Buffy Saki",
+   "family": "Pitheciidae",
+   "genus": "Pithecia"
+  },
+  {
+   "sciName": "Pithecia_cazuzai",
+   "mainCommonName": "Cazuza's Saki",
+   "family": "Pitheciidae",
+   "genus": "Pithecia"
+  },
+  {
+   "sciName": "Pithecia_chrysocephala",
+   "mainCommonName": "Golden-faced Saki",
+   "family": "Pitheciidae",
+   "genus": "Pithecia"
+  },
+  {
+   "sciName": "Pithecia_hirsuta",
+   "mainCommonName": "Hairy Saki",
+   "family": "Pitheciidae",
+   "genus": "Pithecia"
+  },
+  {
+   "sciName": "Pithecia_irrorata",
+   "mainCommonName": "Gray's Bald-faced Saki",
+   "family": "Pitheciidae",
+   "genus": "Pithecia"
+  },
+  {
+   "sciName": "Pithecia_isabela",
+   "mainCommonName": "Isabel's Saki",
+   "family": "Pitheciidae",
+   "genus": "Pithecia"
+  },
+  {
+   "sciName": "Pithecia_milleri",
+   "mainCommonName": "Miller's Saki",
+   "family": "Pitheciidae",
+   "genus": "Pithecia"
+  },
+  {
+   "sciName": "Pithecia_monachus",
+   "mainCommonName": "Monk Saki",
+   "family": "Pitheciidae",
+   "genus": "Pithecia"
+  },
+  {
+   "sciName": "Pithecia_napensis",
+   "mainCommonName": "Napo Saki",
+   "family": "Pitheciidae",
+   "genus": "Pithecia"
+  },
+  {
+   "sciName": "Pithecia_pithecia",
+   "mainCommonName": "White-faced Saki",
+   "family": "Pitheciidae",
+   "genus": "Pithecia"
+  },
+  {
+   "sciName": "Pithecia_vanzolinii",
+   "mainCommonName": "Vanzolini's Bald-faced Saki",
+   "family": "Pitheciidae",
+   "genus": "Pithecia"
+  },
+  {
+   "sciName": "Daubentonia_madagascariensis",
+   "mainCommonName": "Aye-aye",
+   "family": "Daubentoniidae",
+   "genus": "Daubentonia"
+  },
+  {
+   "sciName": "Allocebus_trichotis",
+   "mainCommonName": "Hairy-eared Dwarf Lemur",
+   "family": "Cheirogaleidae",
+   "genus": "Allocebus"
+  },
+  {
+   "sciName": "Cheirogaleus_andysabini",
+   "mainCommonName": "Montagne d'Ambre Dwarf Lemur",
+   "family": "Cheirogaleidae",
+   "genus": "Cheirogaleus"
+  },
+  {
+   "sciName": "Cheirogaleus_crossleyi",
+   "mainCommonName": "Crossley's Dwarf Lemur",
+   "family": "Cheirogaleidae",
+   "genus": "Cheirogaleus"
+  },
+  {
+   "sciName": "Cheirogaleus_grovesi",
+   "mainCommonName": "Groves's Dwarf Lemur",
+   "family": "Cheirogaleidae",
+   "genus": "Cheirogaleus"
+  },
+  {
+   "sciName": "Cheirogaleus_lavasoensis",
+   "mainCommonName": "Lavasoa Dwarf Lemur",
+   "family": "Cheirogaleidae",
+   "genus": "Cheirogaleus"
+  },
+  {
+   "sciName": "Cheirogaleus_major",
+   "mainCommonName": "Greater Dwarf Lemur",
+   "family": "Cheirogaleidae",
+   "genus": "Cheirogaleus"
+  },
+  {
+   "sciName": "Cheirogaleus_medius",
+   "mainCommonName": "Fat-tailed Dwarf Lemur",
+   "family": "Cheirogaleidae",
+   "genus": "Cheirogaleus"
+  },
+  {
+   "sciName": "Cheirogaleus_minusculus",
+   "mainCommonName": "Lesser Iron-gray Dwarf Lemur",
+   "family": "Cheirogaleidae",
+   "genus": "Cheirogaleus"
+  },
+  {
+   "sciName": "Cheirogaleus_shethi",
+   "mainCommonName": "Ankarana Dwarf Lemur",
+   "family": "Cheirogaleidae",
+   "genus": "Cheirogaleus"
+  },
+  {
+   "sciName": "Cheirogaleus_sibreei",
+   "mainCommonName": "Sibree's Dwarf Lemur",
+   "family": "Cheirogaleidae",
+   "genus": "Cheirogaleus"
+  },
+  {
+   "sciName": "Cheirogaleus_thomasi",
+   "mainCommonName": "Thomas's Dwarf Lemur",
+   "family": "Cheirogaleidae",
+   "genus": "Cheirogaleus"
+  },
+  {
+   "sciName": "Microcebus_arnholdi",
+   "mainCommonName": "Montagne d'Ambre Mouse Lemur",
+   "family": "Cheirogaleidae",
+   "genus": "Microcebus"
+  },
+  {
+   "sciName": "Microcebus_berthae",
+   "mainCommonName": "Madame Berthe's Mouse Lemur",
+   "family": "Cheirogaleidae",
+   "genus": "Microcebus"
+  },
+  {
+   "sciName": "Microcebus_danfossi",
+   "mainCommonName": "Ambarijeby Mouse Lemur",
+   "family": "Cheirogaleidae",
+   "genus": "Microcebus"
+  },
+  {
+   "sciName": "Microcebus_gerpi",
+   "mainCommonName": "Gerp's Mouse Lemur",
+   "family": "Cheirogaleidae",
+   "genus": "Microcebus"
+  },
+  {
+   "sciName": "Microcebus_griseorufus",
+   "mainCommonName": "Gray-brown Mouse Lemur",
+   "family": "Cheirogaleidae",
+   "genus": "Microcebus"
+  },
+  {
+   "sciName": "Microcebus_jollyae",
+   "mainCommonName": "Jolly's Mouse Lemur",
+   "family": "Cheirogaleidae",
+   "genus": "Microcebus"
+  },
+  {
+   "sciName": "Microcebus_jonahi",
+   "mainCommonName": "Jonah's Mouse Lemur",
+   "family": "Cheirogaleidae",
+   "genus": "Microcebus"
+  },
+  {
+   "sciName": "Microcebus_lehilahytsara",
+   "mainCommonName": "Goodman's Mouse Lemur",
+   "family": "Cheirogaleidae",
+   "genus": "Microcebus"
+  },
+  {
+   "sciName": "Microcebus_macarthurii",
+   "mainCommonName": "Anjiahely Mouse Lemur",
+   "family": "Cheirogaleidae",
+   "genus": "Microcebus"
+  },
+  {
+   "sciName": "Microcebus_mamiratra",
+   "mainCommonName": "Nosy Be Mouse Lemur",
+   "family": "Cheirogaleidae",
+   "genus": "Microcebus"
+  },
+  {
+   "sciName": "Microcebus_margotmarshae",
+   "mainCommonName": "Margot Marsh's Mouse Lemur",
+   "family": "Cheirogaleidae",
+   "genus": "Microcebus"
+  },
+  {
+   "sciName": "Microcebus_murinus",
+   "mainCommonName": "Gray Mouse Lemur",
+   "family": "Cheirogaleidae",
+   "genus": "Microcebus"
+  },
+  {
+   "sciName": "Microcebus_myoxinus",
+   "mainCommonName": "Peters's Mouse Lemur",
+   "family": "Cheirogaleidae",
+   "genus": "Microcebus"
+  },
+  {
+   "sciName": "Microcebus_ravelobensis",
+   "mainCommonName": "Golden-brown Mouse Lemur",
+   "family": "Cheirogaleidae",
+   "genus": "Microcebus"
+  },
+  {
+   "sciName": "Microcebus_rufus",
+   "mainCommonName": "Rufous Mouse Lemur",
+   "family": "Cheirogaleidae",
+   "genus": "Microcebus"
+  },
+  {
+   "sciName": "Microcebus_sambiranensis",
+   "mainCommonName": "Sambirano Mouse Lemur",
+   "family": "Cheirogaleidae",
+   "genus": "Microcebus"
+  },
+  {
+   "sciName": "Microcebus_simmonsi",
+   "mainCommonName": "Simmons's Mouse Lemur",
+   "family": "Cheirogaleidae",
+   "genus": "Microcebus"
+  },
+  {
+   "sciName": "Microcebus_tanosi",
+   "mainCommonName": "Anosy Mouse Lemur",
+   "family": "Cheirogaleidae",
+   "genus": "Microcebus"
+  },
+  {
+   "sciName": "Microcebus_tavaratra",
+   "mainCommonName": "Tavaratra Mouse Lemur",
+   "family": "Cheirogaleidae",
+   "genus": "Microcebus"
+  },
+  {
+   "sciName": "Mirza_coquereli",
+   "mainCommonName": "Coquerel's Giant Mouse Lemur",
+   "family": "Cheirogaleidae",
+   "genus": "Mirza"
+  },
+  {
+   "sciName": "Mirza_zaza",
+   "mainCommonName": "Northern Giant Mouse Lemur",
+   "family": "Cheirogaleidae",
+   "genus": "Mirza"
+  },
+  {
+   "sciName": "Phaner_electromontis",
+   "mainCommonName": "Montagne d'Ambre Fork-marked Lemur",
+   "family": "Cheirogaleidae",
+   "genus": "Phaner"
+  },
+  {
+   "sciName": "Phaner_furcifer",
+   "mainCommonName": "Masoala Fork-marked Lemur",
+   "family": "Cheirogaleidae",
+   "genus": "Phaner"
+  },
+  {
+   "sciName": "Phaner_pallescens",
+   "mainCommonName": "Pale Fork-marked Lemur",
+   "family": "Cheirogaleidae",
+   "genus": "Phaner"
+  },
+  {
+   "sciName": "Phaner_parienti",
+   "mainCommonName": "Sambirano Fork-marked Lemur",
+   "family": "Cheirogaleidae",
+   "genus": "Phaner"
+  },
+  {
+   "sciName": "Lepilemur_aeeclis",
+   "mainCommonName": "Antafia Sportive Lemur",
+   "family": "Lepilemuridae",
+   "genus": "Lepilemur"
+  },
+  {
+   "sciName": "Lepilemur_ahmansoni",
+   "mainCommonName": "Tsiombikibo Sportive Lemur",
+   "family": "Lepilemuridae",
+   "genus": "Lepilemur"
+  },
+  {
+   "sciName": "Lepilemur_ankaranensis",
+   "mainCommonName": "Ankarana Sportive Lemur",
+   "family": "Lepilemuridae",
+   "genus": "Lepilemur"
+  },
+  {
+   "sciName": "Lepilemur_betsileo",
+   "mainCommonName": "Betsileo Sportive Lemur",
+   "family": "Lepilemuridae",
+   "genus": "Lepilemur"
+  },
+  {
+   "sciName": "Lepilemur_dorsalis",
+   "mainCommonName": "Gray's Sportive Lemur",
+   "family": "Lepilemuridae",
+   "genus": "Lepilemur"
+  },
+  {
+   "sciName": "Lepilemur_edwardsi",
+   "mainCommonName": "Milne-Edwards's Sportive Lemur",
+   "family": "Lepilemuridae",
+   "genus": "Lepilemur"
+  },
+  {
+   "sciName": "Lepilemur_fleuretae",
+   "mainCommonName": "Andohahela Sportive Lemur",
+   "family": "Lepilemuridae",
+   "genus": "Lepilemur"
+  },
+  {
+   "sciName": "Lepilemur_grewcocki",
+   "mainCommonName": "Anjiamangirana Sportive Lemur",
+   "family": "Lepilemuridae",
+   "genus": "Lepilemur"
+  },
+  {
+   "sciName": "Lepilemur_hollandorum",
+   "mainCommonName": "Mananara-Nord Sportive Lemur",
+   "family": "Lepilemuridae",
+   "genus": "Lepilemur"
+  },
+  {
+   "sciName": "Lepilemur_hubbardi",
+   "mainCommonName": "Zombitse Sportive Lemur",
+   "family": "Lepilemuridae",
+   "genus": "Lepilemur"
+  },
+  {
+   "sciName": "Lepilemur_jamesi",
+   "mainCommonName": "Manombo Sportive Lemur",
+   "family": "Lepilemuridae",
+   "genus": "Lepilemur"
+  },
+  {
+   "sciName": "Lepilemur_leucopus",
+   "mainCommonName": "White-footed Sportive Lemur",
+   "family": "Lepilemuridae",
+   "genus": "Lepilemur"
+  },
+  {
+   "sciName": "Lepilemur_microdon",
+   "mainCommonName": "Small-toothed Sportive Lemur",
+   "family": "Lepilemuridae",
+   "genus": "Lepilemur"
+  },
+  {
+   "sciName": "Lepilemur_milanoii",
+   "mainCommonName": "Daraina Sportive Lemur",
+   "family": "Lepilemuridae",
+   "genus": "Lepilemur"
+  },
+  {
+   "sciName": "Lepilemur_mustelinus",
+   "mainCommonName": "Weasel Sportive Lemur",
+   "family": "Lepilemuridae",
+   "genus": "Lepilemur"
+  },
+  {
+   "sciName": "Lepilemur_otto",
+   "mainCommonName": "Ambodimahabibo Sportive Lemur",
+   "family": "Lepilemuridae",
+   "genus": "Lepilemur"
+  },
+  {
+   "sciName": "Lepilemur_petteri",
+   "mainCommonName": "Petter's Sportive Lemur",
+   "family": "Lepilemuridae",
+   "genus": "Lepilemur"
+  },
+  {
+   "sciName": "Lepilemur_randrianasoloi",
+   "mainCommonName": "Bemaraha Sportive Lemur",
+   "family": "Lepilemuridae",
+   "genus": "Lepilemur"
+  },
+  {
+   "sciName": "Lepilemur_ruficaudatus",
+   "mainCommonName": "Red-tailed Sportive Lemur",
+   "family": "Lepilemuridae",
+   "genus": "Lepilemur"
+  },
+  {
+   "sciName": "Lepilemur_sahamalaza",
+   "mainCommonName": "Sahamalaza Sportive Lemur",
+   "family": "Lepilemuridae",
+   "genus": "Lepilemur"
+  },
+  {
+   "sciName": "Lepilemur_scottorum",
+   "mainCommonName": "Masoala Sportive Lemur",
+   "family": "Lepilemuridae",
+   "genus": "Lepilemur"
+  },
+  {
+   "sciName": "Lepilemur_seali",
+   "mainCommonName": "Seal's Sportive Lemur",
+   "family": "Lepilemuridae",
+   "genus": "Lepilemur"
+  },
+  {
+   "sciName": "Lepilemur_septentrionalis",
+   "mainCommonName": "Sahafary Sportive Lemur",
+   "family": "Lepilemuridae",
+   "genus": "Lepilemur"
+  },
+  {
+   "sciName": "Lepilemur_tymerlachsoni",
+   "mainCommonName": "Nosy Be Sportive Lemur",
+   "family": "Lepilemuridae",
+   "genus": "Lepilemur"
+  },
+  {
+   "sciName": "Lepilemur_wrighti",
+   "mainCommonName": "Wright's Sportive Lemur",
+   "family": "Lepilemuridae",
+   "genus": "Lepilemur"
+  },
+  {
+   "sciName": "Euoticus_elegantulus",
+   "mainCommonName": "Southern Needle-clawed Galago",
+   "family": "Galagidae",
+   "genus": "Euoticus"
+  },
+  {
+   "sciName": "Euoticus_pallidus",
+   "mainCommonName": "Northern Needle-clawed Galago",
+   "family": "Galagidae",
+   "genus": "Euoticus"
+  },
+  {
+   "sciName": "Galago_gallarum",
+   "mainCommonName": "Somali Lesser Galago",
+   "family": "Galagidae",
+   "genus": "Galago"
+  },
+  {
+   "sciName": "Galago_matschiei",
+   "mainCommonName": "Spectacled Lesser Galago",
+   "family": "Galagidae",
+   "genus": "Galago"
+  },
+  {
+   "sciName": "Galago_moholi",
+   "mainCommonName": "Southern Lesser Galago",
+   "family": "Galagidae",
+   "genus": "Galago"
+  },
+  {
+   "sciName": "Galago_senegalensis",
+   "mainCommonName": "Northern Lesser Galago",
+   "family": "Galagidae",
+   "genus": "Galago"
+  },
+  {
+   "sciName": "Galagoides_demidoff",
+   "mainCommonName": "Demidoff's Dwarf Galago",
+   "family": "Galagidae",
+   "genus": "Galagoides"
+  },
+  {
+   "sciName": "Galagoides_kumbirensis",
+   "mainCommonName": "Angolan Dwarf Galago",
+   "family": "Galagidae",
+   "genus": "Galagoides"
+  },
+  {
+   "sciName": "Galagoides_thomasi",
+   "mainCommonName": "Thomas's Dwarf Galago",
+   "family": "Galagidae",
+   "genus": "Galagoides"
+  },
+  {
+   "sciName": "Otolemur_crassicaudatus",
+   "mainCommonName": "Thick-tailed Greater Galago",
+   "family": "Galagidae",
+   "genus": "Otolemur"
+  },
+  {
+   "sciName": "Otolemur_garnettii",
+   "mainCommonName": "Garnett's Greater Galago",
+   "family": "Galagidae",
+   "genus": "Otolemur"
+  },
+  {
+   "sciName": "Paragalago_cocos",
+   "mainCommonName": "Kenya Coast Dwarf Galago",
+   "family": "Galagidae",
+   "genus": "Paragalago"
+  },
+  {
+   "sciName": "Paragalago_granti",
+   "mainCommonName": "Mozambique Dwarf Galago",
+   "family": "Galagidae",
+   "genus": "Paragalago"
+  },
+  {
+   "sciName": "Paragalago_orinus",
+   "mainCommonName": "Mountain Dwarf Galago",
+   "family": "Galagidae",
+   "genus": "Paragalago"
+  },
+  {
+   "sciName": "Paragalago_rondoensis",
+   "mainCommonName": "Rondo Dwarf Galago",
+   "family": "Galagidae",
+   "genus": "Paragalago"
+  },
+  {
+   "sciName": "Paragalago_zanzibaricus",
+   "mainCommonName": "Tanzania Coast Dwarf Galago",
+   "family": "Galagidae",
+   "genus": "Paragalago"
+  },
+  {
+   "sciName": "Sciurocheirus_alleni",
+   "mainCommonName": "Bioko Squirrel Galago",
+   "family": "Galagidae",
+   "genus": "Sciurocheirus"
+  },
+  {
+   "sciName": "Sciurocheirus_gabonensis",
+   "mainCommonName": "Gabon Squirrel Galago",
+   "family": "Galagidae",
+   "genus": "Sciurocheirus"
+  },
+  {
+   "sciName": "Sciurocheirus_makandensis",
+   "mainCommonName": "Makande Squirrel Galago",
+   "family": "Galagidae",
+   "genus": "Sciurocheirus"
+  }
+ ]
+}

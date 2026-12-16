@@ -1,0 +1,38 @@
+{
+ "name": "Animalia 动物图鉴",
+ "short_name": "Animalia",
+ "description": "站内提供免费方便的动物查询和有趣的功能，后续还会慢慢更新，敬请期待。",
+ "version": "10.9.641",
+ "start_url": "./框架路由演示.html",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#f7f6f1",
+ "theme_color": "#07120D",
+ "lang": "zh-CN",
+ "icons": [
+  {
+   "src": "./icon-animalia-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "./icon-animalia-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "./icon-animalia-192-maskable.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "./icon-animalia-512-maskable.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

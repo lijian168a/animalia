@@ -1,0 +1,1058 @@
+﻿# 署名.txt  ——  每行：中文名 | 作者 |  | 许可，来源链接
+东北虎 | Dave Pape | CC-BY | https://inaturalist-open-data.s3.amazonaws.com/photos/65783557/large.jpg
+亚洲狮 | Dag Endresen | CC0 | https://inaturalist-open-data.s3.amazonaws.com/photos/754577231/original.jpg
+指名雪豹 | mylabris | CC-BY | https://inaturalist-open-data.s3.amazonaws.com/photos/612634477/original.jpg
+亚洲猎豹 | Behnam Ghorbani | CC-BY-SA | https://inaturalist-open-data.s3.amazonaws.com/photos/3154572/large.jpg
+指名美洲豹 | Miguel A. Paixão | CC-BY | https://collections.nmnh.si.edu/media/?i=14460420&h=2000
+斑鬣狗 | Eric Watts | CC-BY | https://inaturalist-open-data.s3.amazonaws.com/photos/610381606/original.jpg
+条纹鬣狗 | Gopala Krishna Baliga | CC-BY-NC | https://www.inaturalist.org/taxa/1401287
+指名大灵猫 | Sajid Al Rafi | CC-BY-NC | https://inaturalist-open-data.s3.amazonaws.com/photos/659744057/large.jpg
+指名条纹林狸 | ayuwat | CC-BY-NC | https://inaturalist-open-data.s3.amazonaws.com/photos/604510462/large.jpg
+指名非洲椰子狸 | timboucher | CC-BY | https://collections.nmnh.si.edu/media/?i=14596770&h=2000
+马岛獴 | Guilherme Siniciato Terra Garbino | CC-BY | https://inaturalist-open-data.s3.amazonaws.com/photos/547815807/original.jpg
+欧亚狼 | Brian Starzomski | CC-BY-NC | https://inaturalist-open-data.s3.amazonaws.com/photos/43410580/large.jpg
+指名非洲野犬 | Dr David Doolittle | CC-BY-NC | https://inaturalist-open-data.s3.amazonaws.com/photos/109834510/medium.jpeg
+指名赤狐 | Joanne Muis Redwood | CC-BY-NC | https://inaturalist-open-data.s3.amazonaws.com/photos/6568074/large.jpg
+北极熊 | Peter K | CC-BY-NC | https://inaturalist-open-data.s3.amazonaws.com/photos/102785980/large.jpg
+指名棕熊 | Antti Latikka | CC-BY | https://inaturalist-open-data.s3.amazonaws.com/photos/651295655/original.jpg
+蜜獾 | tom-kirschey | CC-BY-NC | 种级照片（蜜獾），Kungrad District, Usbekistan，来自 iNaturalist
+指名海獭 | Анна Климова | CC-BY-NC | https://inaturalist-open-data.s3.amazonaws.com/photos/41878529/large.jpg
+指名条纹臭鼬 | Petroglyph | CC-BY-NC-SA | https://inaturalist-open-data.s3.amazonaws.com/photos/50232085/large.jpg
+指名浣熊 | snakebird15 | CC-BY-NC | https://inaturalist-open-data.s3.amazonaws.com/photos/199390481/large.jpg
+指名小熊猫 | Luciano Massa | CC-BY | https://inaturalist-open-data.s3.amazonaws.com/photos/487054914/original.jpg
+西部北海狮 | Михаил Голомысов | CC-BY | https://inaturalist-open-data.s3.amazonaws.com/photos/518659383/original.jpg
+太平洋海象 | должанский | CC-BY-NC | https://inaturalist-open-data.s3.amazonaws.com/photos/369307666/medium.jpeg
+象海豹 | Antoine Lamielle | CC-BY-SA | https://inaturalist-open-data.s3.amazonaws.com/photos/346639278/large.jpg
+斑海豹 | NOAA Fisheries | PD | https://inaturalist-open-data.s3.amazonaws.com/photos/508700173/large.jpg
+孟加拉虎 | 版权归原作者所有 |  | 
+金毛寻回犬 | 版权归原作者所有 |  | 
+中华田园犬 | 版权归原作者所有 |  | 
+坎高犬 | 版权归原作者所有 |  | 
+威尔士柯基犬 | 版权归原作者所有 |  | 
+德国牧羊犬 | 版权归原作者所有 |  | 
+柴犬 | 版权归原作者所有 |  | 
+西伯利亚哈士奇 | 版权归原作者所有 |  | 
+贵宾犬（泰迪） | 版权归原作者所有 |  | 
+边境牧羊犬 | 版权归原作者所有 |  | 
+中华田园猫 | 版权归原作者所有 |  | 
+布偶猫 | 版权归原作者所有 |  | 
+暹罗猫 | 版权归原作者所有 |  | 
+缅因猫 | 版权归原作者所有 |  | 
+美国短毛猫 | 版权归原作者所有 |  | 
+阿比西尼亚猫 | 版权归原作者所有 |  | 
+罗威纳犬 | 版权归原作者所有 |  | 
+萨摩耶犬 | 版权归原作者所有 |  | 
+阿拉斯加雪橇犬 | 版权归原作者所有 |  | 
+孟加拉猫 | 版权归原作者所有 |  | 
+日本短尾猫 | 版权归原作者所有 |  | 
+苏格兰折耳猫 | 版权归原作者所有 |  | 
+西伯利亚森林猫 | 版权归原作者所有 |  | 
+苏门答腊虎 | 版权归原作者所有 |  | http://n.sinaimg.cn/sinakd20210429ac/275/w624h451/20210429/1b88-kphwums2777229.jpg
+华南虎 | 版权归原作者所有 |  | 
+非洲狮 | 版权归原作者所有 |  | https://preview.qiantucdn.com/58pic/20220225/00E58PICu58PIC958PICm1S1uwZsx_PIC2018_PIC2018.jpg
+指名云豹 | 版权归原作者所有 |  | https://lifescience.hunnu.edu.cn/__local/7/65/77/4C8BBA5EE58DAA753D6C62F62BD_F659A2DE_93F7.jpg
+北欧猞猁 | 版权归原作者所有 |  | 
+指名狞猫 | 版权归原作者所有 |  | https://pic3.zhimg.com/v2-14c61675d030c882634d06aa30e0927b_r.jpg
+指名兔狲 | 版权归原作者所有 |  | https://ts4.tc.mm.bing.net/th/id/OIP-C.A5i86HbI4-1BWAPW9tF5YgHaHa
+指名金猫 | 版权归原作者所有 |  | https://ts1.tc.mm.bing.net/th/id/OIP-C.PIS7I9KRxWOWeDPlCo63LAHaE8
+指名薮猫 | 版权归原作者所有 |  | https://ts3.tc.mm.bing.net/th/id/OIP-C.2JyRaTMVFIi5ixG8NKld3wHaK-
+指名黑足猫 | 版权归原作者所有 |  | https://ts2.tc.mm.bing.net/th/id/OIP-C._oUwR2BKLlLIQTLVuOO9lgHaEU
+红狼 | 版权归原作者所有 |  | https://ts1.tc.mm.bing.net/th/id/R-C.c379cd8df2c2e2aaa305ffd9dc09d84c
+指名金豺 | 版权归原作者所有 |  | 
+指名豺 | 版权归原作者所有 |  | https://so1.360tres.com/t012ca7084f0e4512ab.jpg
+丛林犬 | fabio_olmos | CC-BY | 种级照片（丛林犬），Altamira, BR-PA, BR，来自 iNaturalist
+指名郊狼 | 版权归原作者所有 |  | https://p1.ssl.qhimg.com/t01e42aa6e8926b4fe8.jpg
+指名貉 | 版权归原作者所有 |  | https://ts2.tc.mm.bing.net/th/id/OIP-C.hwyNjHyL51GpprjukiBkxAHaEx
+指名美洲黑熊 | 版权归原作者所有 |  | https://so1.360tres.com/t012bccdf2b61508065.jpg
+指名马来熊 | 版权归原作者所有 |  | https://ts3.tc.mm.bing.net/th/id/OIP-C.cRZItYcSaAWx5Zd-siLoFwHaHa
+指名懒熊 | 版权归原作者所有 |  | https://so1.360tres.com/t0175db3b1779c09fe0.jpg
+指名黄喉貂 | 版权归原作者所有 |  | http://n.sinaimg.cn/sinakd20220513ac/386/w660h526/20220513/ed00-f8c83ada3d91fafce019c1a915003dc5.jpg
+美洲獾 | 版权归原作者所有 |  | https://ts4.tc.mm.bing.net/th/id/OIP-C.uDTpp2Dx9g_Rfg42o6SNXAHaEq
+指名欧亚水獭 | 版权归原作者所有 |  | https://img95.699pic.com/photo/30725/6685.jpg_wh300.jpg
+加州海狮 | 版权归原作者所有 |  | https://so1.360tres.com/t01fcdcd510b920416c.jpg
+食蟹海豹 | 版权归原作者所有 |  | https://ts1.tc.mm.bing.net/th/id/OIP-C.vEPkh6lcHnMHPPYxL1e8MAHaJT
+指名长鼻浣熊 | 版权归原作者所有 |  | https://so1.360tres.com/t01676b57c371924193.png
+熊狸 | 版权归原作者所有 |  | http://n.sinaimg.cn/sinakd10108/639/w916h523/20210106/64ee-kherpxy0963398.jpg
+环尾獴 | 版权归原作者所有 |  | https://2-im.guokr.com/P2xZ4NAcBM6nXAxBiVjrxy1jF1ylt7jwXBz4chgs4UY4BAAAIQMAAEpQ.jpg
+马来虎 | 版权归原作者所有 |  | https://ts1.tc.mm.bing.net/th/id/R-C.5022cff566cce94c74ab8b3014475b55
+台湾云豹 | 版权归原作者所有 |  | https://ts3.tc.mm.bing.net/th/id/OIP-C.rXX2xEZEh9njcAYiWdv0IwHaE6
+卡拉哈里黑足猫 | 版权归原作者所有 |  | 种级照片（黑足猫，亚种未确认）
+印支大灵猫 | 版权归原作者所有 |  | 种级照片（大灵猫，亚种未确认）
+安哥拉狐獴 | 版权归原作者所有 |  | 种级照片（狐獴，亚种未确认）
+婆罗洲林狸 | 版权归原作者所有 |  | 种级照片（林狸，亚种未确认）
+东非椰子狸 | 版权归原作者所有 |  | 种级照片（非洲椰子狸，亚种未确认）
+秦岭大熊猫 | 版权归原作者所有 |  | 种级照片（大熊猫，亚种未确认）
+斯里兰卡懒熊 | 版权归原作者所有 |  | 种级照片（懒熊，亚种未确认）
+婆罗洲马来熊 | 版权归原作者所有 |  | 种级照片（马来熊，亚种未确认）
+斯里兰卡水獭 | 版权归原作者所有 |  | 种级照片（欧亚水獭，亚种未确认）
+中华小熊猫 | 版权归原作者所有 |  | 种级照片（小熊猫，亚种未确认）
+东部北海狮 | 版权归原作者所有 |  | 种级照片（北海狮，亚种未确认）
+阿拉斯加海狗 | 版权归原作者所有 |  | 种级照片（北方海狗，亚种未确认）
+大西洋海象 | 版权归原作者所有 |  | 种级照片（海象，亚种未确认）
+中国豺 | 版权归原作者所有 |  | 东亚豺（Cuon alpinus lepturus）
+东南亚豺 | 版权归原作者所有 |  | 种级照片（豺，亚种未确认）
+西藏雪豹 | 版权归原作者所有 |  | 种级照片（雪豹，亚种未确认）
+指名大耳狐 | 版权归原作者所有（来源：Wikimedia Commons） |  | 
+指名海狗 | 版权归原作者所有 |  | 种级照片（北方海狗，亚种未确认）
+苏门答腊金猫 | 版权归原作者所有 |  | 种级照片（亚洲金猫，亚种未确认）
+灰海豹 | 版权归原作者所有（带 dreamstime 水印） |  | 
+伯曼猫 | 版权归原作者所有 |  | 
+土耳其安哥拉猫 | 版权归原作者所有 |  | 
+异国短毛猫（加菲） | 版权归原作者所有 |  | 
+德文卷毛猫 | 版权归原作者所有 |  | 
+斯芬克斯猫 | 版权归原作者所有 |  | 
+波斯猫 | 版权归原作者所有 |  | 
+埃及猫 | 版权归原作者所有 |  | 
+博美犬 | 版权归原作者所有 |  | 
+吉娃娃 | 版权归原作者所有 |  | 
+拉布拉多寻回犬 | 版权归原作者所有 |  | 
+杜宾犬 | 版权归原作者所有 |  | 
+比熊犬 | 版权归原作者所有 |  | 
+法国斗牛犬 | 版权归原作者所有 |  | 
+约克夏梗 | 版权归原作者所有 |  | 
+巴哥犬 | 版权归原作者所有 |  | 
+挪威森林猫 | 版权归原作者所有 |  | 
+俄罗斯蓝猫 | 版权归原作者所有 |  | 
+英国短毛猫 | 版权归原作者所有 |  | 
+亚洲狞猫 | 版权归原作者所有 |  | 种级照片（狞猫，亚种未确认）
+西非狞猫 | 版权归原作者所有 |  | 种级照片（狞猫，亚种未确认）
+西非薮猫 | 版权归原作者所有 |  | 种级照片（薮猫，亚种未确认）
+东非薮猫 | 版权归原作者所有 |  | 种级照片（薮猫，亚种未确认）
+赤色兔狲 | Seyed Babak Musavi（版权归原作者所有，图含水印） |  | 种级照片（兔狲，亚种未确认）
+黑胸兔狲 | 版权归原作者所有 |  | 种级照片（兔狲，亚种未确认）
+欧洲金豺 | 版权归原作者所有 |  | 种级照片（金豺，亚种未确认）
+非洲金豺 | 版权归原作者所有 |  | 种级照片（金豺，亚种未确认）
+东非大耳狐 | 版权归原作者所有 |  | 种级照片（大耳狐，亚种未确认）
+埃塞俄比亚大耳狐 | 版权归原作者所有 |  | 种级照片（大耳狐，亚种未确认）
+台湾黄喉貂 | 版权归原作者所有 |  | 种级照片（黄喉貂，亚种未确认）
+海南黄喉貂 | 版权归原作者所有 |  | 种级照片（黄喉貂，亚种未确认）
+阿拉斯加海獭 | 版权归原作者所有 |  | 种级照片（海獭，亚种未确认）
+加州海獭 | 版权归原作者所有 |  | 种级照片（海獭，亚种未确认）
+加拿大条纹臭鼬 | 版权归原作者所有 |  | 种级照片（条纹臭鼬，亚种未确认）
+墨西哥条纹臭鼬 | 版权归原作者所有 |  | 种级照片（条纹臭鼬，亚种未确认）
+佛罗里达浣熊 | 版权归原作者所有 |  | 种级照片（浣熊，亚种未确认）
+墨西哥浣熊 | 版权归原作者所有 |  | 种级照片（浣熊，亚种未确认）
+玻利维亚长鼻浣熊 | 版权归原作者所有 |  | 种级照片（长鼻浣熊，亚种未确认）
+巴拉圭长鼻浣熊 | 版权归原作者所有 |  | 种级照片（长鼻浣熊，亚种未确认）
+墨西哥美洲豹 | 版权归原作者所有 |  | 种级照片（美洲豹，亚种未确认）
+中美美洲豹 | 版权归原作者所有 |  | 种级照片（美洲豹，亚种未确认）
+巴拉圭美洲豹 | 版权归原作者所有 |  | 种级照片（美洲豹，亚种未确认）
+西北非猎豹 | 版权归原作者所有 |  | 种级照片（猎豹，亚种未确认）
+指名巽他云豹 | 版权归原作者所有 |  | 种级照片（巽他云豹，亚种未确认）
+婆罗洲巽他云豹 | 版权归原作者所有 |  | 种级照片（巽他云豹，亚种未确认），红外相机夜拍
+指名云猫 | 版权归原作者所有 |  | 种级照片（云猫，亚种未确认），夜间拍摄
+大陆云猫 | 版权归原作者所有 |  | 种级照片（云猫，亚种未确认），红外相机拍摄
+指名渔猫 | 版权归原作者所有 |  | 种级照片（渔猫，亚种未确认）
+爪哇渔猫 | 版权归原作者所有 |  | 种级照片（渔猫，亚种未确认），原图分辨率偏低
+指名扁头猫 | 版权归原作者所有 |  | 种级照片（扁头猫，亚种未确认），夜间拍摄
+婆罗洲扁头猫 | 版权归原作者所有 |  | 种级照片（扁头猫，亚种未确认），红外相机黑白记录照，清晰度有限
+指名锈斑猫 | 版权归原作者所有 |  | 种级照片（锈斑猫，亚种未确认）
+斯里兰卡锈斑猫 | 版权归原作者所有 |  | 种级照片（锈斑猫，亚种未确认），幼体
+指名斑臭鼬 | 版权归原作者所有 |  | 种级照片（斑臭鼬，亚种未确认）
+东非猎豹 | 版权归原作者所有 |  | 种级照片（猎豹，亚种未确认）
+南非猎豹 | 版权归原作者所有 |  | 种级照片（猎豹，亚种未确认）
+指名果子狸 | 版权归原作者所有 |  | 种级照片（果子狸，亚种未确认），夜间拍摄
+台湾果子狸 | 版权归原作者所有 |  | 种级照片（果子狸，亚种未确认）
+指名非洲灵猫 | 版权归原作者所有 |  | 种级照片（非洲灵猫，亚种未确认）
+南非非洲灵猫 | 版权归原作者所有 |  | 种级照片（非洲灵猫，亚种未确认），原图分辨率偏低
+指名红颊獴 | 版权归原作者所有 |  | 种级照片（红颊獴，亚种未确认）
+指名印度獴 | 版权归原作者所有 |  | 种级照片（印度獴，亚种未确认），左上角含水印
+斯里兰卡獴 | 版权归原作者所有 |  | 种级照片（斯里兰卡獴，亚种未确认）
+东南亚红颊獴 | 版权归原作者所有 |  | 种级照片（红颊獴，亚种未确认）
+指名白尾獴 | 版权归原作者所有 |  | 种级照片（白尾獴，亚种未确认），原图分辨率偏低
+东非白尾獴 | 版权归原作者所有 |  | 种级照片（白尾獴，亚种未确认），夜间拍摄
+指名埃及獴 | 版权归原作者所有 |  | 种级照片（埃及獴，亚种未确认）
+伊比利亚埃及獴 | 版权归原作者所有 |  | 种级照片（埃及獴，亚种未确认）
+指名小齿獴 | 版权归原作者所有 |  | 种级照片（小齿獴，亚种未确认），红外相机夜拍，分辨率偏低
+指名埃塞俄比亚狼 | 版权归原作者所有 |  | 种级照片（埃塞俄比亚狼，亚种未确认），分辨率偏低
+南部埃塞俄比亚狼 | 版权归原作者所有 |  | 种级照片（埃塞俄比亚狼，亚种未确认）
+南非黑背胡狼 | 版权归原作者所有 |  | 种级照片（黑背胡狼，亚种未确认）
+东非黑背胡狼 | 版权归原作者所有 |  | 种级照片（黑背胡狼，亚种未确认）
+指名侧纹胡狼 | 版权归原作者所有 |  | 种级照片（侧纹胡狼，亚种未确认）
+东非侧纹胡狼 | 版权归原作者所有 |  | 种级照片（侧纹胡狼，亚种未确认）
+指名沙狐 | 版权归原作者所有 |  | 种级照片（沙狐，亚种未确认）
+突厥斯坦沙狐 | 版权归原作者所有 |  | 种级照片（沙狐，亚种未确认）
+指名孟加拉狐 | 版权归原作者所有 |  | 种级照片（孟加拉狐，亚种未确认）
+南印度孟加拉狐 | 版权归原作者所有 |  | 种级照片（孟加拉狐，亚种未确认），群体
+指名苍狐 | 版权归原作者所有 |  | 种级照片（苍狐，亚种未确认），分辨率偏低
+西非苍狐 | 版权归原作者所有 |  | 种级照片（苍狐，亚种未确认），母幼
+指名岛屿灰狐 | 版权归原作者所有 |  | 种级照片（岛屿灰狐，亚种未确认）
+圣尼古拉斯岛屿灰狐 | 版权归原作者所有 |  | 种级照片（岛屿灰狐，亚种未确认），分辨率偏低
+指名食蟹狐 | 版权归原作者所有 |  | 种级照片（食蟹狐，亚种未确认），分辨率偏低
+南美食蟹狐 | 版权归原作者所有 |  | 种级照片（食蟹狐，亚种未确认）
+指名南美灰狐 | 版权归原作者所有 |  | 种级照片（南美灰狐，亚种未确认），分辨率偏低
+阿根廷南美灰狐 | 版权归原作者所有 |  | 种级照片（南美灰狐，亚种未确认），分辨率偏低
+指名潘帕斯狐 | 版权归原作者所有 |  | 种级照片（潘帕斯狐，亚种未确认），分辨率偏低
+巴拉圭潘帕斯狐 | 版权归原作者所有 |  | 种级照片（潘帕斯狐，亚种未确认），分辨率偏低
+豹猫 | 版权归原作者所有 |  | 种级照片（豹猫，亚种未确认）
+北极狐 | 版权归原作者所有 |  | 种级照片（北极狐，亚种未确认），冬季白色型
+小灵猫 | 版权归原作者所有 |  | 种级照片（小灵猫，亚种未确认），分辨率偏低
+椰子猫 | 版权归原作者所有 |  | 种级照片（椰子猫，亚种未确认），夜间拍摄
+敏狐 | 版权归原作者所有 |  | 种级照片（敏狐，亚种未确认），分辨率偏低
+灰狐 | 版权归原作者所有 |  | 种级照片（灰狐，亚种未确认），分辨率偏低
+黄鼬 | 版权归原作者所有 |  | 种级照片（黄鼬，亚种未确认），右下角含小图标水印
+伶鼬 | 版权归原作者所有 |  | 种级照片（伶鼬，亚种未确认），冬季白色型
+美洲水貂 | 美国地质调查局（USGS） | PD | 种级照片（美洲水貂，亚种未确认），分辨率偏低 |
+紫貂 | Tokumi（One Earth / Animalia.bio） |  | 版权归原作者所有，种级照片（紫貂，亚种未确认），分辨率偏低 |
+狗獾 | 摄影：西安杨杨（鸟网论坛） |  | 版权归原作者所有，种级照片（狗獾，亚种未确认），分辨率偏低 |
+鬃狼 | Skip Brown（Smithsonian 国家动物园） |  | 版权归原作者所有，种级照片（鬃狼，亚种未确认），分辨率偏低 |
+蜜熊 | Kevin Wells（Getty Images，经 reehugger 转载） |  | 版权归原作者所有，种级照片（蜜熊，亚种未确认），分辨率偏低 |
+虎猫 | 版权归原作者所有（Greenpeace UK 文章配图，摄影者未署名） |  | 种级照片（虎猫，亚种未确认），分辨率偏低
+长尾虎猫 | 版权归原作者所有（Getty Images，经 The Times 转载，摄影者未署名） |  | 种级照片（长尾虎猫，亚种未确认），分辨率偏低
+乔氏猫 | Joel Sartore（Photo Ark / 国家地理中文版） |  | 版权归原作者所有，种级照片（乔氏猫，亚种未确认），棚拍黑底，分辨率偏低 |
+南美林猫 | A. Sliwa（IUCN 猫科专家组 CatSG） |  | 版权归原作者所有，种级照片（南美林猫，亚种未确认），分辨率偏低 |
+潘帕斯猫 | ZooChat 论坛网友（摄影者见原帖） |  | 版权归原作者所有，种级照片（潘帕斯猫，亚种未确认），分辨率偏低 |
+北方虎猫 | Slowmotiongli（Getty Images，经 Palm Oil Detectives 转载） |  | 版权归原作者所有，种级照片（北方虎猫，亚种未确认），分辨率偏低 |
+南方虎猫 | Tadeu Oliveira（Projeto Gatos do Mato – Brasil，经 La Razón 转载） |  | 版权归原作者所有，种级照片（南方虎猫，亚种未确认），红外夜拍，分辨率偏低 |
+婆罗洲金猫 | Jim Sanderson（Small Wild Cat Conservation Foundation，经 Mongabay 转载） |  | 版权归原作者所有，种级照片（婆罗洲金猫），圈养环境，分辨率偏低 |
+非洲金猫 | Joel Sartore（Photo Ark / 国家地理影像库） |  | 版权归原作者所有，种级照片（非洲金猫），棚拍黑底，分辨率偏低 |
+伊比利亚猞猁 | Staffan Widstrand（Rewilding Europe） |  | 版权归原作者所有，种级照片（伊比利亚猞猁），分辨率偏低 |
+冠海豹 | NOAA 东北渔业科学中心（NOAA Fisheries） | PD | 种级照片（冠海豹），雌性或幼体，分辨率偏低 |
+中非林灵猫 | Christian Ziegler（国家地理相机陷阱图集） |  | 版权归原作者所有，种级照片（中非林灵猫），赤道几内亚比奥科岛，红外夜拍，分辨率偏低 |
+亚南极海狗 | Jamie Cleeland（RSPB-images，戈夫岛拉姆萨尔湿地站点） |  | 版权归原作者所有，种级照片（亚南极海狗），群体，分辨率偏低 |
+冈比亚獴 | 版权归原作者所有（Kevmrc 条目配图，摄影者未署名，来源不可溯） |  | 种级照片（冈比亚獴），头部特写，分辨率偏低
+侏獴 | Thomas Bancroft（自然观察博客，摄影师本人拍摄） |  | 版权归原作者所有，种级照片（侏獴），分辨率偏低 |
+冠臭鼬 | Cokesmith Wildlife（北美哺乳动物图集） |  | 版权归原作者所有，种级照片（冠臭鼬），美国亚利桑那州，分辨率偏低 |
+亚马逊臭鼬 | 版权归原作者所有（Animal Vivid 图鉴配图，摄影者未署名，来源不可溯） |  | 种级照片（亚马逊臭鼬），分辨率偏低
+亚历氏长鼻獴 | Mathias D'haen | CC-BY-NC | 种级照片（亚历氏长鼻獴），分辨率偏低 |
+刚果小爪水獭 | Rita Chapman（IOSF 国际水獭生存基金会） |  | 版权归原作者所有，种级照片（刚果小爪水獭），分辨率偏低 |
+加拿大猞猁 | Keith Williams（Wikimedia Commons） |  | CC 授权（具体版本待确认），种级照片（加拿大猞猁），育空南部 Annie Lake，分辨率偏低 |
+短尾猫 | Robbie George（个人摄影站点） |  | 版权归原作者所有，种级照片（短尾猫），雪中涉水，分辨率偏低 |
+安第斯山猫 | Juan Reppucci（Andean Cat Alliance，经 Mongabay 转载） |  | 版权归原作者所有，种级照片（安第斯山猫），分辨率偏低 |
+欧洲野猫 | johnwitton（iNaturalist） | CC-BY | 种级照片（欧洲野猫），英国湖区，坐姿成体，尾环与黑尾尖清晰 |
+荒漠猫 | Royle Safaris（iNaturalist） | CC-BY-NC | 种级照片（荒漠猫），四川阿坝，晨光下伏卧，保护色明显 |
+巽他豹猫 | Rob Foster（iNaturalist） | CC-BY | 种级照片（巽他豹猫），马来西亚沙巴，夜间闪光，面部纹路清晰 |
+南极海狗 | snowmanstudios | CC-BY-NC | 种级照片（南极海狗），Bay of Isles, South Georgia and the South Sandwich Islands
+大斑灵猫 | thepazzzzz | CC-BY-NC | 种级照片（大斑灵猫），Thailand，黑白相机陷阱，记录性影像
+威德尔海豹 | flammulated | CC-BY-NC | 种级照片（威德尔海豹），Antarctica
+安第斯犬浣熊 | gutwurm | CC-BY-NC | 种级照片（安第斯犬浣熊），Los Altos de Cerro Azul, Panamá, Provincia de Panamá, Panama
+夏威夷僧海豹 | matango | CC-BY-SA | 种级照片（夏威夷僧海豹），Hawaii, US
+大耳鼬 | rtshaw80 | CC-BY-NC | 种级照片（大耳鼬），Ocozocoautla de Espinosa, CHIS, MX
+北象海豹 | samwise5 | CC-BY-NC | 种级照片（北象海豹），San Luis Obispo County, CA, USA
+安氏长鼻獴 | dalempijevic1 | CC-BY-NC | 种级照片（安氏长鼻獴），Basankusu, Democratic Republic of the Co，黑白相机陷阱，记录性影像
+埃及鼬 | oscarkokako | CC-BY-NC | 种级照片（埃及鼬），Westshore, Napier 4110, New Zealand，土坡上全身
+北非条纹鼬 | abdellahbouazza | CC-BY-NC | 种级照片（北非条纹鼬），Sfisif, Maroc
+委内瑞拉山浣熊 | bpeters26 | CC-BY-NC | 种级照片（委内瑞拉山浣熊），Ecuador，正面对镜，全身
+山狐 | kaysea10 | CC-BY-NC | 种级照片（山狐），El Loa, Antofagasta, Chile
+开普狐 | sebasthatt | CC-BY-NC | 种级照片（开普狐），Namib Desert, Hardap, NA，正面肖像，沙漠生境
+埃塞俄比亚獛 | charlesfoley | CC-BY-NC | 种级照片（埃塞俄比亚獛），QMJV+88H, Djibouti，枝叶遮挡，可见面部
+安哥拉细尾獴 | niallp | CC-BY-NC | 种级照片（安哥拉细尾獴），Erongo Region, Namibia
+日本鼬 | chrisjp | CC-BY-NC | 种级照片（日本鼬），Kobikimachi, Hachioji, Tokyo 193-0934, Japan
+巨獭 | myworldofbirdphotography | CC-BY-NC | 种级照片（巨獭），Upper Takutu-Upper Essequibo, GY
+智利水獭 | polaage | CC-BY-NC | 种级照片（智利水獭），Aisén, CL-AI, CL，水面迎面游来
+斑颈水獭 | sebastianlescano | CC-BY-NC | 种级照片（斑颈水獭），Ngamiland East, BW-NC, BW
+条纹颈獴 | dunelark | CC-BY-NC | 种级照片（条纹颈獴），Peerumade, Kumily, Kerala, IN
+斑林狸 | alexanderyuz | CC-BY-NC | 种级照片（斑林狸），Vietnam，白天树枝上，全身清晰
+新西兰海狗 | ltimmo | CC-BY-NC | 种级照片（新西兰海狗），Marlborough, NZ-MA-MB, NZ
+沼泽獴 | colin25 | CC-BY-NC | 种级照片（沼泽獴），Garden Route Botanical Garden
+渔貂 | dan_macneal | CC-BY | 种级照片（渔貂），2nd Line SW, Melancthon, ON, CA
+狐鼬 | greenecycle | CC-BY-NC | 种级照片（狐鼬），Moyobamba, Moyobamba, San Martín, PE
+杜氏褐尾獴 | frasergear | CC-BY-NC | 种级照片（杜氏褐尾獴），Madagascar，树枝上全身
+小耳鼬 | el_druida | CC-BY-NC | 种级照片（小耳鼬），Lihuel Calel, La Pampa, Argentina，奔跑姿态，全身清晰
+棕鬣狗 | jadonald | CC-BY-NC | 种级照片（棕鬣狗），Sesfontein, NA-KU, NA
+山浣熊 | lidatru | CC-BY-NC | 种级照片（山浣熊），Colombia
+獭灵猫 | roylesafaris | CC-BY-NC | 种级照片（獭灵猫），Sabah, MY
+猫獭 | jorgevalenzuelae | CC-BY-NC | 种级照片（猫獭），Valparaíso, CL，沙岸行走，全身
+犬浣熊 | rollier | CC-BY-NC | 种级照片（犬浣熊），Monteverde, Costa Rica
+爪哇鼬 | ahmad_mursyid | CC-BY-NC | 种级照片（爪哇鼬），Mount Singgalang, Balingka, Iv Koto, Aga，全身，距离较远
+狼獴 | newtyuan | CC-BY-NC | 种级照片（狼獴），Sabah, MY，夜拍，仅见眼部反光，质量有限
+猪獾 | plains-wanderer | CC-BY-NC | 种级照片（猪獾），Thailand
+爪哇鼬獾 | resdwikelana | CC-BY-NC | 种级照片（爪哇鼬獾），Jawa Barat, ID，夜间土坡上觅食
+白背臭鼬 | hydaticus | CC-BY-NC | 种级照片（白背臭鼬），Texas, US
+约翰斯顿獛 | roylesafaris | CC-BY-NC | 种级照片（约翰斯顿獛），Bas-Sassandra, CI
+缟灵猫 | simso | CC-BY-NC | 种级照片（缟灵猫），Sandakan, MY-SA, MY
+白鼬 | thedonsky | CC-BY | 种级照片（白鼬），Oni Municipality, Georgia
+纽芬兰貂 | owenstrickland | CC-BY | 种级照片（纽芬兰貂），Nipissing District, ON, Canada，纽芬兰貂在 iNat 无独立种条目（多为美洲貂亚种 atrata），此处借用美洲貂照片，需另找亚种专属图
+罗斯海豹 | justinhofman13 | CC-BY-NC | 种级照片（罗斯海豹），King George VI Sound
+背纹鼬 | ayuwat | CC-BY-NC | 种级照片（背纹鼬），Mae Tho, Mueang Tak, Tak, TH
+瓜达卢佩海狗 | scottbuckel | CC-BY-NC | 种级照片（瓜达卢佩海狗），Aleutians West County, US-AK, US
+美洲貂 | owenstrickland | CC-BY | 种级照片（美洲貂），Nipissing District, ON, Canada
+秘鲁狐 | gavin_edmondstone | CC-BY-NC | 种级照片（秘鲁狐），Lambayeque, PE
+蒙哥 | riana60 | CC-BY-NC | 种级照片（蒙哥），Presidentsrus
+褐尾獴 | afahawkins | CC-BY-NC | 种级照片（褐尾獴），Madagascar
+苏拉威西麝猫 | enriko_yb | CC-BY-NC | 种级照片（苏拉威西麝猫），Sulawesi Selatan, ID，手持个体（救助/圈养）
+舍氏獛 | roylesafaris | CC-BY-NC | 种级照片（舍氏獛），Kamwenge, Uganda
+豪萨獛 | oebenin | CC-BY-NC | 种级照片（豪萨獛），Tanguiéta, Atakora, Benin
+豹獛 | dirkm | CC-BY-NC | 种级照片（豹獛），Bounkani, Elfenbeinküste
+赤獴 | ngaunt | CC-BY-NC | 种级照片（赤獴），Anuradhapura, Sri Lanka
+越南鼬獾 | jonaslivet | CC-BY-NC | 种级照片（越南鼬獾），Cuc Phuong, Ninh Binh, Vietnam，来自 iNaturalist，夜间拍摄，画面较暗
+里海海豹 | morkvonork | CC-BY-NC | 种级照片（里海海豹），Golestan, IR
+西南亚獾 | neomorphus | CC-BY-NC | 种级照片（西南亚獾），Akseki/Antalya, Turkiet，岩地形态，全身
+眼镜熊 | osoandino | CC-BY-NC | 种级照片（眼镜熊），Pichincha, EC
+金棕榈猫 | pieterprins | CC-BY-SA | 种级照片（金棕榈猫），Udawattakele, Kandy, Sri Lanka
+蟹獴 | ayuwat | CC-BY-NC | 种级照片（蟹獴），Nakhon Si Thammarat, TH
+巴塔哥尼亚臭鼬 | eindeli | CC-BY-NC | 种级照片（巴塔哥尼亚臭鼬），Corpen Aike Department, Santa Cruz Provi，近距离正面，毛色清晰
+莫桑比克獛 | stianvw | CC-BY-NC | 种级照片（莫桑比克獛），Ehlanzeni District Municipality, South Africa，来自 iNaturalist
+非洲獛 | rada | CC-BY-NC | 种级照片（非洲獛），Provincia del Verbano-Cusio-Ossola, Italia
+长尾鼬 | thomasabenson | CC-BY-NC | 种级照片（长尾鼬），Prado Regional Park, Chino, CA, USA
+长尾水獭 | csanchezj7 | CC-BY-NC | 种级照片（长尾水獭），Mato Grosso, BR
+非洲鼬 | enirenblatt | CC-BY-NC | 种级照片（非洲鼬），Madre de Dios, PE，来自 iNaturalist
+褐獴 | dhyeyphylloscopus | CC-BY-NC | 种级照片（褐獴），Munnar, Kerala 685612, India
+食蟹浣熊 | jvitor_os | CC-BY | 种级照片（食蟹浣熊），São Paulo, BR
+阿富汗狐 | jujurenoult | CC-BY | 种级照片（阿富汗狐），Ad Dakhiliyah ‍Governorate, Oman
+迅捷狐 | mlodinow | CC-BY-NC | 种级照片（迅捷狐），Otero County, CO, USA
+黑足鼬 | alschenck | CC-BY-NC | 种级照片（黑足鼬），South Dakota, US
+长颌带狸 | kai003x | CC-BY-NC | 种级照片（长颌带狸），Hồ Chí Minh city, VN，混凝土管内个体，疑为救助/贸易环境
+西部斑臭鼬 | jdanielson | CC-BY-NC | 种级照片（西部斑臭鼬），White Pine County, US-NV, US
+髯海豹 | craftybirder | CC-BY-NC | 种级照片（髯海豹），Svalbard, Svalbard and Jan Mayen
+马来臭獾 | resdwikelana | CC-BY-NC | 种级照片（马来臭獾），Kabupaten Sukabumi, Jawa Barat, Indonesia
+马来鼬 | wildsumatra | CC-BY-NC | 种级照片（马来鼬），Sungai Penuh, Sungai Penuh City, Jambi, Indonesia
+纳米比亚细尾獴 | jukkajantunen | CC-BY-NC | 种级照片（纳米比亚细尾獴），Erongo Region, Namibia，来自 iNaturalist
+南美海狗 | mavc | CC-BY-NC | 种级照片（南美海狗），Praia de Ipanema, Rio de Janeiro, Brasil，原文件为 .jpeg，清单旧链接写成 .jpg 才 404
+南部斑臭鼬 | pavellperez | CC-BY-NC | 种级照片（南部斑臭鼬），Cd. de México, México，原文件为 .jpeg，清单旧链接写成 .jpg 才 404
+北美水獭 | kelpadelpian | CC-BY-NC | 种级照片（北美水獭），Cordova Bay, Saanich, BC, CA，原文件为 .jpeg，清单旧链接写成 .jpg 才 404
+台湾鼬獾 | mapleleopard | CC-BY-NC | 种级照片（台湾鼬獾），947台灣屏東縣滿州鄉，原文件为 .jpeg，清单旧链接写成 .jpg 才 404
+侏斑臭鼬 | borja-molina | CC-BY-NC | 种级照片（侏斑臭鼬），Parque el Veladero, Acapulco de Juárez,，个体被手持/笼养环境；原文件为 .jpeg，清单旧链接写成 .jpg 才 404
+北猪獾 | zmp | CC-BY-NC | 种级照片（北猪獾），Yichun, CN-JX, CN，夜间弱光，偏暗；原文件为 .jpeg，清单旧链接写成 .jpg 才 404
+土狼 | katewebster | CC-BY-NC | 种级照片（土狼），Chris Hani District Municipality, South Africa，原文件为 .jpeg，清单旧链接写成 .jpg 才 404
+南美海狮 | mariabagur | CC-BY-NC | 种级照片（南美海狮），Ushuaia, Tierra del Fuego, Argentina，原文件为 .jpeg，清单旧链接写成 .jpg 才 404
+南非海狗 | esther-and-alba | CC-BY-NC | 种级照片（南非海狗），Mossel Bay, South Africa，原文件为 .jpeg，清单旧链接写成 .jpg 才 404
+埃塞俄比亚侏獴 | musila-kenya | CC-BY-NC | 种级照片（埃塞俄比亚侏獴），Bura, Kenya，原文件为 .jpeg，清单旧链接写成 .jpg 才 404
+大斑獛 | joankleynhans | CC-BY-NC | 种级照片（大斑獛），West Coast DC, South Africa，原文件为 .jpeg，清单旧链接写成 .jpg 才 404
+奥凌戈 | pfaucher | CC-BY-NC | 种级照片（奥凌戈），Pichincha, EC，原文件为 .jpeg，清单旧链接写成 .jpg 才 404
+吕佩尔狐 | tareknagah | CC-BY-NC | 种级照片（吕佩尔狐），Al Faiyum Governorate Desert, Faiyum Governorate 2810001, Egypt，原文件为 .jpeg，清单旧链接写成 .jpg 才 404
+小齿狸 | bangtran | CC-BY-NC | 种级照片（小齿狸），Đông Hòa, Phú Yên, Vietnam，原文件为 .jpeg，清单旧链接写成 .jpg 才 404
+巴拉望臭獾 | albertkang | CC-BY-NC | 种级照片（巴拉望臭獾），#3 Palawan, Philippines，原文件为 .jpeg，清单旧链接写成 .jpg 才 404
+姆氏獴 | woodowlwildlife | CC-BY-NC | 种级照片（姆氏獴），Kruger Park, South Africa，夜间拍摄，主体清晰；原文件为 .jpeg，清单旧链接写成 .jpg 才 404
+巴西狐 | vitortorga | CC-BY-NC | 种级照片（巴西狐），São João del Rei - State of Minas Gerais, Brazil，原文件为 .jpeg，清单旧链接写成 .jpg 才 404
+小爪水獭 | jaculatrix | CC-BY-SA | 种级照片（小爪水獭），Indonesia，原文件为 .jpeg，清单旧链接写成 .jpg 才 404
+新西兰海狮 | amarzee | CC-BY-NC | 种级照片（新西兰海狮），Dunedin, Otago, New Zealand，原文件为 .jpeg，清单旧链接写成 .jpg 才 404
+带纹海豹 | hillanddale | CC-BY-NC | 种级照片（带纹海豹），Squamish-Lillooet, CA-BC, CA，沙岸上可见完整环带；原文件为 .jpeg，清单旧链接写成 .jpg 才 404
+日本貂 | kishioka | CC-BY-NC | 种级照片（日本貂），日本、石川県珠洲市三崎町，原文件为 .jpeg，清单旧链接写成 .jpg 才 404
+松貂 | kw17 | CC-BY-NC | 种级照片（松貂），Lintgen, Luxembourg，正面头部特写；原文件为 .jpeg，清单旧链接写成 .jpg 才 404
+巴拿马犬浣熊 | davidfbelmonte | CC-BY | 种级照片（巴拿马犬浣熊），Hacienda Armorique, Junín, Perú，树枝上全身照；原文件为 .jpeg，清单旧链接写成 .jpg 才 404
+地中海僧海豹 | gonkem1986 | CC-BY-NC | 种级照片（地中海僧海豹），原文件为 .jpeg，清单旧链接写成 .jpg 才 404
+毛鼻水獭 | stefanie_de_win | CC-BY-NC | 种级照片（毛鼻水獭），Thailand，原文件为 .jpeg，清单旧链接写成 .jpg 才 404
+格陵兰海豹 | krystyn-s | CC-BY-NC | 种级照片（格陵兰海豹），MacCormacks Beach Provincial Park，原文件为 .jpeg，清单旧链接写成 .jpg 才 404
+欧洲水貂 | urusovaalina | CC-BY | 种级照片（欧洲水貂），Volgograd, RU，原文件为 .jpeg，清单旧链接写成 .jpg 才 404
+白颈鼬 | wynandvlok | CC-BY-NC | 种级照片（白颈鼬），Pixley ka Seme, ZA-NC, ZA，原文件为 .jpeg，清单旧链接写成 .jpg 才 404
+白鼻浣熊 | rainaf | CC-BY-NC-SA | 种级照片（白鼻浣熊），Sin Nombre, 77500 Cancún, Q.R., Mexico，树上全身照；原文件为 .jpeg，清单旧链接写成 .jpg 才 404
+塞尔氏獴 | peter_apps | CC-BY-NC | 种级照片（塞尔氏獴），Ngamiland East, Botswana，原文件为 .jpeg，清单旧链接写成 .jpg 才 404
+环颈獴 | alanhorstmann | CC-BY-NC | 种级照片（环颈獴），Sun City, South Africa，原文件为 .jpeg，清单旧链接写成 .jpg 才 404
+短耳犬 | galozapatarios | CC-BY-NC | 种级照片（短耳犬），Orellana, EC-OR, EC，原文件为 .jpeg，清单旧链接写成 .jpg 才 404
+索马里獴 | zarek | CC-BY-NC | 种级照片（索马里獴），Kilifi, KE，原文件为 .jpeg，清单旧链接写成 .jpg 才 404
+石貂 | romanvrbicek | CC-BY-NC | 种级照片（石貂），767 01 Kroměříž, Česko，原文件为 .jpeg，清单旧链接写成 .jpg 才 404
+科苏梅尔浣熊 | edithmnz_ | CC-BY-NC | 种级照片（科苏梅尔浣熊），Quintana Roo, MX，已换为可下载原图；原文件为 .jpeg，清单旧链接写成 .jpg 才 404
+藏狐 | pfaucher | CC-BY-NC | 种级照片（藏狐），Qumarleb, Yushu, Qinghai, China，原文件为 .jpeg，清单旧链接写成 .jpg 才 404
+细尾獴 | mikeloomis | CC-BY-NC | 种级照片（细尾獴），Ngorongoro, Tanzania，原文件为 .jpeg，清单旧链接写成 .jpg 才 404
+褐棕榈猫 | abclooksatbirds | CC-BY-NC | 种级照片（褐棕榈猫），Virajpet, Kodagu, Karnataka, IN，正面特写；原文件为 .jpeg，清单旧链接写成 .jpg 才 404
+西非林灵猫 | sergey8366 | CC-BY-NC | 种级照片（西非林灵猫），Kindia, Kindia, GN，黑白相机陷阱，反光强；原文件为 .jpeg，清单旧链接写成 .jpg 才 404
+澳海狮 | keenasfish | CC-BY-NC | 种级照片（澳海狮），Ravensthorpe, AU-WA, AU，原文件为 .jpeg，清单旧链接写成 .jpg 才 404
+江獭 | abolfazl_joghatayi | CC-BY-NC | 种级照片（江獭），Iran，原文件为 .jpeg，清单旧链接写成 .jpg 才 404
+豹海豹 | justinhofman13 | CC-BY-NC | 种级照片（豹海豹），Falkland Islands，原文件为 .jpeg，清单旧链接写成 .jpg 才 404
+虎鼬 | otgonbayar_tsend | CC-BY-NC | 种级照片（虎鼬），Dzavhan, MN，原文件为 .jpeg，清单旧链接写成 .jpg 才 404
+达尔文狐 | martinoli | CC-BY-NC | 种级照片（达尔文狐），Chiloé, CL-LL, CL，原文件为 .jpeg，清单旧链接写成 .jpg 才 404
+长吻獴 | thierry_aebischer_chinko | CC-BY-NC | 种级照片（长吻獴），Rafai, Central African Republic，林下行走全身；原文件为 .jpeg，清单旧链接写成 .jpg 才 404
+贝加尔海豹 | igorderevskov | CC-BY-NC | 种级照片（贝加尔海豹），Респ. Бурятия, Россия, 671623，原文件为 .jpeg，清单旧链接写成 .jpg 才 404
+马来灵猫 | denismatthey | CC-BY-NC | 种级照片（马来灵猫），Bahagian Sandakan, Sabah, Malajsie，原文件为 .jpeg，清单旧链接写成 .jpg 才 404
+黑脚獴 | thierry_aebischer_chinko | CC-BY-NC | 种级照片（黑脚獴），Bangassou, Central African Republic，来自 iNaturalist
+胡氏海狗 | charif_tala | CC-BY-NC | 种级照片（胡氏海狗），Bahía del Padre, isla Robinson Crusoe, Juan Fernández，原文件为 .jpeg，清单旧链接写成 .jpg 才 404
+鼬獾 | nirajmanichourasia | CC-BY-NC | 种级照片（鼬獾），Nanaipara T.E., Assam, India，原文件为 .jpeg，清单旧链接写成 .jpg 才 404
+黄腹鼬 | rozandhungel | CC-BY-NC | 种级照片（黄腹鼬），Rangpo, Pakyong, SK, IN，原文件为 .jpeg，清单旧链接写成 .jpg 才 404
+华北豹 | manfu | CC-BY-NC | 亚种照片（华北豹），Liangshan Yi, CN-SC, CN，iNat 无 japonensis 条目，此记录标为 P. p. orientalis；个体摄于四川凉山野外，按产地属中国豹／华北豹范畴，属“无独立记录、拍到的
+阿拉伯沙猫 | biancaabma | CC-BY-NC | 亚种照片（阿拉伯沙猫），Quairah District, Jordan，iNat 未设 harrisoni 条目（并入 thinobia），约旦 Quairah 记录属 harrisoni 分布区
+尼日尔沙猫 | congonaturalist | CC-BY-NC | 亚种照片（尼日尔沙猫），Ennedi Ouest, TD-BT-EO, TD，iNat 未设 airensis 条目，尼日尔境内 0 条记录；此为乍得 Ennedi 记录，非模式产地，分辨率仅 725×483
+利比里亚獴 | chimpandsee | CC-BY-NC | 种级照片（利比里亚獴），Sinoe, Liberia, 2012-05-17，仅记录影像，主体不可辨，清晰度极低（不作展示图）
+加拉帕戈斯海狗 | maractwin | CC-BY-NC | 种级照片（加拉帕戈斯海狗），Galápagos, EC
+加拉帕戈斯海狮 | koala_sprint | CC-BY-NC | 种级照片（加拉帕戈斯海狮），San Cristobal, Galapagos, EC，幼兽特写，人工救护背景
+印度豹 | taipingling | CC-BY-NC | 亚种照片（印度豹，豹），Chandrapur, IN-MH, IN，iNat 亚种级记录 1055 条；黑化个体，非典型斑纹
+中亚猞猁 | zhenningliu | CC-BY-NC | 亚种照片（中亚猞猁，欧亚猞猁），Zhangye, CN-GS, CN，iNat 亚种级记录 87 条
+远东豹 | petr_sonin | CC-BY-NC | 亚种照片（远东豹，豹），Khasanskiy rayon, RU-PR, RU，iNat 亚种级记录 295 条
+波斯豹 | moosa_mazinanian | CC-BY | 亚种照片（波斯豹，豹），Mazandaran, IR，iNat 亚种级记录 88 条；已替换备选d；远距离拍摄，左下角有摄影师水印
+高加索猞猁 | giorgimailo | CC-BY-NC | 亚种照片（高加索猞猁，欧亚猞猁），Kakheti, Georgia，iNat 亚种级记录 26 条；已替换备选c；个体位于岩砾间，画面下方有猎物残骸
+西伯利亚猞猁 | aliwu | CC-BY-NC | 亚种照片（西伯利亚猞猁，欧亚猞猁），Hulunbuir, Inner Mongolia, CN，iNat 亚种级记录 17 条
+印支豹 | plains-wanderer | CC-BY-NC | 亚种照片（印支豹，豹），Kaeng Krachan, TH-PE, TH，iNat 亚种级记录 72 条；黑化个体
+巴尔干猞猁 | marselmersinaj | CC-BY-NC | 亚种照片（巴尔干猞猁，欧亚猞猁），Elbasan, AL，iNat 亚种级记录 9 条
+北非野猫 | karimhaddad | CC-BY | 亚种照片（北非野猫，非洲野猫），Tin Zaouatine, DZ-TM, DZ，iNat 亚种级记录 166 条
+印度丛林猫 | udayagashe | CC-BY-NC | 亚种照片（印度丛林猫，丛林猫），Sundarbans，iNat 亚种级记录 521 条；已替换备选a
+苔原狼 | colbourne04 | CC-BY-NC | 亚种照片（苔原狼，狼），Eureka，该亚种无独立记录，图为种级近似（Canis lupus）；iNat 记录学名为 Canis lupus，亚种归属待确认
+亚洲野猫 | andriy | CC-BY-NC | 亚种照片（亚洲野猫，非洲野猫），Karamay, CN-XJ, CN，iNat 亚种级记录 93 条
+东南亚丛林猫 | jmeewasana | CC-BY-NC | 亚种照片（东南亚丛林猫，丛林猫），iNat 亚种级记录 4 条
+大平原狼 | deniscorbeil | CC-BY-NC | 亚种照片（大平原狼，狼），Puvirnituq: dépotoir, QC, Canada，iNat 亚种级记录 20 条；已替换备选a
+指名丛林猫 | tareknagah | CC-BY-NC | 亚种照片（指名丛林猫，丛林猫），Dakhla，iNat 亚种级记录 49 条
+斯里兰卡豹 | vidushrs | CC-BY-NC | 亚种照片（斯里兰卡豹，豹），Sri Lanka，iNat 亚种级记录 813 条
+非洲豹 | laurakeene | CC-BY-NC | 亚种照片（非洲豹，豹），Narok, KE，iNat 亚种级记录 7995 条；捕食场景（猎物为斑马）
+墨西哥狼 | brian35 | CC-BY-NC | 亚种照片（墨西哥狼，狼），Catron County, US-NM, US，iNat 亚种级记录 374 条；已替换备选b
+育空狼 | eckerisch | CC-BY-NC | 亚种照片（育空狼，狼），Bautzen, DE-SN, DE，该亚种无独立记录，图为种级近似（Canis lupus）；已替换备选c；iNat 记录学名为 Canis lupus，亚种归属待确认
+北极狼 | ken_simonite | CC-BY-NC | 亚种照片（北极狼，狼），Alert, NU, Canada，iNat 亚种级记录 227 条
+藏狼 | pfaucher | CC-BY-NC | 亚种照片（藏狼，狼），Gyêgu Tibetan, CN-QH, CN，iNat 亚种级记录 259 条；夜间红外补光
+喀尔巴阡猞猁 | birdingjulia | CC-BY | 亚种照片（喀尔巴阡猞猁，欧亚猞猁），Bayern, DE，iNat 亚种级记录 45 条
+阿拉伯狼 | einati125 | CC-BY-NC | 亚种照片（阿拉伯狼，狼），iNat 亚种级记录 103 条；捕食场景，与猎物残骸同框
+澳洲野犬 | crapgame | CC-BY-NC | 亚种照片（澳洲野犬，狼），Innamincka SA 5731, Australia，iNat 现行名为 Canis familiaris dingo（亚种级，4161 条观测）；iNat 记录学名为 Canis famili
+麦肯齐狼 | sphyrapicus | CC-BY-NC | 亚种照片（麦肯齐狼，狼），Denali, AK, USA，iNat 亚种级记录 176 条
+南非野猫 | happyasacupcake | CC-BY-NC | 亚种照片（南非野猫，非洲野猫），Satara rest camp, Kruger NP，iNat 亚种级记录 479 条
+意大利狼 | rinoiubatti | CC-BY-NC | 亚种照片（意大利狼，狼），Abruzzo, IT，iNat 亚种级记录 3324 条
+阿拉斯加狼 | jim22lawrence | CC-BY-NC | 亚种照片（阿拉斯加狼，狼），Central Kootenay, BC, Canada，该亚种无独立记录，图为种级近似（Canis lupus）；已替换备选a；iNat 记录学名为 Canis lupus，亚种归属待确认
+加州郊狼 | alejandro_r | CC-BY-NC | 亚种照片（加州郊狼，郊狼），Merced County, CA, USA，iNat 亚种级记录 163 条；已替换备选b
+东加拿大狼 | henriquep | CC-BY | 亚种照片（东加拿大狼，狼），Algonquin Provincial Park, CA-ON-NP, CA-ON, CA，iNat 将东加拿大狼提升为种级 Canis lycaon（1276 条观测）；iNat 记录学名为 Canis lycaon，亚种归属待确
+日本赤狐 | m_sato | CC-BY-NC | 亚种照片（日本赤狐，赤狐），日本、〒183-0026 東京都府中市南町，iNat 亚种级记录 600 条；已替换备选d
+西伯利亚森林狼 | trickman | CC-BY-NC | 亚种照片（西伯利亚森林狼，狼），Lassen County, Lassen National Forest, US-CA, US，该亚种无独立记录，图为种级近似（Canis lupus）；iNat 记录学名为 Canis lupus，亚种归属待确认
+印度狼 | rameshshenai | CC-BY | 亚种照片（印度狼，狼），Maharashtra, IN，iNat 亚种级记录 242 条；已替换备选a
+北非赤狐 | abdellahbouazza | CC-BY-NC | 亚种照片（北非赤狐，赤狐），Oukaïmeden, Maroc，iNat 亚种级记录 576 条
+科迪亚克棕熊 | machi | CC-BY-NC | 亚种照片（科迪亚克棕熊，棕熊），Kodiak Island, AK, USA，iNat 亚种级记录 267 条
+北美赤狐 | jemredwood | CC-BY-NC | 亚种照片（北美赤狐，赤狐），Spruce Bog, Algonquin Park, ON K0J 2M0, Canada，iNat 亚种级记录 3104 条
+灰熊 | claudeangelope | CC-BY-NC-SA | 亚种照片（灰熊，棕熊），Division No. 15, CA-AB, CA，iNat 亚种级记录 7064 条；已替换备选b；背向拍摄
+东北郊狼 | sanguinaria33 | CC-BY-NC | 亚种照片（东北郊狼，郊狼），Morton Arboretum East Woods，iNat 亚种级记录 218 条
+德州郊狼 | philly96 | CC-BY-NC | 亚种照片（德州郊狼，郊狼），Victory Hills, Albuquerque, NM 87106, USA，iNat 亚种级记录 23 条；已替换备选b；与猎物残骸同框
+叙利亚棕熊 | annikaml | CC-BY | 亚种照片（叙利亚棕熊，棕熊），Kainuu, FI-OU, FI，该亚种无独立记录，图为种级近似（Ursus arctos）；iNat 记录学名为 Ursus arctos，亚种归属待确认
+印度赤狐 | eunicezhou | CC-BY-NC | 亚种照片（印度赤狐，赤狐），中国西藏自治区，iNat 亚种级记录 112 条
+阿特拉斯棕熊 | janconl | CC-BY-NC-SA | 亚种照片（阿特拉斯棕熊，棕熊），Finland，该亚种无独立记录，图为种级近似（Ursus arctos）；已替换备选c；iNat 记录学名为 Ursus arctos，亚种归属待确认
+加州灰熊 | jasmine_corti | CC-BY-NC | 亚种照片（加州灰熊，棕熊），Parco Nazionale e Riserva di Katmai, AK, US，该亚种无独立记录，图为种级近似（Ursus arctos）；iNat 记录学名为 Ursus arctos，亚种归属待确认
+阿拉伯赤狐 | thibaudaronson | CC-BY-SA | 亚种照片（阿拉伯赤狐，赤狐），Kibbutz Lotan，iNat 亚种级记录 471 条
+乌苏里棕熊 | nrg800 | CC-BY | 亚种照片（乌苏里棕熊，棕熊），Kyoeicho, Rausu, Menashi District, Hokkaido 086-1816, Japan，iNat 亚种级记录 367 条
+西藏棕熊 | mrflower_cn | CC-BY-NC-SA | 亚种照片（西藏棕熊，棕熊），新疆维吾尔自治区巴音郭楞蒙古自治州若羌县祁曼塔格乡，iNat 亚种级记录 33 条
+喜马拉雅棕熊 | caramjeet | CC-BY-NC | 亚种照片（喜马拉雅棕熊，棕熊），Kargil, IN-JK, IN，iNat 亚种级记录 90 条
+高加索棕熊 | antoine_m | CC-BY | 亚种照片（高加索棕熊，棕熊），Kargil, IN-JK, IN，该亚种无独立记录，图为种级近似（Ursus arctos）；已替换备选d；iNat 记录学名为 Ursus arctos，亚种归属待确认
+欧洲棕熊 | code83 | CC-BY-NC | 亚种照片（欧洲棕熊，棕熊），Slovenia，iNat 亚种级记录 2932 条；已替换备选c
+墨西哥黑熊 | aidancampos | CC-BY-NC | 亚种照片（墨西哥黑熊，美洲黑熊），Big Bend National Park, Brewster County, US-TX, US，iNat 亚种级记录 466 条
+加拿大黑熊 | thausler | CC-BY-NC | 亚种照片（加拿大黑熊，美洲黑熊），Hoonah-Angoon, AK, USA，该亚种无独立记录，图为种级近似（Ursus americanus）；已替换备选a；iNat 记录学名为 Ursus americanus，亚
+恐狼 | amphibians_are_cool | CC-BY-NC | 标本照（恐狼），骨骼标本照，非活体；骨架修复/拼装
+毁灭刃齿虎 | nicolasdperez | CC-BY-NC | 标本照（毁灭刃齿虎），Los Angeles County, US-CA, US，骨骼标本照，非活体（头骨，犬齿完好，馆藏装架展示）
+美洲拟狮 | lejones417 | CC-BY-SA | 标本照（美洲拟狮），Los Angeles County, US-CA, US，骨骼标本照，非活体；骨架修复/拼装
+短面熊 | amphibians_are_cool | CC-BY-NC | 标本照（短面熊），骨骼标本照，非活体（头骨特写）
+洞熊 | animaluki | CC-BY-NC | 标本照（洞熊），Silesian, PL，骨骼标本照，非活体（头骨标本，馆藏标签可见）
+巴西刃齿虎 | bro7e | CC-BY-NC | 标本照（巴西刃齿虎），Øster Voldgade, København K, Capital Region of Denmark, DK，骨骼标本照，非活体（头骨，馆内陈列；全站仅 2 条 CC 记录）
+新墨西哥黑熊 | levinus_ham | CC-BY-NC | 亚种照片（新墨西哥黑熊，美洲黑熊），Tijeras, NM 87059, USA，iNat 分类搜索补图
+路易斯安那黑熊 | colettepaul | CC-BY-NC | 亚种照片（路易斯安那黑熊，美洲黑熊），Monkton Ridge, Monkton, VT 05473, USA，iNat 分类搜索补图
+基奈黑熊 | anb00002 | CC-BY-NC | 亚种照片（基奈黑熊，美洲黑熊），Anchorage, AK 99587, USA，iNat 分类搜索补图
+东北黑熊 | andrey19780619 | CC-BY-NC | 亚种照片（东北黑熊，亚洲黑熊），Yevrey, RU，iNat 分类搜索补图
+指名亚洲黑熊 | pushengtong | CC-BY-NC | 亚种照片（指名亚洲黑熊，亚洲黑熊），Shannan, CN-XZ, CN，来自 iNaturalist
+指名环斑海豹 | mikeburrell | CC-BY-NC | 亚种照片（指名环斑海豹，环斑海豹），Netitishi Point，来自 iNaturalist
+华南黑熊 | yiqianwu | CC-BY-NC | 亚种照片（华南黑熊，亚洲黑熊），Sichuan, CN，来自 iNaturalist
+台湾黑熊 | yinjuyang | CC-BY-NC | 亚种照片（台湾黑熊，亚洲黑熊），Taiwan, TW，来自 iNaturalist
+波的尼亚环斑海豹 | m-polzin | CC-BY-NC | 亚种照片（波的尼亚环斑海豹，环斑海豹），Rostock, DE-MV, DE，来自 iNaturalist
+日本黑熊 | roylesafaris | CC-BY-NC | 亚种照片（日本黑熊，亚洲黑熊），Sanadamachiosa, Ueda, Nagano 386-2201, Japan，来自 iNaturalist
+拉多加环斑海豹 | viktor_chekan | CC-BY-NC | 亚种照片（拉多加环斑海豹，环斑海豹），Priozerskiy rayon, RU-LN, RU，来自 iNaturalist
+鄂霍次克环斑海豹 | birdexplorers | CC-BY-NC | 亚种照片（鄂霍次克环斑海豹，环斑海豹），Minatomachi, Abashiri, Hokkaido 093-0032, Japan，来自 iNaturalist
+赛马环斑海豹 | janconl | CC-BY-NC-SA | 亚种照片（赛马环斑海豹，环斑海豹），South Savo, FI-IS, FI，来自 iNaturalist
+洞狮 | tims69 | CC-BY-NC | 标本照（洞狮），来自 iNaturalist
+哥伦比亚细腰猫 | sebasjuglans | CC-BY-NC | 产地代表性照片（哥伦比亚细腰猫），Riosucio, Caldas, Colombia，来自 iNaturalist，按产地（Colombia）选的种级照片，亚种未确认
+巴拿马细腰猫 | rosabelmiro | CC-BY-NC | 产地代表性照片（巴拿马细腰猫），Darién Province, Panama，来自 iNaturalist，按产地（Panama）选的种级照片，亚种未确认
+墨西哥细腰猫 | ferblafla | CC-BY-NC | 产地代表性照片（墨西哥细腰猫），San Miguel del Puerto, Oax., México，来自 iNaturalist，按产地（Mexico）选的种级照片，亚种未确认
+西墨西哥细腰猫 | marcelo_aranda | CC-BY-NC | 产地代表性照片（西墨西哥细腰猫），Jalisco, MX，来自 iNaturalist，按产地（Jalisco）选的种级照片，亚种未确认
+巴西细腰猫 | adeilsonmelo | CC-BY | 产地代表性照片（巴西细腰猫），Brazil，来自 iNaturalist，按产地（Brazil）选的种级照片，亚种未确认
+阿根廷细腰猫 | martin_ferrari_fsa | CC-BY-NC | 产地代表性照片（阿根廷细腰猫），Formosa, Argentina，来自 iNaturalist，按产地（Argentina）选的种级照片，亚种未确认
+指名沙猫 | sahalsey | CC-BY | 产地代表性照片（指名沙猫），Western Sahara，来自 iNaturalist，按产地（Sahara）选的种级照片，亚种未确认
+中美细腰猫 | animones | CC-BY-NC | 产地代表性照片（中美细腰猫），Panamerican Hideway 1, Provincia de Guanacaste, Corobicí, 50601, Costa Rica，来自 iNaturalist，按产地（Costa Rica）选的种级照片，亚种未确认
+墨西哥郊狼 | abrahambio | CC-BY-SA | 产地代表性照片（墨西哥郊狼），Ojuelos de Jalisco, Jal., México，来自 iNaturalist，按产地（Mexico）选的种级照片，亚种未确认
+里海沙猫 | boyahia | CC-BY-NC | 产地代表性照片（里海沙猫），Al Jahrah, KW，来自 iNaturalist，按产地（Turkmenistan）选的种级照片，亚种未确认
+阿尔及利亚沙猫 | boyahia | CC-BY-NC | 产地代表性照片（阿尔及利亚沙猫），Al Jahrah, KW，来自 iNaturalist，按产地（Algeria）选的种级照片，亚种未确认
+指名细腰猫 | gabriel_arroyo | CC-BY-NC | 亚种照片（指名细腰猫）——种级照片，产地未确认（São Paulo, BR），来自 iNaturalist
+巴基斯坦沙猫 | boyahia | CC-BY-NC | 亚种照片（巴基斯坦沙猫）——种级照片，产地未确认（Al Jahrah, KW），来自 iNaturalist
+印支虎 | Accipiter（R. Altenkamp, Berlin） | CC-BY-SA 3.0 | 亚种照片（印支虎，虎），来源 Wikimedia Commons
+石纹灵猫 | Joseph Smit（1836–1929） | PD | 历史科学图版（Hemigale hosei），《伦敦动物学会会刊》，非实拍
+宽带獴 | CORDENOS Thierry（iNaturalist: thierrycordenos） | CC-BY-NC | 种级照片（宽带獴 / 宽纹马达加斯加獴 Galidictis fasciata），头部特写，来源 KnowYourMammals
+马岛窄纹獴 | pfaucher（iNaturalist） | CC-BY-NC | 亚种照片（马岛窄纹獴，马岛獴科），马达加斯加 Menabe，2023-09-04
+安哥拉獛 | Anexo2006 | CC-BY-SA 4.0 | 种级照片（安哥拉獛 Genetta angolensis），来源 Wikimedia Commons，分辨率偏低
+指名狐獴 | Hans Hillewaert | CC-BY-SA 4.0 | 亚种照片（指名狐獴，狐獴），来源 Wikimedia Commons
+四川大熊猫 | Tim Evanson | CC-BY-SA 2.0 | 亚种照片（四川大熊猫，大熊猫），美国圣迭戈动物园，来源 Wowzerful
+斑点獛 | jahorz（iNaturalist） | CC-BY | 种级照片（斑点獛），南非 Mopani，2019-11-20；iNat 记录学名 Genetta fieldiana
+缅甸鼬獾 | Dmitry Ivanov（iNaturalist） | CC-BY-NC | 种级照片（缅甸鼬獾 Melogale personata），夜间拍摄，来源 iNaturalist taxa/41836
+貂熊 | Paul Cools | CC-BY-NC | 种级照片（貂熊 Gulo gulo），加拿大丘吉尔野外记录，亚种未确认
+港海豹 | Bouke ten Cate | CC-BY-SA 4.0 | 种级照片（港海豹 Phoca vitulina），荷兰瓦登海沙洲（Vlieland–Ameland 之间），来源 Wikimedia Commons
+马岛灵猫 | Arthur Chapman | CC-BY-NC | 种级照片（马岛灵猫 Fossa fossana），野外个体，侧面斑纹清晰
+条纹鼬 | sitszasadam（iNaturalist，经 AMNH 转载） | CC-BY-NC 4.0 | 种级照片（条纹鼬 Ictonyx striatus / 非洲艾虎），野外个体
+短尾獴 | eMammal | CC-BY-NC-SA | 相机陷阱记录照（短尾獴 Urva brachyura），主体较小
+长鼻獴 | Natalie Downe | CC-BY-NC-SA 2.0 | 种级照片（长鼻獴 Crossarchus obscurus），圈养环境
+皇獛 | tomjamonneau（iNaturalist） | CC-BY-NC | 相机陷阱夜拍记录照，科特迪瓦 San-Pédro；iNat 记录学名为 Genetta poensis（王獛），与皇獛 G. cristata 近缘，亚种归属存疑
+阿拉伯豹 | Prof Dr Norman Ali Khalaf（上传 JaffaFalcon） | CC-BY-SA 4.0 | 亚种照片（阿拉伯豹 Panthera pardus nimr，豹），阿联酋沙迦，来源 Wikimedia Commons
+纽芬兰狼 | George Ian Bowles（Flickr: geographer700） | CC-BY 2.0 | 亚种照片（纽芬兰狼，狼）——残存皮毛制成的标本照，非活体；該亚种已于 1911 年前后灭绝，原图分辨率偏低
+堪察加棕熊 | sooloovey | CC-BY-NC | 亚种照片（堪察加棕熊，棕熊），溪流中站立，鲑鱼汛期河滩场景，分辨率偏低
+日本棕熊 | 版权归原作者所有 | 亚种照片（日本棕熊，棕熊），河岸岩石间行走，分辨率偏低
+戈壁棕熊 | roylesafaris（iNaturalist） | CC-BY-NC | 亚种照片（戈壁棕熊，棕熊），蒙古 Erdene 砾石坡两只同行，2017-04-22
+佛罗里达黑熊 | 佛罗里达鱼类与野生动物保护委员会（FWC） | PD | 亚种照片（佛罗里达黑熊，美洲黑熊），奥卡拉国家森林沙松灌丛，红外相机，分辨率偏低
+满洲棕熊 | JZ85（Wikimedia Commons） | CC-BY-SA 3.0 | 亚种照片（满洲棕熊 Ursus arctos lasiotus，棕熊），北京动物园圈养个体，分辨率偏低
+温哥华黑熊 | Liam Ragan | CC-BY-NC | 亚种照片（温哥华黑熊，美洲黑熊），低潮岩礁海岸觅食，分辨率偏低
+美洲豹| Miguel A. Paixão | CC-BY |https://collections.nmnh.si.edu/media/?i=14460420&h=2000
+雪豹| mylabris | CC-BY |https://inaturalist-open-data.s3.amazonaws.com/photos/612634477/original.jpg
+云豹| 版权归原作者所有 |  |https://lifescience.hunnu.edu.cn/__local/7/65/77/4C8BBA5EE58DAA753D6C62F62BD_F659A2DE_93F7.jpg
+巽他云豹| 版权归原作者所有 |  |种级照片（巽他云豹，亚种未确认）
+云猫| 版权归原作者所有 |  |种级照片（云猫，亚种未确认），夜间拍摄
+亚洲金猫| 版权归原作者所有 |  |https://ts1.tc.mm.bing.net/th/id/OIP-C.PIS7I9KRxWOWeDPlCo63LAHaE8
+狞猫| 版权归原作者所有 |  |https://pic3.zhimg.com/v2-14c61675d030c882634d06aa30e0927b_r.jpg
+薮猫| 版权归原作者所有 |  |https://ts3.tc.mm.bing.net/th/id/OIP-C.2JyRaTMVFIi5ixG8NKld3wHaK-
+猎豹| Behnam Ghorbani | CC-BY-SA |https://inaturalist-open-data.s3.amazonaws.com/photos/3154572/large.jpg
+细腰猫| gabriel_arroyo | CC-BY-NC |亚种照片（指名细腰猫）——种级照片，产地未确认（São Paulo, BR），来自 iNaturalist
+渔猫| 版权归原作者所有 |  |种级照片（渔猫，亚种未确认）
+扁头猫| 版权归原作者所有 |  |种级照片（扁头猫，亚种未确认），夜间拍摄
+锈斑猫| 版权归原作者所有 |  |种级照片（锈斑猫，亚种未确认）
+兔狲| 版权归原作者所有 |  |https://ts4.tc.mm.bing.net/th/id/OIP-C.A5i86HbI4-1BWAPW9tF5YgHaHa
+沙猫| sahalsey | CC-BY |产地代表性照片（指名沙猫），Western Sahara，来自 iNaturalist，按产地（Sahara）选的种级照片，亚种未确认
+黑足猫| 版权归原作者所有 |  |https://ts2.tc.mm.bing.net/th/id/OIP-C._oUwR2BKLlLIQTLVuOO9lgHaEU
+大灵猫| Sajid Al Rafi | CC-BY-NC |https://inaturalist-open-data.s3.amazonaws.com/photos/659744057/large.jpg
+果子狸| 版权归原作者所有 |  |种级照片（果子狸，亚种未确认），夜间拍摄
+非洲灵猫| 版权归原作者所有 |  |种级照片（非洲灵猫，亚种未确认）
+狐獴| Hans Hillewaert | CC-BY-SA 4.0 |亚种照片（指名狐獴，狐獴），来源 Wikimedia Commons
+印度獴| 版权归原作者所有 |  |种级照片（印度獴，亚种未确认），左上角含水印
+红颊獴| 版权归原作者所有 |  |种级照片（红颊獴，亚种未确认）
+白尾獴| 版权归原作者所有 |  |种级照片（白尾獴，亚种未确认），原图分辨率偏低
+埃及獴| 版权归原作者所有 |  |种级照片（埃及獴，亚种未确认）
+条纹林狸| ayuwat | CC-BY-NC |https://inaturalist-open-data.s3.amazonaws.com/photos/604510462/large.jpg
+非洲椰子狸| timboucher | CC-BY |https://collections.nmnh.si.edu/media/?i=14596770&h=2000
+小齿獴| 版权归原作者所有 |  |种级照片（小齿獴，亚种未确认），红外相机夜拍，分辨率偏低
+金豺| 版权归原作者所有 |  |
+埃塞俄比亚狼| 版权归原作者所有 |  |种级照片（埃塞俄比亚狼，亚种未确认），分辨率偏低
+黑背胡狼| 版权归原作者所有 |  |种级照片（黑背胡狼，亚种未确认）
+侧纹胡狼| 版权归原作者所有 |  |种级照片（侧纹胡狼，亚种未确认）
+非洲野犬| Dr David Doolittle | CC-BY-NC |https://inaturalist-open-data.s3.amazonaws.com/photos/109834510/medium.jpeg
+豺| 版权归原作者所有 |  |https://so1.360tres.com/t012ca7084f0e4512ab.jpg
+沙狐| 版权归原作者所有 |  |种级照片（沙狐，亚种未确认）
+孟加拉狐| 版权归原作者所有 |  |种级照片（孟加拉狐，亚种未确认）
+苍狐| 版权归原作者所有 |  |种级照片（苍狐，亚种未确认），分辨率偏低
+岛屿灰狐| 版权归原作者所有 |  |种级照片（岛屿灰狐，亚种未确认）
+大耳狐| 版权归原作者所有（来源：Wikimedia Commons） |  |
+貉| 版权归原作者所有 |  |https://ts2.tc.mm.bing.net/th/id/OIP-C.hwyNjHyL51GpprjukiBkxAHaEx
+食蟹狐| 版权归原作者所有 |  |种级照片（食蟹狐，亚种未确认），分辨率偏低
+南美灰狐| 版权归原作者所有 |  |种级照片（南美灰狐，亚种未确认），分辨率偏低
+潘帕斯狐| 版权归原作者所有 |  |种级照片（潘帕斯狐，亚种未确认），分辨率偏低
+懒熊| 版权归原作者所有 |  |https://so1.360tres.com/t0175db3b1779c09fe0.jpg
+马来熊| 版权归原作者所有 |  |https://ts3.tc.mm.bing.net/th/id/OIP-C.cRZItYcSaAWx5Zd-siLoFwHaHa
+黄喉貂| 版权归原作者所有 |  |http://n.sinaimg.cn/sinakd20220513ac/386/w660h526/20220513/ed00-f8c83ada3d91fafce019c1a915003dc5.jpg
+欧亚水獭| 版权归原作者所有 |  |https://img95.699pic.com/photo/30725/6685.jpg_wh300.jpg
+海獭| Анна Климова | CC-BY-NC |https://inaturalist-open-data.s3.amazonaws.com/photos/41878529/large.jpg
+条纹臭鼬| Petroglyph | CC-BY-NC-SA |https://inaturalist-open-data.s3.amazonaws.com/photos/50232085/large.jpg
+斑臭鼬| 版权归原作者所有 |  |种级照片（斑臭鼬，亚种未确认）
+浣熊| snakebird15 | CC-BY-NC |https://inaturalist-open-data.s3.amazonaws.com/photos/199390481/large.jpg
+长鼻浣熊| 版权归原作者所有 |  |https://so1.360tres.com/t01676b57c371924193.png
+小熊猫| Luciano Massa | CC-BY |https://inaturalist-open-data.s3.amazonaws.com/photos/487054914/original.jpg
+北海狮| Михаил Голомысов | CC-BY |https://inaturalist-open-data.s3.amazonaws.com/photos/518659383/original.jpg
+海狗| 版权归原作者所有 |  |种级照片（北方海狗，亚种未确认）
+海象| должанский | CC-BY-NC |https://inaturalist-open-data.s3.amazonaws.com/photos/369307666/medium.jpeg
+福克兰狼 | Naturalis Biodiversity Center | CC0 1.0 | 化石/标本照（Dusicyon australis），来源 GBIF 标本影像库
+黄昏犬 | Emry Et Al | CC0 1.0 | 化石/标本照（Hesperocyon gregarius），来源 GBIF 标本影像库
+冠中犬 | W. Day | CC0 1.0 | 化石/标本照（Mesocyon coryphaeus），来源 GBIF 标本影像库
+厚齿强犬 | 博物馆标本记录 | CC0 1.0 | 化石/标本照（Enhydrocyon crassidens），来源 GBIF 标本影像库
+约瑟夫副强犬 | © President and Fellows of Harvard College | CC-BY-NC-SA 3.0 | 化石/标本照（Paraenhydrocyon josephi），来源 GBIF 标本影像库
+噬骨犬 | University of California Museum of Paleontology | CC-BY 4.0 | 化石/标本照（Borophagus diversidens），来源 GBIF 标本影像库
+海滨噬骨犬 | University of California Museum of Paleontology | CC-BY 4.0 | 化石/标本照（Borophagus littoralis），来源 GBIF 标本影像库
+上犬 | F. Hayden | CC0 1.0 | 化石/标本照（Epicyon haydeni），来源 GBIF 标本影像库
+凶上犬 | F. Hayden | CC0 1.0 | 化石/标本照（Epicyon saevus），来源 GBIF 标本影像库
+凶猛猫犬 | Grady & Chaney | CC0 1.0 | 化石/标本照（Aelurodon ferox），来源 GBIF 标本影像库
+獾形猫犬 | Yale Peabody Museum | CC0 1.0 | 化石/标本照（Aelurodon taxoides），来源 GBIF 标本影像库
+短吻汤氏犬 | University of California Museum of Paleontology | CC-BY 4.0 | 化石/标本照（Tomarctus brevirostris），来源 GBIF 标本影像库
+细齿始犬 | © President and Fellows of Harvard College | CC-BY-NC-SA 3.0 | 化石/标本照（Archaeocyon leptodus），来源 GBIF 标本影像库
+佛罗里达眼镜熊 | J. Gidley | CC0 1.0 | 化石/标本照（Tremarctos floridanus），来源 GBIF 标本影像库
+日本海狮 | Naturalis Biodiversity Center | CC0 1.0 | 化石/标本照（Zalophus japonicus），来源 GBIF 标本影像库
+纤细刃齿虎 | Yale Peabody Museum | CC0 1.0 | 化石/标本照（Smilodon gracilis），来源 GBIF 标本影像库
+阔齿似剑齿虎 | Natural History Museum Rotterdam | CC-BY 4.0 | 化石/标本照（Homotherium latidens），来源 GBIF 标本影像库
+弯齿巨颏虎 | Naturalis Biodiversity Center | CC0 1.0 | 化石标本照（属级 Megantereon sp. 犬齿，产自爪哇；非欧洲的 M. cultridens，鉴定存疑）
+科罗拉多近剑齿虎 | Patricia Holroyd / UCMP | CC BY 4.0 | 化石标本照（下颌与牙齿碎片，标签作 Machairodus sp. cf. M. coloradensis；鉴定存疑，原件 578×512）
+北美似剑齿虎 | Dave Strauss / UCMP | CC BY 4.0 | 化石标本照（下颌骨；馆藏记录学名 Ischyrosmilus ischyrus，该属多并入 Homotherium，同属近似）
+恐鬣狗 | National Museum of Natural History Luxembourg（MNHNL） | CC BY 4.0 | 化石标本照（下颌骨带犬齿，产地中国；GBIF 仅鉴定到属级 Dinocrocuta sp.，是否本种待核）
+弗里克奥斯本犬 | © President and Fellows of Harvard College（MCZ） | CC BY-NC-SA 3.0 | 化石标本照（下颌骨；馆藏鉴定为 Cynodesmus iamonensis，Osbornodon 近缘种）
+印度熊 | Division of Vertebrate Paleontology, Yale Peabody Museum | CC0 1.0 | 化石标本照（头骨，缺齿；馆藏仅鉴定到属级 Indarctos sp.）
+郊熊 | Marilyn Fox / Yale Peabody Museum | CC0 1.0 | 化石标本照（上颌带齿；馆藏记作旧属名 Hyaenarctus/Hyaenarctos，产地印度，多为同属 A. sivalensis）
+加勒比僧海豹 | © President and Fellows of Harvard College（MCZ） | CC BY-NC-SA 3.0 | 历史标本柜照片（黑白，博物馆储藏柜；标本位于画面下部，非活体野外照）
+美洲狮 | jbartlett79（iNaturalist） | CC-BY | 种级照片（美洲狮 Puma concolor），美国华盛顿州 Enumclaw，2021-09-11；本种 6 个亚种为分子研究划分，外形难以区分，故只提供种级照片
+加勒比僧海豹（复原） | 版权归原作者所有 |  | 复原图（加勒比僧海豹 Neomonachus tropicalis，僧海豹属），作者不详
+南美细齿巨熊（复原） | 版权归原作者所有 |  | 复原图（南美细齿巨熊 Arctotherium angustidens），图内含物种名标注
+短面熊（复原） | 版权归原作者所有 |  | 复原图（短面熊 Arctodus simus），手绘复原
+郊熊（复原） | 版权归原作者所有 |  | 复原图（郊熊 Agriotherium africanum），上为骨骼、下为皮毛复原；图内含中文标注
+小种大熊猫 | Skye McDavid（Wikimedia: P2N2222A） | CC-BY-SA 4.0 | 化石标本照（小种大熊猫头骨），标本 IVPP V14564（广西金音洞），巴黎国家自然历史博物馆展出
+南美细齿巨熊 | Rique（Wikimedia Commons） | CC0 1.0 | 骨架装架照（非活体，博物馆拼接展架），阿根廷自然科学博物馆 MACN「Bernardino Rivadavia」展出
+威尔逊原黄昏犬 | George A. Lyras | CC-BY 4.0 | 头骨标本照（非活体；石膏翻模 AMNH 127172，翻自正模 TMM 40504-126），背视/左视/后视三视图；Scripta Geologica 139 (2009) Fig. 9，Naturalis 仓储
+假猫形中新剑齿虎（复原） | 版权归原作者所有 |  | 复原图（假猫形中新剑齿虎 Miomachairodus pseudaeluroides），已裁去原图底部站点栏，分辨率偏低
+巨型近剑齿虎（复原） | Roman Uchytel（uchytel.com） |  | 复原图（巨型近剑齿虎 Amphimachairodus giganteus），版权归原作者所有；原图带作者水印，分辨率偏低
+巴洛恐猫（复原） | Mauricio Antón |  | 复原图（巴洛恐猫 Dinofelis barlowi），版权归原作者所有；已裁去原图作者水印
+巴洛恐猫 | 版权归原作者所有 |  | 化石标本照（巴洛恐猫头骨），正视图
+霍氏异剑齿虎（复原） | Roman Uchytel（uchytel.com） |  | 复原图（霍氏异剑齿虎 Xenosmilus hodsonae），版权归原作者所有；已裁去原图底部站点栏，原图带作者水印
+怀特巨颏虎 | Herries 等（PeerJ 4:e1941, 2016, Fig. 3） | CC-BY 4.0 | 骨骼标本照（非活体；B：DN 976 左上第四前臼齿；C：DN 3254 左下颌骨体，含实物照与表面扫描），南非 Drimolen 主采石场，藏 Ditsong 国家自然历史博物馆；原图 A 面板为他属犬齿，已裁去
+巨鬣狗（复原） | 版权归原作者所有 |  | 复原图（巨鬣狗 Pachycrocuta brevirostris），食腐场景复原
+巨鬣狗 | 版权归原作者所有 |  | 头骨标本照（巨鬣狗，侧视），非活体
+巨型马岛獴（复原） | Daniel Burch Caballé（科学顾问 Alistair Ian Spearing Ortiz） |  | 复原图（巨型马岛獴 Cryptoprocta spelea），纸面手绘扫描，基于现有资料的理想化复原；版权归原作者所有（Commons 文件页许可未及核实）；已裁去原图水印
+豹鬣狗 | Antón, Turner, Salesa & Morales | CC-BY 4.0 | 骨骼标本照（非活体）：主图为右视与左视，副图为背视与腹视，均带 5 cm 比例尺；Estudios Geológicos 62 (2006): 375–388，Fig. 3–5
+上犬属 | Mauricio Antón |  | 属图（上犬属 Epicyon）：大个体为上犬 E. haydeni，小个体为凶上犬 E. saevus；版权归原作者所有；已裁去原图注与网站水印
+亚洲象 | leg9（iNaturalist） | CC-BY-NC | 种级照片（Elephas maximus），印度卡纳塔克邦；拍摄面积较大
+非洲草原象 | daver（iNaturalist） | CC-BY-NC | 种级照片（Loxodonta africana），加纳 West Gonja
+非洲森林象 | pfaucher（iNaturalist） | CC-BY-NC | 种级照片（Loxodonta cyclotis），Sangha-Mbaéré, CF
+真猛犸象 | marcnqh78（iNaturalist） | CC-BY-NC | 化石骨架装架照（Mammuthus primigenius），博物馆展品；iNat 观察 386369895
+南方猛犸象 | Isaak Eijkelboom（NMR） | CC-BY 4.0 | 化石牙齿标本照（Mammuthus meridionalis），荷兰鹿特丹自然史博物馆；GBIF 出现记录
+哥伦比亚猛犸象 | Arturo Velasco（iNaturalist） | CC-BY-NC | 化石骨架装架照（Mammuthus columbi），博物馆展品；iNat 观察 19575695
+安氏嵌齿象 | William Keyser（USNM） | CC0 | 化石标本照（Gomphotherium angustidens），美国国家自然历史博物馆藏
+巨型恐象 | Division of Vertebrate Paleontology, Yale Peabody Museum（YPM） | CC0 | 化石牙齿标本照（Deinotherium giganteum）
+指名亚洲象 | Aleksey Levashkin（iNaturalist） | CC-BY-NC | 亚种照片（Elephas maximus maximus）；iNat 观察 144499104
+印度象 | leg9（iNaturalist） | CC-BY-NC | 亚种照片（Elephas maximus indicus）；iNat 观察 171099641
+苏门答腊象 | Sebastian Litchfield（iNaturalist） | CC-BY-NC | 亚种照片（Elephas maximus sumatranus）；iNat 观察 10062064
+婆罗洲象 | ayuwat（iNaturalist） | CC-BY-NC | 亚种照片（Elephas maximus borneensis）；iNat 观察 388359241
+谷氏铲齿象（复原） | Tim Bertelink（Wikimedia Commons） | CC-BY-SA 4.0 | 复原图（Platybelodon grangeri 生态复原），博物馆内景；Wikimedia Commons
+谷氏铲齿象 | Momotarou2012（Wikimedia Commons） | CC-BY-SA 3.0 | 头骨标本照（以文件页标注为准），副图；Wikimedia Commons
+师氏剑齿象 | 幽灵巴尼（Wikimedia Commons） | CC-BY-SA 3.0 | 化石骨架照（Stegodon zdanskyi），1973 年甘肃合水板桥乡出土的「黄河象」标本，甘肃合水板桥乡出土，甘肃省博物馆藏；Wikimedia Commons 文件页 File:Stegodon_hunghoensis.JPG
+英国斗牛犬 | TheDogAPI/TheCatAPI |  | https://cdn2.thedogapi.com/images/HJGzbx9Nm_1280.jpg
+拳师犬 | TheDogAPI/TheCatAPI |  | https://cdn2.thedogapi.com/images/ry1kWe5VQ_1280.jpg
+大丹犬 | TheDogAPI/TheCatAPI |  | https://cdn4.thedogapi.com/optimized/MmjpsRG5IG.jpg
+圣伯纳犬 | TheDogAPI/TheCatAPI |  | https://cdn2.thedogapi.com/images/DbcfkQrav.jpg
+纽芬兰犬 | TheDogAPI/TheCatAPI |  | https://cdn2.thedogapi.com/images/Sk4DXl54m_1280.jpg
+秋田犬 | TheDogAPI/TheCatAPI |  | https://cdn2.thedogapi.com/images/iNX25KsSX.jpg
+苏格兰牧羊犬 | TheDogAPI/TheCatAPI |  | https://cdn4.thedogapi.com/optimized/WSxoPB2xcZ.jpg
+喜乐蒂牧羊犬 | TheDogAPI/TheCatAPI |  | https://cdn4.thedogapi.com/optimized/sed3BFUfdo.jpg
+古代英国牧羊犬 | TheDogAPI/TheCatAPI |  | https://cdn2.thedogapi.com/images/HkZ57lq4m_1280.jpg
+比利时马林诺斯犬 | TheDogAPI/TheCatAPI |  | https://cdn2.thedogapi.com/images/r1f_ll5VX_1280.jpg
+德国短毛指示犬 | TheDogAPI/TheCatAPI |  | https://cdn2.thedogapi.com/images/SJqBMg5Nm_1280.jpg
+英国史宾格犬 | TheDogAPI/TheCatAPI |  | https://cdn2.thedogapi.com/images/Hk0Jfe5VQ_1280.jpg
+可卡犬 | TheDogAPI/TheCatAPI |  | https://cdn2.thedogapi.com/images/1lFmrzECl.jpg
+比格犬 | TheDogAPI/TheCatAPI |  | https://cdn2.thedogapi.com/images/Syd4xxqEm_1280.jpg
+腊肠犬 | TheDogAPI/TheCatAPI |  | https://cdn4.thedogapi.com/optimized/HhcmXDVqR2.jpg
+灵缇 | TheDogAPI/TheCatAPI |  | https://cdn4.thedogapi.com/optimized/fVVxWR2qse.jpg
+大麦町犬 | TheDogAPI/TheCatAPI |  | https://cdn2.thedogapi.com/images/SkJ3blcN7_1280.jpg
+西高地白梗 | TheDogAPI/TheCatAPI |  | https://cdn2.thedogapi.com/images/Bkdx2g5Em_1280.jpg
+杰克罗素梗 | TheDogAPI/TheCatAPI |  | https://cdn4.thedogapi.com/optimized/UFUnXSmUbE.jpg
+牛头梗 | TheDogAPI/TheCatAPI |  | https://cdn2.thedogapi.com/images/MgMspgiei.jpg
+斯塔福郡斗牛梗 | TheDogAPI/TheCatAPI |  | https://cdn2.thedogapi.com/images/H1zSie9V7_1280.jpg
+比利时特弗伦犬 | TheDogAPI/TheCatAPI |  | https://cdn2.thedogapi.com/images/B1KdxlcNX_1280.jpg
+苏格兰梗 | TheDogAPI/TheCatAPI |  | https://cdn2.thedogapi.com/images/Bklnce5NX_1280.jpg
+藏獒 | TheDogAPI/TheCatAPI |  | https://cdn2.thedogapi.com/images/SkM9sec47_1280.jpg
+松狮犬 | TheDogAPI/TheCatAPI |  | https://cdn4.thedogapi.com/optimized/XSu9Ht84DA.jpg
+西施犬 | TheDogAPI/TheCatAPI |  | https://cdn4.thedogapi.com/optimized/FpTUahuFwc.jpg
+北京犬 | TheDogAPI/TheCatAPI |  | https://cdn4.thedogapi.com/optimized/QpW51pxyRk.jpg
+拉萨犬 | TheDogAPI/TheCatAPI |  | https://cdn2.thedogapi.com/images/SJp7Qe5EX_1280.jpg
+沙皮犬 | TheDogAPI/TheCatAPI |  | https://cdn4.thedogapi.com/optimized/Rrs2lVEQHq.jpg
+中国冠毛犬 | TheDogAPI/TheCatAPI |  | https://cdn4.thedogapi.com/optimized/EmZBU7gxxa.jpg
+阿富汗猎犬 | TheDogAPI/TheCatAPI |  | https://cdn2.thedogapi.com/images/zqTumVT7e.jpg
+萨路基猎犬 | TheDogAPI/TheCatAPI |  | https://cdn2.thedogapi.com/images/VdUHW9aaz.jpg
+巴辛吉犬 | TheDogAPI/TheCatAPI |  | https://cdn2.thedogapi.com/images/H1dGlxqNQ_1280.jpg
+罗得西亚脊背犬 | TheDogAPI/TheCatAPI |  | https://cdn4.thedogapi.com/optimized/Q3DE5jQ8fR.jpg
+英国长毛猫 | TheDogAPI/TheCatAPI |  | https://cdn2.thecatapi.com/images/re7uO34hz.jpg
+美国卷耳猫 | TheDogAPI/TheCatAPI |  | https://cdn2.thecatapi.com/images/ZZmFRKWZZ.jpg
+东方短毛猫 | TheDogAPI/TheCatAPI |  | https://cdn2.thecatapi.com/images/O7FnoegHR.jpg
+土耳其梵猫 | TheDogAPI/TheCatAPI |  | https://cdn2.thecatapi.com/images/dLrzJVXo1.jpg
+喜马拉雅猫 | TheDogAPI/TheCatAPI |  | https://cdn2.thecatapi.com/images/KBjPMWOsK.jpg
+雪鞋猫 | TheDogAPI/TheCatAPI |  | https://cdn2.thecatapi.com/images/013-iJFrO.jpg
+曼基康猫 | TheDogAPI/TheCatAPI |  | https://cdn2.thecatapi.com/images/hxlto6Z4I.jpg
+柯尼斯卷毛猫 | TheDogAPI/TheCatAPI |  | https://cdn2.thecatapi.com/images/DmP9GCClC.jpg
+赛尔凯克卷毛猫 | TheDogAPI/TheCatAPI |  | https://cdn2.thecatapi.com/images/enV_ZqSpp.jpg
+奥西猫 | TheDogAPI/TheCatAPI |  | https://cdn2.thecatapi.com/images/Z5Wd0A-r_.jpg
+新加坡猫 | TheDogAPI/TheCatAPI |  | https://cdn2.thecatapi.com/images/GOvziuOyw.jpg
+沙特尔猫 | TheDogAPI/TheCatAPI |  | https://cdn2.thecatapi.com/images/3-DZDkDGa.jpg
+美国硬毛猫 | TheDogAPI/TheCatAPI |  | https://cdn2.thecatapi.com/images/bTo6m3PVg.jpg
+波米拉猫 | TheDogAPI/TheCatAPI |  | https://cdn2.thecatapi.com/images/J4Jv10E7O.jpg
+曼岛猫 | TheDogAPI/TheCatAPI |  | https://cdn2.thecatapi.com/images/i9HsL15nJ.jpg
+萨凡纳猫 | TheDogAPI/TheCatAPI |  | https://cdn2.thecatapi.com/images/Od-McTDZU.jpg
+东奇尼猫 | TheDogAPI/TheCatAPI |  | https://cdn2.thecatapi.com/images/pB_IDnwMf.jpg
+缅甸猫 | TheDogAPI/TheCatAPI |  | https://cdn2.thecatapi.com/images/92D9NZLs0.jpg
+哈瓦那棕猫 | TheDogAPI/TheCatAPI |  | https://cdn2.thecatapi.com/images/gQggWSR5I.jpg
+伯恩山犬 | TheDogAPI/TheCatAPI |  | https://cdn2.thedogapi.com/images/S1fFlx5Em_1280.jpg
+大白熊犬 | TheDogAPI/TheCatAPI |  | https://cdn2.thedogapi.com/images/B12uzg9V7_1280.png
+巴吉度猎犬 | TheDogAPI/TheCatAPI |  | https://cdn2.thedogapi.com/images/Sy57xx9EX_1280.jpg
+惠比特犬 | TheDogAPI/TheCatAPI |  | https://cdn2.thedogapi.com/images/Hyv-ne94m_1280.jpg
+雪纳瑞犬 | TheDogAPI/TheCatAPI |  | https://cdn4.thedogapi.com/optimized/28pSRwqLJd.jpg
+澳洲牧羊犬 | TheDogAPI/TheCatAPI |  | https://cdn2.thedogapi.com/images/B1-llgq4m_1280.jpg
+塞伦盖蒂猫 | Shandris | PD | Wikimedia Commons（Serengeti cat）
+西部白眉长臂猿 | (c) goutam_som73, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/1980729
+东部白眉长臂猿 | (c) Thet Zaw Naing, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/223929692
+天行长臂猿 | (c) Lee E. Harding, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/10033083
+西部灰长臂猿 | (c) jgrogers, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/236950280
+黑手长臂猿 | (c) Irfan Nurarifin, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/77791572
+白须长臂猿 | (c) David Gil, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/38278774
+东部灰长臂猿 | (c) mmike78, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/382176099
+侏儒长臂猿 | (c) mark_spence, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/70198443
+白掌长臂猿 | (c) ubnabubba, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/463435308
+银长臂猿 | (c) Bintang Akbar Nur Aqdani Azis, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/719199128
+灰长臂猿 | (c) Seno Nur Rohman, some rights reserved (CC BY-SA) | CC-BY-SA | https://www.inaturalist.org/photos/323167133
+戴帽长臂猿 | (c) Vincent Romera, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/250057000
+北黄颊长臂猿 | (c) billyschofield, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/434252398
+西黑冠长臂猿 | (c) 刘光裕 Liu Guangyu, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/327844923
+黄颊长臂猿 | (c) ayuwat, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/228258848
+海南长臂猿 | (c) observe-syz, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/513126246
+北白颊长臂猿 | (c) huixin ye, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/630943402
+东黑冠长臂猿 | (c) arikkershenbaum, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/204803738
+南白颊长臂猿 | (c) Next Continent: Wildlife, Photography and Natural History Tours, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/582058676
+合趾猿 | (c) Nick Volpe, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/378841000
+白额美狐猴 | (c) Simon Nicholas, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/445361406
+灰头美狐猴 | (c) Knut Jäger, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/449706992
+红领美狐猴 | (c) Nigel Voaden, some rights reserved (CC BY) | CC-BY | https://www.inaturalist.org/photos/3707081
+冠美狐猴 | (c) Simon Willison, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/47215634
+蓝眼黑狐猴 | (c) mschneider, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/310605497
+褐美狐猴 | (c) m107791, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/559231281
+黑美狐猴 | (c) globalherping, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/401598754
+獴美狐猴 | (c) Manuel Ruedi, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/86620141
+红腹美狐猴 | (c) Matteo Bellucci, some rights reserved (CC BY) | CC-BY | https://www.inaturalist.org/photos/475500292
+红额美狐猴 | (c) Stephane Philizot, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/82299862
+红棕美狐猴 | (c) CORDENOS Thierry, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/131973287
+桑氏美狐猴 | (c) Thomas Fuhrmann, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/108826242
+阿劳特拉湖竹狐猴 | (c) Frank-Roland Fließ, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/76925316
+金竹狐猴 | (c) Carlos Sanchez, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/29127649
+灰竹狐猴 | (c) antoine_baglan, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/434376205
+南部小竹狐猴 | (c) Pierre Malan, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/601475064
+西部小竹狐猴 | no rights reserved | CC0 | https://www.inaturalist.org/photos/105196554
+环尾狐猴 | (c) George Williams, some rights reserved (CC BY) | CC-BY | https://www.inaturalist.org/photos/99684889
+大竹狐猴 | (c) Marvin Biedermann, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/687768870
+红领狐猴 | (c) Daniel Branch, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/334568908
+黑白领狐猴 | (c) John Sullivan, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/283611510
+阿氏金熊猴 | (c) Parc de la Lékédi, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/421897499
+卡拉巴尔金熊猴 | (c) Charles Anyebe, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/471555224
+灰懒猴 | (c) John Sullivan, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/51360100
+红懒猴 | (c) Edward, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/522823220
+邦加岛蜂猴 | (c) ririewww, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/585182456
+孟加拉蜂猴 | (c) Rejoice Gassah, some rights reserved (CC BY) | CC-BY | https://www.inaturalist.org/photos/53263540
+婆罗洲蜂猴 | (c) Renhart Jemi, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/569713911
+巽他蜂猴 | (c) gorp_spy, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/446326874
+苏门答腊蜂猴 | (c) Lucía HS, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/625352416
+爪哇蜂猴 | (c) khairydzakwan, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/110667176
+卡扬蜂猴 | (c) Jeremy Loh, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/457826413
+菲律宾蜂猴 | (c) KURT NEILVY VILLARIAS, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/728051576
+爱德华树熊猴 | (c) Bart Wursten, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/84151703
+东非树熊猴 | (c) Fernando Useros López, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/378983452
+树熊猴 | (c) guiabbad, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/610123719
+间蜂猴 | (c) Thomas Calame, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/134428
+倭蜂猴 | (c) Next Continent: Wildlife, Photography and Natural History Tours, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/568797599
+菲律宾眼镜猴 | (c) hdmiller, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/51885186
+西部眼镜猴 | (c) Yoav Daniel Bar-Ness, some rights reserved (CC BY) | CC-BY | https://www.inaturalist.org/photos/162385157
+戴安娜眼镜猴 | (c) fachrynurmallojr, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/391825633
+望加锡眼镜猴 | (c) Royle Safaris, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/342203728
+拉里昂河眼镜猴 | (c) MUH IDRIS, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/508592582
+尼米茨眼镜猴 | (c) Tom Kirschey, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/102263346
+佩伦岛眼镜猴 | no rights reserved | CC0 | https://www.inaturalist.org/photos/416818104
+侏儒眼镜猴 | (c) Royle Safaris, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/701567115
+桑义赫岛眼镜猴 | (c) pgkaestner, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/145583553
+古尔斯基眼镜猴 | (c) mohamadnaliko, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/185348362
+贾特纳眼镜猴 | (c) ergc, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/52002417
+眼镜猴 | (c) Monkey93, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/443543074
+锡奥岛眼镜猴 | (c) Ganjar Cahyo Aprianto, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/509097626
+克利斯毛狐猴 | (c) Barry Stewart, some rights reserved (CC BY) | CC-BY | https://www.inaturalist.org/photos/658762392
+东部毛狐猴 | (c) gauvain_saucy, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/471452859
+南方毛狐猴 | (c) Jenny Donald, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/4734118
+摩尔毛狐猴 | (c) Ehren, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/610212513
+西部毛狐猴 | (c) lappuggla, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/241991629
+佩里耶拉毛狐猴 | (c) CORDENOS Thierry, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/99217673
+拉马南措阿瓦纳毛狐猴 | (c) narindra, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/28104301
+大狐猴 | no rights reserved | CC0 | https://www.inaturalist.org/photos/8944918
+丝绒冕狐猴 | (c) Sunny Fleming, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/2226075
+科克雷尔冕狐猴 | (c) arealtomato, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/9784582
+冠冕狐猴 | (c) CORDENOS Thierry, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/344502301
+德肯冕狐猴 | (c) Donald Davesne, some rights reserved (CC BY) | CC-BY | https://www.inaturalist.org/photos/171761037
+冕狐猴 | (c) Stefaneakame, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/361720938
+爱德华冕狐猴 | (c) Larry H Moore, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/63363528
+佩里耶冕狐猴 | (c) globalherping, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/395706249
+塔特索尔冕狐猴 | (c) pfaucher, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/322960267
+维氏冕狐猴 | (c) 昆虫学liuye, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/457594704
+玻利维亚红吼猴 | (c) desertnaturalist, some rights reserved (CC BY) | CC-BY | https://www.inaturalist.org/photos/240134147
+哥伦比亚红吼猴 | (c) pfaucher, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/44455001
+南部侏儒狨 | (c) alonsolopezph, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/326067318
+黑头夜猴 | (c) Paulo Henrique Bonavigo, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/237709837
+马拉尼昂红手吼猴 | (c) saul_olpado, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/564401436
+银狨 | (c) lucasae1, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/32308595
+杂色蜘蛛猴 | (c) Diego Rodríguez, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/606255077
+维德狨 | (c) Bruno Luka de Souza Bambirra Silveira, some rights reserved (CC BY) | CC-BY | https://www.inaturalist.org/photos/418078382
+杂色裸脸狨 | (c) Robison Araújo Silva, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/395556928
+朗东狨 | (c) Kenny Uéslei, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/365054072
+金头狮狨 | (c) iagox212, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/357600399
+马尔卡狨 | (c) Royle Safaris, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/341276853
+普通绒毛猴 | (c) wilmotsenaratne, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/617963142
+斯内特拉格狨 | (c) John Sterling, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/634538410
+莱森鞍背狨 | (c) Ted Floyd, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/232747702
+圣塔伦狨 | (c) brendson, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/527621341
+斑点脸狨 | (c) Santi MD, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/490188806
+施奈德狨 | (c) mateusrauber, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/499028946
+施鞍背狨 | no rights reserved | CC0 | https://www.inaturalist.org/photos/503557351
+马丁裸脸狨 | (c) rvasudevan, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/297523547
+伊利格鞍背狨 | (c) Sam R, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/404869192
+红披风鞍背狨 | (c) Frank Dietze, some rights reserved (CC BY) | CC-BY | https://www.inaturalist.org/photos/64534081
+杰鞍背狨 | (c) Steven van Apeldoorn, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/479970762
+白额卷尾猴 | (c) Alvaro Juan Aguilar Kirigin, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/371868571
+米达斯狨 | (c) Daniel PINELLI, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/403731346
+安第斯鞍背狨 | (c) Allen Chartier, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/25530852
+红帽髭狨 | no rights reserved | CC0 | https://www.inaturalist.org/photos/205524045
+金卷尾猴 | (c) brunojp77, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/589076286
+冠卷尾猴 | (c) quiltedquetzal, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/243842633
+黄胸卷尾猴 | (c) zebedeugalinha, some rights reserved (CC BY) | CC-BY | https://www.inaturalist.org/photos/650411126
+金披风鞍背狨 | (c) Esteban Poveda, some rights reserved (CC BY) | CC-BY | https://www.inaturalist.org/photos/172069962
+棉冠狨 | (c) Laura C. Correa Blain, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/8286456
+粗壮卷尾猴 | (c) Gise, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/611887343
+白脸卷尾猴 | (c) almajior, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/66663826
+金背松鼠猴 | (c) NattyOne, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/242146718
+黑头松鼠猴 | (c) pfaucher, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/12571649
+黑角卷尾猴 | (c) liam1294, some rights reserved (CC BY) | CC-BY | https://www.inaturalist.org/photos/515122838
+泣卷尾猴 | (c) Artem Taranenko, some rights reserved (CC BY) | CC-BY | https://www.inaturalist.org/photos/408664322
+中部美洲松鼠猴 | (c) Michelle Monge-Velazquez, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/105594960
+普鲁斯猴 | (c) Lennart Hudel, some rights reserved (CC BY) | CC-BY | https://www.inaturalist.org/photos/26929557
+柯林斯松鼠猴 | (c) flavioubaid, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/174691181
+洛斯特猴 | (c) Royle Safaris, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/619269979
+艾伦沼泽猴 | (c) Dérozier Violette, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/18003711
+登特猴 | (c) Royle Safaris, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/296688410
+坎贝尔猴 | no rights reserved | CC0 | https://www.inaturalist.org/photos/111186
+红尾猴 | (c) Fermont Photography, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/614697937
+太阳尾猴 | (c) Xavier Rufray, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/110426215
+厄瓜多尔松鼠猴 | (c) Bosquimano, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/70366521
+长尾猴属莱苏拉 | (c) Daniel Alempijevic, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/723557497
+鸮脸猴 | (c) kizkizito, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/628825734
+髭猴 | (c) Gregoire Dubois, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/14432883
+戴安娜猴 | (c) markusgmeiner, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/437026293
+红腹猴 | (c) ONG OeBenin, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/300441069
+红耳猴 | (c) Araks Ohanyan, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/140294584
+冠猴 | (c) smithrngr, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/466377791
+蓝猴 | (c) Luis Querido, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/10922516
+斯克莱特猴 | (c) Edem Archibong Eniang, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/340191833
+油鼻猴 | (c) Gregoire Dubois, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/14432880
+莫娜猴 | (c) Adedotun Ajibade, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/55629785
+罗洛威猴 | (c) saraalien1, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/595490519
+斑鼻猴 | (c) gjpinat, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/492447479
+德布拉扎猴 | (c) Matt Muir, some rights reserved (CC BY) | CC-BY | https://www.inaturalist.org/photos/28635341
+绿猴 | (c) Александра Ивушкина, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/612162985
+沃尔夫猴 | (c) koenbetjes, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/248327071
+马尔布鲁克猴 | (c) Niall Perrins, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/605608328
+洛氏猴 | (c) thewildgtrv, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/394394653
+南部赤猴 | (c) Ivan, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/326231211
+巴莱山猴 | (c) Niall Perrins, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/166110068
+德律阿得猴 | (c) Daniel Alempijevic, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/154376948
+南部小长尾猴 | (c) davduf, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/424117840
+坦塔罗斯猴 | (c) Jonny Campbell, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/9563333
+北部小长尾猴 | (c) Royle Safaris, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/655914930
+蓝尼罗赤猴 | (c) Mohamed Salah, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/574337464
+敏捷白眉猴 | (c) thierry_aebischer_chinko, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/340547547
+长尾绿猴 | (c) Alex Rebelo, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/11766955
+金腹白眉猴 | (c) koenbetjes, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/248326987
+绿猴 | (c) Tim Guida, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/13831715
+白颈白眉猴 | (c) olgur, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/30585419
+普通赤猴 | (c) ONG OeBenin, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/8138506
+乌白眉猴 | (c) hugoatross, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/504505129
+桑杰河白眉猴 | (c) Stefaneakame, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/168389935
+塔纳河白眉猴 | (c) Zarek Cockar, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/252647189
+锈色披风白眉猴 | (c) Chris Quirin, some rights reserved (CC BY) | CC-BY | https://www.inaturalist.org/photos/262051127
+灰颊白眉猴 | (c) Gregoire Dubois, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/14432875
+黑冠白眉猴 | (c) David Fasbender, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/260266373
+红帽白眉猴 | (c) Keith Minton, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/139315239
+阿萨姆猕猴 | (c) Jay Pruett, some rights reserved (CC BY) | CC-BY | https://www.inaturalist.org/photos/305213771
+约翰斯顿白眉猴 | (c) Rino, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/558078913
+布顿猕猴 | (c) ꦥꦤ꧀ꦗꦶꦒꦸꦱ꧀ꦠꦶꦄꦏ꧀ꦧꦂ, some rights reserved (CC BY) | CC-BY | https://www.inaturalist.org/photos/81155645
+短尾尾猕猴 | (c) Hector Manuel Zazueta Islas, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/23901112
+白颊猕猴 | (c) 奇拉, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/607382469
+长尾猕猴 | (c) Albert Kang, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/96186166
+赫克猕猴 | (c) Mohammad Iqbal, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/583162752
+乌干达冠白眉猴 | (c) Thijs Valkenburg, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/254869937
+北部猪尾猕猴 | (c) J. Maughn, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/1484860
+阿鲁纳恰尔猕猴 | (c) Kripaljyoti Mazumdar, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/98489757
+摩尔猕猴 | (c) Erland Refling Nielsen, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/32302503
+冠猕猴 | (c) Royle Safaris, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/342203744
+日本猕猴 | (c) milesnojiri, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/86340852
+帕盖猕猴 | (c) andie_ang, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/355431142
+台湾猕猴 | (c) Jurga Motiejūnaitė, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/354793564
+塞拉猕猴 | (c) Alex Schouten, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/639047015
+哥伦打洛猕猴 | no rights reserved | CC0 | https://www.inaturalist.org/photos/471290223
+赭色猕猴 | (c) Hamas Fathani, some rights reserved (CC BY-SA) | CC-BY-SA | https://www.inaturalist.org/photos/435017508
+恒河猕猴 | (c) Peter Burka, some rights reserved (CC BY-SA) | CC-BY-SA | https://www.inaturalist.org/photos/593773322
+狮尾猕猴 | (c) Rich Kostecke, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/99731737
+托克猕猴 | (c) Kristof Zyskowski, some rights reserved (CC BY) | CC-BY | https://www.inaturalist.org/photos/175318890
+南部猪尾猕猴 | (c) Chen Zhiyang, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/328116223
+帽猕猴 | (c) Subhadra Devi, some rights reserved (CC BY) | CC-BY | https://www.inaturalist.org/photos/47515304
+藏猕猴 | (c) Cathy Pasterczyk, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/147442805
+通基猕猴 | (c) My World of Bird Photography, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/714591814
+黄狒狒 | (c) Edgar Castañeda, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/408474082
+巴巴里猕猴 | no rights reserved | CC0 | https://www.inaturalist.org/photos/12609944
+金达狒狒 | (c) Zilpa Miranda, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/472744645
+鬼狒 | (c) Chris Quirin, some rights reserved (CC BY) | CC-BY | https://www.inaturalist.org/photos/56247487
+基彭吉猴 | (c) Romain Bocquier, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/585287544
+几内亚狒狒 | (c) CORDENOS Thierry, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/383937630
+阿拉伯狒狒 | (c) Chris G Earley, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/417067438
+东黑白疣猴 | (c) seanbrogan, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/573946956
+南非狒狒 | (c) Joey Santore, some rights reserved (CC BY) | CC-BY | https://www.inaturalist.org/photos/158658557
+白腿疣猴 | (c) Guenther Eichhorn, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/94214213
+橄榄狒狒 | (c) Marianne, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/160082621
+黑疣猴 | (c) Curtis Hart, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/338608434
+尼日尔三角洲红疣猴 | (c) Edem Archibong Eniang, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/334321232
+王疣猴 | (c) markusgmeiner, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/442940329
+安哥拉疣猴 | (c) Ad Konings, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/102243625
+布维耶红疣猴 | (c) Jaap van der Waarde, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/363742599
+上几内亚红疣猴 | (c) Maksymilian Wojtkiewicz, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/613405711
+山魈 | (c) pgtz, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/124003088
+洛马米红疣猴 | (c) henrisilegowa, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/171460984
+桑给巴尔红疣猴 | (c) Martin Grimm, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/2583126
+狮尾狒属狮尾狒 | (c) gillbsydney, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/79958136
+乌宗格瓦红疣猴 | (c) Carlo, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/259375206
+乌斯塔莱红疣猴 | (c) rjq, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/284667852
+彭南特红疣猴 | (c) Araks Ohanyan, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/140384330
+塞姆利基红疣猴 | (c) mark_spence, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/436114093
+黑白叶猴 | (c) sichaoma, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/353859402
+楚阿帕红疣猴 | (c) Gabriel Jamie, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/312949184
+灰红疣猴 | (c) sitszasadam, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/184031183
+米勒叶猴 | (c) mark_spence, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/436111666
+塔纳河红疣猴 | (c) Zarek Cockar, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/252649200
+橄榄疣猴 | (c) Nik Borrow, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/64336715
+霍斯叶猴 | (c) mark_spence, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/70194114
+十字纹叶猴 | (c) eng_kai_2, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/556302802
+白额叶猴 | (c) Alas Exploration, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/494951991
+纳土纳叶猴 | (c) mark_spence, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/163277260
+明打威叶猴 | (c) kleha65, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/602042462
+长鼻猴 | (c) danolsen, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/18731191
+爪哇灰叶猴 | (c) Bintang Akbar Nur Aqdani Azis, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/719309443
+黑冠苏门答腊叶猴 | (c) Wild Sumatra, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/308715536
+浅色腿叶猴 | (c) damiangan, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/766188489
+僧帽叶猴 | (c) Matt Muir, some rights reserved (CC BY) | CC-BY | https://www.inaturalist.org/photos/7458302
+东苏门答腊带纹叶猴 | (c) R. BAYU, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/552965094
+罗宾逊带纹叶猴 | (c) luluchouette, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/109515390
+莱佛士带纹叶猴 | (c) andie_ang, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/355427519
+栗色叶猴 | (c) James Telford, some rights reserved (CC BY) | CC-BY | https://www.inaturalist.org/photos/58336941
+沙巴灰叶猴 | (c) Royle Safaris, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/341277370
+灰腿白臀叶猴 | (c) pfaucher, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/113708530
+东京仰鼻猴 | (c) mark_spence, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/70494550
+托马斯叶猴 | (c) johnberlin, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/318425627
+贵州仰鼻猴 | (c) y4ngwe1, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/555896209
+黑苏门答腊叶猴 | (c) mglines, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/472041554
+西比路叶猴 | (c) Fatimah, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/21994998
+昌巴圣叶猴 | (c) Александра Ивушкина, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/426686269
+斯特赖克仰鼻猴 | (c) yinghuang, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/106874559
+黑腿白臀叶猴 | (c) jackmaxteddy, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/664930292
+云南仰鼻猴 | (c) Bennett Gardner, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/13041081
+特莱圣叶猴 | (c) George Lin, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/405434604
+尼尔吉里叶猴 | (c) Nithin Divakar, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/213541376
+马拉巴尔圣叶猴 | (c) Paul Antony Mangaly, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/701526133
+红腿白臀叶猴 | (c) Michael Barth, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/30093546
+孟加拉圣叶猴 | (c) JD Bharvad, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/595146960
+金仰鼻鼻猴 | (c) sunwenhao90, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/93542782
+尼泊尔圣叶猴 | (c) Wilbur Goh, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/238805916
+丹那沙林叶猴 | (c) Chanon Chirachitmichai, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/465712339
+簇毛灰叶猴 | (c) leekelai, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/543795899
+巽他银叶猴 | (c) evan_7, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/708158086
+东爪哇叶猴 | (c) ayuwat, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/560173946
+德拉库尔叶猴 | (c) Royle Safaris, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/345368411
+猪尾叶猴 | (c) mark_spence, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/70492150
+印度支那灰叶猴 | (c) paul_faz, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/293731786
+热尔曼叶猴 | (c) Sam Hambly, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/395781911
+哈廷赫叶猴 | (c) Next Continent: Wildlife, Photography and Natural History Tours, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/542172471
+紫脸叶猴 | (c) Pasindu Dilshan Abegunawaradhana, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/109215539
+西爪哇叶猴 | (c) Forest Botial-Jarvis, some rights reserved (CC BY) | CC-BY | https://www.inaturalist.org/photos/51967078
+金叶猴 | (c) neeldutta, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/524305901
+弗朗索瓦叶猴 | (c) Tony King, some rights reserved (CC BY) | CC-BY | https://www.inaturalist.org/photos/255112409
+掸邦叶猴 | (c) momo shou, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/520803860
+安南叶猴 | (c) Etienne Bonhomme, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/477651664
+吉婆叶猴 | (c) Royle Safaris, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/588382291
+白头叶猴 | no rights reserved | CC0 | https://www.inaturalist.org/photos/331644860
+暗色叶猴 | (c) K.L. Chew, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/479526198
+肖特里奇叶猴 | (c) atlasin, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/651711817
+帽叶猴 | (c) Hassan Al-Razi, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/255501229
+老挝叶猴 | (c) Pierre-Louis Stenger, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/273145339
+雪兰莪银叶猴 | (c) andraescholz, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/715759001
+波帕叶猴 | (c) little_taro, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/340669768
+普雷叶猴 | (c) Rejoice Gassah, some rights reserved (CC BY) | CC-BY | https://www.inaturalist.org/photos/542661926
+倭黑猩猩 | (c) seanbrogan, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/573907096
+苏门答腊猩猩 | (c) Guenther Eichhorn, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/91145146
+西部大猩猩 | (c) César María Aguilar Gómez, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/456738523
+东部大猩猩 | (c) Laura Keene, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/20487971
+科英布拉-菲略伶猴 | (c) Tito, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/497092533
+婆罗洲猩猩 | (c) miguelviegas, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/274958590
+金伶猴 | (c) Toca do Lobo, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/426481946
+阿基诺伶猴 | (c) Phil Benstead, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/512959737
+黑额伶猴 | (c) André Ribeiro Cardoso, some rights reserved (CC BY) | CC-BY | https://www.inaturalist.org/photos/664955176
+黑猩猩 | (c) Nik Borrow, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/13592027
+面罩伶猴 | (c) Gabrielly Benaducci Tolentino, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/54802768
+南巴伊亚伶猴 | (c) Martín Cervantes-López, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/245549030
+白领伶猴 | (c) juanrivasflorez, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/198202589
+黄手伶猴 | (c) pfaucher, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/11749601
+塔帕努利猩猩 | (c) mark_spence, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/248576482
+巴普蒂斯塔湖伶猴 | (c) Iván Lau, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/612506636
+白胸伶猴 | (c) David Martin, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/476625595
+梅德姆伶猴 | (c) Daniel Marín Zuluaga, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/364818148
+茹鲁阿河领伶猴 | (c) AXEL ANTOINE - FEILL S., some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/358280328
+卡克塔伶猴 | (c) Jacob Saucier, some rights reserved (CC BY) | CC-BY | https://www.inaturalist.org/photos/552278378
+伯恩哈德王子伶猴 | (c) Fabrício-Suruí, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/359639770
+白耳伶猴 | (c) Royle Safaris, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/311238798
+棕伶猴 | (c) Glauko Corrêa || Proaves Rondoni, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/477960538
+铜色伶猴 | (c) hirampereira, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/195784163
+灰伶猴 | (c) pfaucher, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/522464961
+贝尼河伶猴 | (c) jgrogers, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/468370058
+红冠伶猴 | (c) Jorge L. Peña, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/223437343
+格罗夫伶猴 | (c) Theodor, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/720995448
+圣马丁伶猴 | (c) Thibaud Aronson, some rights reserved (CC BY-SA) | CC-BY-SA | https://www.inaturalist.org/photos/244863412
+奥拉利亚伶猴 | (c) jgrogers, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/455738981
+霍夫曼伶猴 | (c) Gabriel Völker Lacerda, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/688411400
+浅色伶猴 | (c) My World of Bird Photography, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/254962721
+帕雷西斯伶猴 | (c) Paulo Henrique Bonavigo, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/353336878
+红腹伶猴 | (c) Vitor_Torga, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/319695187
+米尔顿伶猴 | (c) Fábio Olmos, some rights reserved (CC BY) | CC-BY | https://www.inaturalist.org/photos/73810927
+华丽伶猴 | (c) pfaucher, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/246610623
+卡纳马里白秃猴 | (c) Rafael M. Rabelo, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/266609459
+内布利纳秃猴 | (c) jean boubli, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/69586088
+白秃秃猴 | (c) Andre Zumak - Mamirauá, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/711127247
+栗腹伶猴 | (c) Fábio Olmos, some rights reserved (CC BY) | CC-BY | https://www.inaturalist.org/photos/73722931
+红秃秃猴 | (c) lorena1225, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/479374743
+乌鲁班巴棕伶猴 | (c) Nick Volpe, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/460303716
+托平伶猴 | (c) Nick Volpe, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/533893102
+维埃拉伶猴 | (c) KENNEDY BORGES, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/352020252
+金棕秃猴 | (c) Scott Buckel, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/286389048
+内格罗河须僧面猴 | (c) annaccc, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/238813257
+黑须僧面猴 | (c) Ricardo Ribeiro, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/63555194
+圭亚那须僧面猴 | (c) Norton Santos, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/60025281
+黄僧面猴 | (c) micah_riegner, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/731561907
+卡祖萨僧面猴 | (c) Rafael M. Rabelo, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/25635599
+乌卡亚利秃猴 | (c) Juan Walter lomas pacaya, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/305284073
+赤道僧面猴 | (c) Benoît Segerer, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/206416489
+乌塔·希克须僧面猴 | (c) Renato Moraes, some rights reserved (CC BY) | CC-BY | https://www.inaturalist.org/photos/288519426
+米勒僧面猴 | (c) Holger Beck, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/480944272
+红鼻须僧面猴 | (c) Fernando Rodrigues | Biólogo., some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/589395259
+金脸僧面猴 | (c) Analía Benavidez, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/117268292
+毛僧面猴 | (c) Daniel Branch, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/548457564
+灰秃脸僧面猴 | (c) Cleverson Veronese, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/132011522
+白脸僧面猴 | (c) Paul Cools, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/40339423
+万佐利尼秃脸僧面猴 | (c) Kenny Uéslei, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/472501115
+伊莎贝尔僧面猴 | (c) Peter Hollinger, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/74983774
+纳波僧面猴 | (c) Karl Kroeker, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/476671607
+僧僧面猴 | (c) mhkershaw, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/336730542
+毛耳倭狐猴 | (c) Frank-Roland Fließ, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/76937930
+琥珀山倭狐猴 | (c) pfaucher, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/322341852
+胖尾倭狐猴 | (c) CORDENOS Thierry, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/64630209
+圭亚那松鼠猴 | (c) Joshua Sands, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/108837599
+格罗夫倭狐猴 | (c) asanoth, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/600713258
+安卡拉纳倭狐猴 | (c) bnchapple, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/595003880
+琥珀山鼠狐猴 | (c) pfaucher, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/322990279
+大倭狐猴 | (c) Stefaneakame, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/371797440
+托马斯倭狐猴 | (c) Alex Schouten, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/656746061
+贝尔特夫人鼠狐猴 | (c) Royle Safaris, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/341742430
+安贾赫利鼠狐猴 | (c) Mark, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/758728706
+西布里倭狐猴 | (c) Royle Safaris, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/334790921
+灰棕鼠狐猴 | (c) Nigel Voaden, some rights reserved (CC BY) | CC-BY | https://www.inaturalist.org/photos/3801287
+乔利鼠狐猴 | (c) Rob Foster, some rights reserved (CC BY) | CC-BY | https://www.inaturalist.org/photos/455696954
+灰鼠狐猴 | (c) leonid63, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/581597769
+古德曼鼠狐猴 | no rights reserved | CC0 | https://www.inaturalist.org/photos/2388038
+红棕鼠狐猴 | (c) Ari Rice, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/146486995
+金棕鼠狐猴 | (c) Carmelo López Abad, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/12496320
+彼得斯鼠狐猴 | (c) jdieps, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/436079682
+克罗斯利倭狐猴 | (c) niff82, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/646712229
+贝岛鼠狐猴 | (c) antoine_baglan, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/589962559
+安巴里杰比鼠狐猴 | (c) benwalton, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/4868459
+阿诺西鼠狐猴 | (c) Rob Foster, some rights reserved (CC BY) | CC-BY | https://www.inaturalist.org/photos/455727736
+塔瓦拉特拉鼠狐猴 | (c) Andrianiaina Angelo, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/696793274
+桑比拉诺叉尾鼠狐猴 | (c) anneepierce, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/761033642
+琥珀山叉尾鼠狐猴 | (c) pfaucher, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/322198286
+西蒙斯鼠狐猴 | (c) Piotr Lukasik, some rights reserved (CC BY) | CC-BY | https://www.inaturalist.org/photos/253854243
+北部针爪婴猴 | (c) Royle Safaris, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/333784133
+索马里小婴猴 | (c) Yvonne A. de Jong, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/413346861
+北部巨型鼠狐猴 | (c) Phil Boyle, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/24991897
+科克雷尔巨鼠狐猴 | (c) zozologiste, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/604748721
+南部针爪婴猴 | (c) markusgmeiner, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/521229755
+眼镜小婴猴 | (c) Royle Safaris, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/619271196
+浅色叉尾鼠狐猴 | (c) chiawentsai, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/111698639
+南部小婴猴 | (c) peterwebb, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/18551880
+杰米多夫倭婴猴 | (c) bureaubenjamin, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/288109521
+肯尼亚海岸倭婴猴 | (c) bnchapple, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/236252731
+莫桑比克倭婴猴 | (c) Alex Rebelo, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/365109329
+托马斯倭婴猴 | (c) Gwili Gibbon, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/200480855
+龙多倭婴猴 | (c) Johan Karlsson, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/289457
+粗尾大婴猴 | (c) smoghead, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/9857910
+加内特大婴猴 | (c) Jeff Davis, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/176570473
+加蓬松鼠婴猴 | (c) Gwili Gibbon, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/356316650
+比奥科松鼠婴猴 | (c) Curtis Hart, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/506634310
+灰鼬狐猴狐 | (c) bnchapple, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/595003762
+山倭婴猴 | (c) clyde_joelle, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/186482694
+琼比基博鼬狐猴 | (c) forosix, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/680872879
+安贾曼吉拉纳鼬狐猴 | (c) m107791, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/574028613
+安多哈赫拉鼬狐猴 | (c) Rob Foster, some rights reserved (CC BY) | CC-BY | https://www.inaturalist.org/photos/455727762
+安卡拉纳鼬狐猴狐 | (c) Carmelo López Abad, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/12490728
+马农博鼬狐猴 | (c) nirianjarandria, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/28105069
+小齿鼬狐猴 | (c) hfs, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/569830482
+北部小婴猴 | (c) Luke Smith, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/375238770
+米尔恩-爱德华兹鼬狐猴 | (c) benwalton, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/4694479
+坦桑尼亚海岸倭婴猴 | (c) Johan Karlsson, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/287363
+白足鼬狐猴 | (c) slorenz, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/239803743
+鼬鼬狐猴狐 | (c) Rob Foster, some rights reserved (CC BY) | CC-BY | https://www.inaturalist.org/photos/455468144
+佩特鼬狐猴 | (c) forosix, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/679458811
+萨哈马拉扎鼬狐猴 | (c) Cecil McKie, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/559855685
+达拉伊纳鼬狐猴 | (c) Andrianiaina Angelo, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/623482849
+贝马拉哈鼬狐猴 | no rights reserved | CC0 | https://www.inaturalist.org/photos/235035063
+萨哈法里鼬狐猴 | (c) Royle Safaris, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/311225735
+西尔鼬狐猴 | (c) Éric Mathieu, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/113963788
+马索阿拉鼬狐猴 | (c) Stefaneakame, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/371340851
+红尾鼬狐猴 | (c) Gert, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/431572941
+指猴 | (c) Ruperl, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/417529213
+贝岛鼬狐猴 | (c) Emile Tianarinony, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/626346514
+绿猴 | (c) Tim Guida, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/13831715
+青绿猴 | (c) Александра Ивушкина, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/612162985
+人 | (c) Chris Cook, some rights reserved (CC BY-NC) | CC-BY-NC | https://www.inaturalist.org/photos/77860

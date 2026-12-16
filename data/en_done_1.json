@@ -1,0 +1,462 @@
+[
+ {
+  "cn": "亚洲金猫（指名亚种）",
+  "en": "Asian Golden Cat (nominate subspecies)"
+ },
+ {
+  "cn": "苏门答腊金猫",
+  "en": "Sumatran Golden Cat"
+ },
+ {
+  "cn": "狞猫（指名亚种）",
+  "en": "Caracal (nominate subspecies)"
+ },
+ {
+  "cn": "亚洲狞猫",
+  "en": "Asian Caracal"
+ },
+ {
+  "cn": "西非狞猫",
+  "en": "West African Caracal"
+ },
+ {
+  "cn": "豹猫（指名亚种）",
+  "en": "Leopard Cat (nominate subspecies)"
+ },
+ {
+  "cn": "中华豹猫",
+  "en": "Chinese Leopard Cat"
+ },
+ {
+  "cn": "台湾豹猫",
+  "en": "Taiwan Leopard Cat"
+ },
+ {
+  "cn": "菲律宾豹猫",
+  "en": "Philippine Leopard Cat"
+ },
+ {
+  "cn": "渔猫（指名亚种）",
+  "en": "Fishing Cat (nominate subspecies)"
+ },
+ {
+  "cn": "爪哇渔猫",
+  "en": "Javan Fishing Cat"
+ },
+ {
+  "cn": "扁头猫（指名亚种）",
+  "en": "Flat-headed Cat (nominate subspecies)"
+ },
+ {
+  "cn": "婆罗洲扁头猫",
+  "en": "Bornean Flat-headed Cat"
+ },
+ {
+  "cn": "锈斑猫（指名亚种）",
+  "en": "Rusty-spotted Cat (nominate subspecies)"
+ },
+ {
+  "cn": "斯里兰卡锈斑猫",
+  "en": "Sri Lankan Rusty-spotted Cat"
+ },
+ {
+  "cn": "黑足猫（指名亚种）",
+  "en": "Black-footed Cat (nominate subspecies)"
+ },
+ {
+  "cn": "卡拉哈里黑足猫",
+  "en": "Kalahari Black-footed Cat"
+ },
+ {
+  "cn": "丛林猫（指名亚种）",
+  "en": "Jungle Cat (nominate subspecies)"
+ },
+ {
+  "cn": "印度丛林猫",
+  "en": "Indian Jungle Cat"
+ },
+ {
+  "cn": "东南亚丛林猫",
+  "en": "Southeast Asian Jungle Cat"
+ },
+ {
+  "cn": "恐鬣狗",
+  "en": "Giant Dinocrocuta"
+ },
+ {
+  "cn": "中鬣狗",
+  "en": "Viverrine Ictitherium"
+ },
+ {
+  "cn": "大灵猫（指名亚种）",
+  "en": "Large Indian Civet (nominate subspecies)"
+ },
+ {
+  "cn": "印支大灵猫",
+  "en": "Indochinese Large Indian Civet"
+ },
+ {
+  "cn": "大灵猫（阿斯赫特奥尼亚种）",
+  "en": "Large Indian Civet (subspecies ashtoni)"
+ },
+ {
+  "cn": "大灵猫（哈伊纳亚种）",
+  "en": "Large Indian Civet (subspecies hainana)"
+ },
+ {
+  "cn": "大灵猫（普鲁伊诺萨亚种）",
+  "en": "Large Indian Civet (subspecies pruinosa)"
+ },
+ {
+  "cn": "马来灵猫（拉恩卡夫恩西斯亚种）",
+  "en": "Malayan Civet (subspecies lancavensis)"
+ },
+ {
+  "cn": "马来灵猫（指名亚种）",
+  "en": "Malayan Civet (nominate subspecies)"
+ },
+ {
+  "cn": "小灵猫（指名亚种）",
+  "en": "Small Indian Civet (nominate subspecies)"
+ },
+ {
+  "cn": "中国小灵猫",
+  "en": "Chinese Small Indian Civet"
+ },
+ {
+  "cn": "泰国小灵猫",
+  "en": "Thai Small Indian Civet"
+ },
+ {
+  "cn": "小灵猫（阿特基恩恩西斯亚种）",
+  "en": "Small Indian Civet (subspecies atchinensis)"
+ },
+ {
+  "cn": "小灵猫（巴利恩西斯亚种）",
+  "en": "Small Indian Civet (subspecies baliensis)"
+ },
+ {
+  "cn": "小灵猫（巴普蒂斯特埃亚种）",
+  "en": "Small Indian Civet (subspecies baptistae)"
+ },
+ {
+  "cn": "小灵猫（贝恩加尔恩西斯亚种）",
+  "en": "Small Indian Civet (subspecies bengalensis)"
+ },
+ {
+  "cn": "小灵猫（德塞尔蒂亚种）",
+  "en": "Small Indian Civet (subspecies deserti)"
+ },
+ {
+  "cn": "小灵猫（克洛西亚种）",
+  "en": "Small Indian Civet (subspecies klossi)"
+ },
+ {
+  "cn": "小灵猫（马约里亚种）",
+  "en": "Small Indian Civet (subspecies mayori)"
+ },
+ {
+  "cn": "小灵猫（穆里阿夫恩西斯亚种）",
+  "en": "Small Indian Civet (subspecies muriavensis)"
+ },
+ {
+  "cn": "小灵猫（拉塞亚种）",
+  "en": "Small Indian Civet (subspecies rasse)"
+ },
+ {
+  "cn": "小灵猫（斯克莱格尔伊亚种）",
+  "en": "Small Indian Civet (subspecies schlegelii)"
+ },
+ {
+  "cn": "小灵猫（韦尔西亚种）",
+  "en": "Small Indian Civet (subspecies wellsi)"
+ },
+ {
+  "cn": "非洲灵猫（指名亚种）",
+  "en": "African Civet (nominate subspecies)"
+ },
+ {
+  "cn": "南非非洲灵猫",
+  "en": "South African Civet"
+ },
+ {
+  "cn": "非洲灵猫（科恩吉卡亚种）",
+  "en": "African Civet (subspecies congica)"
+ },
+ {
+  "cn": "非洲灵猫（帕乌利亚种）",
+  "en": "African Civet (subspecies pauli)"
+ },
+ {
+  "cn": "非洲灵猫（斯克沃阿尔齐亚种）",
+  "en": "African Civet (subspecies schwarzi)"
+ },
+ {
+  "cn": "非洲灵猫（沃尔克姆阿尼亚种）",
+  "en": "African Civet (subspecies volkmanni)"
+ },
+ {
+  "cn": "非洲獛（阿弗拉亚种）",
+  "en": "Common Genet (subspecies afra)"
+ },
+ {
+  "cn": "非洲獛（多恩加拉纳亚种）",
+  "en": "Common Genet (subspecies dongalana)"
+ },
+ {
+  "cn": "非洲獛（指名亚种）",
+  "en": "Common Genet (nominate subspecies)"
+ },
+ {
+  "cn": "非洲獛（普尔克拉亚种）",
+  "en": "Common Genet (subspecies pulchra)"
+ },
+ {
+  "cn": "非洲獛（塞内加尔恩西斯亚种）",
+  "en": "Common Genet (subspecies senegalensis)"
+ },
+ {
+  "cn": "大斑獛（梅蒂亚种）",
+  "en": "Cape Genet (subspecies methi)"
+ },
+ {
+  "cn": "大斑獛（指名亚种）",
+  "en": "Cape Genet (nominate subspecies)"
+ },
+ {
+  "cn": "舍氏獛（阿尔凯里亚种）",
+  "en": "Servaline Genet (subspecies archeri)"
+ },
+ {
+  "cn": "舍氏獛（贝托尼亚种）",
+  "en": "Servaline Genet (subspecies bettoni)"
+ },
+ {
+  "cn": "舍氏獛（洛韦伊亚种）",
+  "en": "Servaline Genet (subspecies lowei)"
+ },
+ {
+  "cn": "舍氏獛（斯克沃阿尔齐亚种）",
+  "en": "Servaline Genet (subspecies schwarzi)"
+ },
+ {
+  "cn": "舍氏獛（指名亚种）",
+  "en": "Servaline Genet (nominate subspecies)"
+ },
+ {
+  "cn": "中非林灵猫（奥克拉塞阿亚种）",
+  "en": "Central African Linsang (subspecies ochracea)"
+ },
+ {
+  "cn": "中非林灵猫（指名亚种）",
+  "en": "Central African Linsang (nominate subspecies)"
+ },
+ {
+  "cn": "椰子猫（指名亚种）",
+  "en": "Asian Palm Civet (nominate subspecies)"
+ },
+ {
+  "cn": "马来椰子猫",
+  "en": "Malayan Asian Palm Civet"
+ },
+ {
+  "cn": "椰子猫（博恩达尔亚种）",
+  "en": "Asian Palm Civet (subspecies bondar)"
+ },
+ {
+  "cn": "椰子猫（多恩格弗阿恩格恩西斯亚种）",
+  "en": "Asian Palm Civet (subspecies dongfangensis)"
+ },
+ {
+  "cn": "椰子猫（埃克西图斯亚种）",
+  "en": "Asian Palm Civet (subspecies exitus)"
+ },
+ {
+  "cn": "椰子猫（拉内乌斯亚种）",
+  "en": "Asian Palm Civet (subspecies laneus)"
+ },
+ {
+  "cn": "椰子猫（拉奥图姆亚种）",
+  "en": "Asian Palm Civet (subspecies laotum)"
+ },
+ {
+  "cn": "椰子猫（尼克蒂塔恩斯亚种）",
+  "en": "Asian Palm Civet (subspecies nictitatans)"
+ },
+ {
+  "cn": "椰子猫（帕拉斯伊亚种）",
+  "en": "Asian Palm Civet (subspecies pallasii)"
+ },
+ {
+  "cn": "椰子猫（斯西恩迪埃亚种）",
+  "en": "Asian Palm Civet (subspecies scindiae)"
+ },
+ {
+  "cn": "椰子猫（韦莱罗苏斯亚种）",
+  "en": "Asian Palm Civet (subspecies vellerosus)"
+ },
+ {
+  "cn": "褐棕榈猫（卡尼斯库斯亚种）",
+  "en": "Brown Palm Civet (subspecies caniscus)"
+ },
+ {
+  "cn": "褐棕榈猫（指名亚种）",
+  "en": "Brown Palm Civet (nominate subspecies)"
+ },
+ {
+  "cn": "苏门答腊椰子猫（巴利库斯亚种）",
+  "en": "Sumatran Palm Civet (subspecies balicus)"
+ },
+ {
+  "cn": "苏门答腊椰子猫（卡内斯塞恩斯亚种）",
+  "en": "Sumatran Palm Civet (subspecies canescens)"
+ },
+ {
+  "cn": "苏门答腊椰子猫（卡努斯亚种）",
+  "en": "Sumatran Palm Civet (subspecies canus)"
+ },
+ {
+  "cn": "苏门答腊椰子猫（科基恩恩西斯亚种）",
+  "en": "Sumatran Palm Civet (subspecies cochinensis)"
+ },
+ {
+  "cn": "苏门答腊椰子猫（科尼斯贝埃伊亚种）",
+  "en": "Sumatran Palm Civet (subspecies conisbeei)"
+ },
+ {
+  "cn": "苏门答腊椰子猫（埃恩加努斯亚种）",
+  "en": "Sumatran Palm Civet (subspecies enganus)"
+ },
+ {
+  "cn": "苏门答腊椰子猫（贾瓦尼库斯亚种）",
+  "en": "Sumatran Palm Civet (subspecies javanicus)"
+ },
+ {
+  "cn": "苏门答腊椰子猫（卡恩格阿努斯亚种）",
+  "en": "Sumatran Palm Civet (subspecies kangeanus)"
+ },
+ {
+  "cn": "苏门答腊椰子猫（莱赫马尼亚种）",
+  "en": "Sumatran Palm Civet (subspecies lehmanni)"
+ },
+ {
+  "cn": "苏门答腊椰子猫（米莱里亚种）",
+  "en": "Sumatran Palm Civet (subspecies milleri)"
+ },
+ {
+  "cn": "苏门答腊椰子猫（米诺尔亚种）",
+  "en": "Sumatran Palm Civet (subspecies minor)"
+ },
+ {
+  "cn": "苏门答腊椰子猫（指名亚种）",
+  "en": "Sumatran Palm Civet (nominate subspecies)"
+ },
+ {
+  "cn": "苏门答腊椰子猫（帕莱恩斯亚种）",
+  "en": "Sumatran Palm Civet (subspecies pallens)"
+ },
+ {
+  "cn": "苏门答腊椰子猫（帕尔武斯亚种）",
+  "en": "Sumatran Palm Civet (subspecies parvus)"
+ },
+ {
+  "cn": "苏门答腊椰子猫（普格纳克斯亚种）",
+  "en": "Sumatran Palm Civet (subspecies pugnax)"
+ },
+ {
+  "cn": "苏门答腊椰子猫（普尔凯尔亚种）",
+  "en": "Sumatran Palm Civet (subspecies pulcher)"
+ },
+ {
+  "cn": "苏门答腊椰子猫（里恩德杰阿尼库斯亚种）",
+  "en": "Sumatran Palm Civet (subspecies rindjanicus)"
+ },
+ {
+  "cn": "苏门答腊椰子猫（萨塞尔亚种）",
+  "en": "Sumatran Palm Civet (subspecies sacer)"
+ },
+ {
+  "cn": "苏门答腊椰子猫（塞内克斯亚种）",
+  "en": "Sumatran Palm Civet (subspecies senex)"
+ },
+ {
+  "cn": "苏门答腊椰子猫（塞托苏斯亚种）",
+  "en": "Sumatran Palm Civet (subspecies setosus)"
+ },
+ {
+  "cn": "苏门答腊椰子猫（西姆普莱克斯亚种）",
+  "en": "Sumatran Palm Civet (subspecies simplex)"
+ },
+ {
+  "cn": "苏门答腊椰子猫（苏姆巴努斯亚种）",
+  "en": "Sumatran Palm Civet (subspecies sumbanus)"
+ },
+ {
+  "cn": "菲律宾椰子猫（利格尼科洛尔亚种）",
+  "en": "Philippine Palm Civet (subspecies lignicolor)"
+ },
+ {
+  "cn": "菲律宾椰子猫（指名亚种）",
+  "en": "Philippine Palm Civet (nominate subspecies)"
+ },
+ {
+  "cn": "果子狸（指名亚种）",
+  "en": "Masked Palm Civet (nominate subspecies)"
+ },
+ {
+  "cn": "台湾果子狸",
+  "en": "Taiwan Masked Palm Civet"
+ },
+ {
+  "cn": "果子狸（基恩格恩西斯亚种）",
+  "en": "Masked Palm Civet (subspecies chichingensis)"
+ },
+ {
+  "cn": "果子狸（格拉伊亚种）",
+  "en": "Masked Palm Civet (subspecies grayi)"
+ },
+ {
+  "cn": "果子狸（哈伊纳亚种）",
+  "en": "Masked Palm Civet (subspecies hainana)"
+ },
+ {
+  "cn": "果子狸（伊恩特鲁德恩斯亚种）",
+  "en": "Masked Palm Civet (subspecies intrudens)"
+ },
+ {
+  "cn": "果子狸（贾内塔亚种）",
+  "en": "Masked Palm Civet (subspecies janetta)"
+ },
+ {
+  "cn": "果子狸（乔乌尔达恩伊亚种）",
+  "en": "Masked Palm Civet (subspecies jourdanii)"
+ },
+ {
+  "cn": "果子狸（拉尼格拉亚种）",
+  "en": "Masked Palm Civet (subspecies lanigera)"
+ },
+ {
+  "cn": "果子狸（莱乌科姆伊斯特阿克斯亚种）",
+  "en": "Masked Palm Civet (subspecies leucomystax)"
+ },
+ {
+  "cn": "果子狸（内格莱克塔亚种）",
+  "en": "Masked Palm Civet (subspecies neglecta)"
+ },
+ {
+  "cn": "果子狸（尼格里塞普斯亚种）",
+  "en": "Masked Palm Civet (subspecies nigriceps)"
+ },
+ {
+  "cn": "果子狸（奥吉尔布伊亚种）",
+  "en": "Masked Palm Civet (subspecies ogilbyi)"
+ },
+ {
+  "cn": "果子狸（罗布斯塔亚种）",
+  "en": "Masked Palm Civet (subspecies robusta)"
+ },
+ {
+  "cn": "果子狸（特伊特尔埃尔伊亚种）",
+  "en": "Masked Palm Civet (subspecies tytlerii)"
+ }
+]

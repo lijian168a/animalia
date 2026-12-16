@@ -1,0 +1,344 @@
+[
+ {
+  "cn": "赤狐（霍奥莱亚种）",
+  "la": "Vulpes vulpes hoole",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（伊克努斯埃亚种）",
+  "la": "Vulpes vulpes ichnusae",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（伊恩杜塔亚种）",
+  "la": "Vulpes vulpes induta",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（贾库特恩西斯亚种）",
+  "la": "Vulpes vulpes jakutensis",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（贾恩索尼亚种）",
+  "la": "Vulpes vulpes jansoni",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（卡拉加恩亚种）",
+  "la": "Vulpes vulpes karagan",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（凯纳伊恩西斯亚种）",
+  "la": "Vulpes vulpes kenaiensis",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（库尔迪斯塔尼卡亚种）",
+  "la": "Vulpes vulpes kurdistanica",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（马克罗乌拉亚种）",
+  "la": "Vulpes vulpes macroura",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（内卡托尔亚种）",
+  "la": "Vulpes vulpes necator",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（尼洛蒂卡亚种）",
+  "la": "Vulpes vulpes nilotica",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（奥克罗克萨恩塔亚种）",
+  "la": "Vulpes vulpes ochroxantha",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（帕拉埃斯蒂纳亚种）",
+  "la": "Vulpes vulpes palaestina",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（帕特维恩亚种）",
+  "la": "Vulpes vulpes patwin",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（佩库利奥萨亚种）",
+  "la": "Vulpes vulpes peculiosa",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（普西拉亚种）",
+  "la": "Vulpes vulpes pusilla",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（雷加利斯亚种）",
+  "la": "Vulpes vulpes regalis",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（鲁布里科萨亚种）",
+  "la": "Vulpes vulpes rubricosa",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（斯克雷恩克伊亚种）",
+  "la": "Vulpes vulpes schrencki",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（西拉塞阿亚种）",
+  "la": "Vulpes vulpes silacea",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（斯普莱恩迪西马亚种）",
+  "la": "Vulpes vulpes splendidissima",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（托博利卡亚种）",
+  "la": "Vulpes vulpes tobolica",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（特斯克伊利恩西斯亚种）",
+  "la": "Vulpes vulpes tschiliensis",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "沙狐（指名亚种）",
+  "la": "Vulpes corsac corsac",
+  "parent_en": "Corsac Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "突厥斯坦沙狐",
+  "la": "Vulpes corsac turcmenicus",
+  "parent_en": "Corsac Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "沙狐（卡尔姆伊克奥鲁姆亚种）",
+  "la": "Vulpes corsac kalmykorum",
+  "parent_en": "Corsac Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "孟加拉狐（指名亚种）",
+  "la": "Vulpes bengalensis bengalensis",
+  "parent_en": "Bengal Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "南印度孟加拉狐",
+  "la": "Vulpes bengalensis leucopus",
+  "parent_en": "Bengal Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "吕佩尔狐（卡埃西阿亚种）",
+  "la": "Vulpes rueppellii caesia",
+  "parent_en": "Rüppell's Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "吕佩尔狐（克伊尔埃纳伊卡亚种）",
+  "la": "Vulpes rueppellii cyrenaica",
+  "parent_en": "Rüppell's Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "吕佩尔狐（指名亚种）",
+  "la": "Vulpes rueppellii rueppellii",
+  "parent_en": "Rüppell's Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "吕佩尔狐（萨巴埃阿亚种）",
+  "la": "Vulpes rueppellii sabaea",
+  "parent_en": "Rüppell's Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "吕佩尔狐（扎鲁德恩伊亚种）",
+  "la": "Vulpes rueppellii zarudnyi",
+  "parent_en": "Rüppell's Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "苍狐（指名亚种）",
+  "la": "Vulpes pallida pallida",
+  "parent_en": "Pale Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "西非苍狐",
+  "la": "Vulpes pallida oertzeni",
+  "parent_en": "Pale Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "敏狐（指名亚种）",
+  "la": "Vulpes macrotis macrotis",
+  "parent_en": "Kit Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "加州敏狐",
+  "la": "Vulpes macrotis mutica",
+  "parent_en": "Kit Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "德州敏狐",
+  "la": "Vulpes macrotis neomexicana",
+  "parent_en": "Kit Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "北极狐（指名亚种）",
+  "la": "Vulpes lagopus lagopus",
+  "parent_en": "Arctic Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "格陵兰北极狐",
+  "la": "Vulpes lagopus groenlandicus",
+  "parent_en": "Arctic Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "普里比洛夫北极狐",
+  "la": "Vulpes lagopus pribilofensis",
+  "parent_en": "Arctic Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "冰岛北极狐",
+  "la": "Vulpes lagopus fuliginosus",
+  "parent_en": "Arctic Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "北极狐（贝里恩格恩西斯亚种）",
+  "la": "Vulpes lagopus beringensis",
+  "parent_en": "Arctic Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "北极狐（福西利斯亚种）",
+  "la": "Vulpes lagopus fossilis",
+  "parent_en": "Arctic Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "北极狐（夫利吉诺萨亚种）",
+  "la": "Vulpes lagopus fuliginosa",
+  "parent_en": "Arctic Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "北极狐（梅里迪奥纳利斯亚种）",
+  "la": "Vulpes lagopus meridionalis",
+  "parent_en": "Arctic Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "北极狐（罗西卡亚种）",
+  "la": "Vulpes lagopus rossica",
+  "parent_en": "Arctic Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "灰狐（指名亚种）",
+  "la": "Urocyon cinereoargenteus cinereoargenteus",
+  "parent_en": "Gray Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "加州灰狐",
+  "la": "Urocyon cinereoargenteus californicus",
+  "parent_en": "Gray Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "中美灰狐",
+  "la": "Urocyon cinereoargenteus guatemalae",
+  "parent_en": "Gray Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "灰狐（博雷阿利斯亚种）",
+  "la": "Urocyon cinereoargenteus borealis",
+  "parent_en": "Gray Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "灰狐（科利姆恩西斯亚种）",
+  "la": "Urocyon cinereoargenteus colimensis",
+  "parent_en": "Gray Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "灰狐（科斯塔里克恩西斯亚种）",
+  "la": "Urocyon cinereoargenteus costaricensis",
+  "parent_en": "Gray Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "灰狐（弗洛里达努斯亚种）",
+  "la": "Urocyon cinereoargenteus floridanus",
+  "parent_en": "Gray Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "灰狐（弗拉特尔库卢斯亚种）",
+  "la": "Urocyon cinereoargenteus fraterculus",
+  "parent_en": "Gray Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "灰狐（夫尔武斯亚种）",
+  "la": "Urocyon cinereoargenteus furvus",
+  "parent_en": "Gray Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "灰狐（马德尔恩西斯亚种）",
+  "la": "Urocyon cinereoargenteus madrensis",
+  "parent_en": "Gray Fox",
+  "rank": "亚种"
+ }
+]

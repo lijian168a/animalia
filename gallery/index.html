@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>图库 · Animalia 动物图鉴</title>
+<meta name="description" content="Animalia 站内图库：收录分类查询中现代物种、亚种与犬猫品种的展示用图，支持按名称、学名、作者搜索，逐张复制或下载；打开页面不会自动下载。">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#07120d">
+<link rel="canonical" href="https://carnivora-zoo.pages.dev/gallery/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="图库 · Animalia 动物图鉴">
+<meta property="og:description" content="现代物种、亚种与犬猫品种的站内展示用图，支持搜索、逐张复制或下载；打开不自动下载。">
+<meta property="og:url" content="https://carnivora-zoo.pages.dev/gallery/">
+<meta property="og:image" content="https://carnivora-zoo.pages.dev/assets/img/og-animalia.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="图库 · Animalia 动物图鉴">
+<meta name="twitter:description" content="现代物种、亚种与犬猫品种的展示用图，逐张复制或下载；打开不自动下载。">
+<meta name="twitter:image" content="https://carnivora-zoo.pages.dev/assets/img/og-animalia.png">
+<link rel="icon" href="/favicon-animalia.ico">
+<link rel="stylesheet" href="gallery.css?v=10.9.700">
+<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "79df1e9c325a42a7a9c3cb8779eb93b5"}'></script>
+</head>
+<body>
+<a class="skip" href="#grid">跳到图片列表</a>
+
+<header class="top">
+  <a class="brand" href="/">
+    <img class="brand-mark brand-logo" src="/assets/img/logo-mark.svg" alt="" aria-hidden="true" width="34" height="34" style="background:transparent;border:0;border-radius:9px;padding:0;display:block">
+    <span class="brand-text"><b>ANIMALIA</b><small>图库 · IMAGE ARCHIVE</small></span>
+  </a>
+  <nav class="top-nav" aria-label="站点导航">
+    <a href="/">分类查询</a>
+    
+  </nav>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <a class="back-home" href="/">← 返回分类查询</a>
+    <div class="kicker">IMAGE ARCHIVE · 站内图片</div>
+    <h1>站内图库 <em>· Animalia</em></h1>
+    <p class="lead">这里收录站内分类查询的展示用图：现代物种、亚种与犬猫品种。可以按名称、学名、作者搜索，逐张复制或下载。古生物与擂台图片已随擂台下架。</p>
+    <div class="note-noauto" role="note">
+      <b>不会自动下载</b>
+      <span>打开本页只加载缩略图，<strong>不会自动保存任何图片</strong>。只有当你点击某张图的「复制」或「下载」按钮时，才会获取对应的那一张图片。</span>
+    </div>
+    <div class="stats" aria-label="图库统计">
+      <div class="stat"><b id="statTotal">—</b><span>张图片</span><small>分类查询；跨类复用只计一次</small></div>
+      <div class="stat"><b id="statClass">—</b><span>分类查询</span><small>物种 · 亚种 · 犬猫品种</small></div>
+      <div class="stat"><b id="statCredit">—</b><span>有署名记录</span><small>显示作者 / 许可 / 来源</small></div>
+      <div class="stat"><b id="statMissing">—</b><span>署名待补</span><small>标为「署名待补」，不凑署名</small></div>
+    </div>
+  </section>
+
+  <section class="controls" aria-label="筛选图库">
+    <div class="search-row">
+      <label class="search-box">
+        <span class="sr">搜索图片</span>
+        <input id="q" type="search" placeholder="搜索中文名、学名、作者、许可、文件名…" autocomplete="off" spellcheck="false">
+      </label>
+      <label class="check"><input type="checkbox" id="signedOnly"> 仅看有署名记录</label>
+      <button class="reset-btn" id="resetBtn" type="button">清除筛选</button>
+    </div>
+    <div class="chips" id="catChips" role="group" aria-label="图片类别"></div>
+    <div class="more-panel" id="morePanel" role="group" aria-label="更多图片类别" hidden></div>
+  </section>
+
+  <div class="resultbar">
+    <div id="resultMeta" aria-live="polite">正在加载图库…</div>
+    <span class="hint" id="genMeta"></span>
+  </div>
+
+  <h2 class="sr">图片列表</h2>
+  <div id="grid" class="grid"></div>
+  <div id="empty" class="empty">没有找到匹配的图片。可以换一个关键词，或点击「清除筛选」查看全部。</div>
+  <nav class="pager" id="pager" aria-label="图库分页"></nav>
+
+  <section class="notice">
+    <h2>关于图片与署名</h2>
+    <p><b>分类查询：</b>图片主要来自 iNaturalist、Wikimedia Commons 等开放许可来源；图下署名、许可与来源页来自站内记录与素材署名表。能匹配的显示作者/许可/来源，无法匹配的明确标记为「署名待补」，不编造署名。</p>
+    <p><b>使用范围：</b>图片版权归原作者所有，仅作非商业学习展示。图库中部分图片许可为「版权归原作者所有」或「许可未记录」，已在图下如实标注；复制或下载前请自行确认授权，如权利人认为使用不当，可联系删除。</p>
+    <p><b>下载方式：</b>本页没有“全部下载”或自动打包；打开页面不会触发任何文件下载。需要哪张就点哪张的「复制」或「下载」。复制会优先把图片作为 PNG 写入剪贴板；浏览器不支持时改为复制图片链接。</p>
+    <p><b>收录范围：</b>分类查询中的现代物种、亚种与犬猫品种；古生物/已灭绝类群与动物擂台模块已下架，不在本图库收录。同一张图跨分类复用只计一次；不含原始工程素材、图标、临时图片和未在站内使用的文件。</p>
+  </section>
+
+  <footer class="foot">
+    <span>Animalia · 站内图库 · 非商业学习项目 · 图片版权归原作者所有</span>
+    <span><a href="/">分类查询</a> · <a href="/seo/">分类索引</a> · <a href="https://gitee.com/lijian-2026/animalia/issues" target="_blank" rel="noopener">反馈 / Issue</a></span>
+  </footer>
+</main>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lbTitle" aria-hidden="true">
+  <button class="lb-close" id="lbClose" type="button" aria-label="关闭大图">×</button>
+  <div class="lb-panel">
+    <div class="lb-media"><img id="lbImg" alt=""></div>
+    <div class="lb-info">
+      <div class="kicker" id="lbKicker">图片</div>
+      <h2 id="lbTitle">—</h2>
+      <p class="lb-sub" id="lbSub"></p>
+      <div class="lb-credit" id="lbCredit"></div>
+      <div class="lb-actions">
+        <button class="act copy" id="lbCopy" type="button">复制图片</button>
+        <button class="act" id="lbDownload" type="button">下载</button>
+      </div>
+      <div class="lb-nav">
+        <button id="lbPrev" type="button">← 上一张</button>
+        <button id="lbNext" type="button">下一张 →</button>
+      </div>
+      <p class="lb-note">只有点击「复制图片」或「下载」才会获取文件；打开图库不会自动下载。按 Esc 关闭，← → 切换。</p>
+    </div>
+  </div>
+</div>
+
+<noscript><p style="max-width:760px;margin:24px auto;padding:0 16px;color:#d2b273;font-size:13px;line-height:1.8">图库需要启用 JavaScript 才能加载图片列表。页面本身不会自动下载任何图片；启用后可按名称搜索、逐张复制或下载。</p></noscript>
+
+<script src="gallery-data.js?v=10.9.700"></script>
+<script src="gallery.js?v=10.9.700"></script>
+<script src="/site-nav.js?v=2026-12-16-9"></script>
+</body>
+</html>

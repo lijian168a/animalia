@@ -1,0 +1,692 @@
+[
+ {
+  "cn": "狼（科卢姆比阿努斯亚种）",
+  "la": "Canis lupus columbianus",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狼（克拉索多恩亚种）",
+  "la": "Canis lupus crassodon",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狼（克里斯塔尔德伊亚种）",
+  "la": "Canis lupus cristaldii",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狼（菲尔克恩埃里亚种）",
+  "la": "Canis lupus filchneri",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狼（夫尔洛恩吉亚种）",
+  "la": "Canis lupus furlongi",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狼（夫斯库斯亚种）",
+  "la": "Canis lupus fuscus",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狼（格里塞奥阿尔布斯亚种）",
+  "la": "Canis lupus griseoalbus",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狼（哈塔伊亚种）",
+  "la": "Canis lupus hattai",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狼（霍多菲拉克斯亚种）",
+  "la": "Canis lupus hodophilax",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狼（胡德索尼库斯亚种）",
+  "la": "Canis lupus hudsonicus",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狼（伊雷莫图斯亚种）",
+  "la": "Canis lupus irremotus",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狼（拉布拉多里乌斯亚种）",
+  "la": "Canis lupus labradorius",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狼（拉尼格尔亚种）",
+  "la": "Canis lupus laniger",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狼（利戈尼亚种）",
+  "la": "Canis lupus ligoni",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狼（卢内尔恩西斯亚种）",
+  "la": "Canis lupus lunellensis",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狼（马克凯恩兹伊亚种）",
+  "la": "Canis lupus mackenzii",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狼（马尼恩吉亚种）",
+  "la": "Canis lupus manningi",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狼（马克西穆斯亚种）",
+  "la": "Canis lupus maximus",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狼（莫戈洛恩恩西斯亚种）",
+  "la": "Canis lupus mogollonensis",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狼（莫恩斯特尔阿比利斯亚种）",
+  "la": "Canis lupus monstrabilis",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狼（奥里奥恩亚种）",
+  "la": "Canis lupus orion",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狼（萨恩特纳伊西恩西斯亚种）",
+  "la": "Canis lupus santenaisiensis",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狼（斯佩拉埃乌斯亚种）",
+  "la": "Canis lupus spelaeus",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狼（约乌恩吉亚种）",
+  "la": "Canis lupus youngi",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "郊狼（指名亚种）",
+  "la": "Canis latrans latrans",
+  "parent_en": "Coyote",
+  "rank": "亚种"
+ },
+ {
+  "cn": "墨西哥郊狼",
+  "la": "Canis latrans cagottis",
+  "parent_en": "Coyote",
+  "rank": "亚种"
+ },
+ {
+  "cn": "东北郊狼",
+  "la": "Canis latrans thamnos",
+  "parent_en": "Coyote",
+  "rank": "亚种"
+ },
+ {
+  "cn": "加州郊狼",
+  "la": "Canis latrans ochropus",
+  "parent_en": "Coyote",
+  "rank": "亚种"
+ },
+ {
+  "cn": "德州郊狼",
+  "la": "Canis latrans texensis",
+  "parent_en": "Coyote",
+  "rank": "亚种"
+ },
+ {
+  "cn": "郊狼（卡内洛恩西斯亚种）",
+  "la": "Canis latrans caneloensis",
+  "parent_en": "Coyote",
+  "rank": "亚种"
+ },
+ {
+  "cn": "郊狼（克莱普蒂库斯亚种）",
+  "la": "Canis latrans clepticus",
+  "parent_en": "Coyote",
+  "rank": "亚种"
+ },
+ {
+  "cn": "郊狼（迪克凯伊亚种）",
+  "la": "Canis latrans dickeyi",
+  "parent_en": "Coyote",
+  "rank": "亚种"
+ },
+ {
+  "cn": "郊狼（弗鲁斯特罗尔亚种）",
+  "la": "Canis latrans frustror",
+  "parent_en": "Coyote",
+  "rank": "亚种"
+ },
+ {
+  "cn": "郊狼（戈尔德姆阿尼亚种）",
+  "la": "Canis latrans goldmani",
+  "parent_en": "Coyote",
+  "rank": "亚种"
+ },
+ {
+  "cn": "郊狼（哈里斯克尔乌基亚种）",
+  "la": "Canis latrans harriscrooki",
+  "parent_en": "Coyote",
+  "rank": "亚种"
+ },
+ {
+  "cn": "郊狼（霍恩杜尔恩西斯亚种）",
+  "la": "Canis latrans hondurensis",
+  "parent_en": "Coyote",
+  "rank": "亚种"
+ },
+ {
+  "cn": "郊狼（伊姆帕维杜斯亚种）",
+  "la": "Canis latrans impavidus",
+  "parent_en": "Coyote",
+  "rank": "亚种"
+ },
+ {
+  "cn": "郊狼（伊恩科拉图斯亚种）",
+  "la": "Canis latrans incolatus",
+  "parent_en": "Coyote",
+  "rank": "亚种"
+ },
+ {
+  "cn": "郊狼（伊尔维恩格特奥恩恩西斯亚种）",
+  "la": "Canis latrans irvingtonensis",
+  "parent_en": "Coyote",
+  "rank": "亚种"
+ },
+ {
+  "cn": "郊狼（贾梅西亚种）",
+  "la": "Canis latrans jamesi",
+  "parent_en": "Coyote",
+  "rank": "亚种"
+ },
+ {
+  "cn": "郊狼（莱斯特斯亚种）",
+  "la": "Canis latrans lestes",
+  "parent_en": "Coyote",
+  "rank": "亚种"
+ },
+ {
+  "cn": "郊狼（梅阿尔恩斯伊亚种）",
+  "la": "Canis latrans mearnsi",
+  "parent_en": "Coyote",
+  "rank": "亚种"
+ },
+ {
+  "cn": "郊狼（米克罗多恩亚种）",
+  "la": "Canis latrans microdon",
+  "parent_en": "Coyote",
+  "rank": "亚种"
+ },
+ {
+  "cn": "郊狼（奥尔库蒂亚种）",
+  "la": "Canis latrans orcutti",
+  "parent_en": "Coyote",
+  "rank": "亚种"
+ },
+ {
+  "cn": "郊狼（佩尼恩苏尔埃亚种）",
+  "la": "Canis latrans peninsulae",
+  "parent_en": "Coyote",
+  "rank": "亚种"
+ },
+ {
+  "cn": "郊狼（里维韦罗尼斯亚种）",
+  "la": "Canis latrans riviveronis",
+  "parent_en": "Coyote",
+  "rank": "亚种"
+ },
+ {
+  "cn": "郊狼（乌姆普克恩西斯亚种）",
+  "la": "Canis latrans umpquensis",
+  "parent_en": "Coyote",
+  "rank": "亚种"
+ },
+ {
+  "cn": "郊狼（维吉利斯亚种）",
+  "la": "Canis latrans vigilis",
+  "parent_en": "Coyote",
+  "rank": "亚种"
+ },
+ {
+  "cn": "金豺（指名亚种）",
+  "la": "Canis aureus aureus",
+  "parent_en": "Golden Jackal",
+  "rank": "亚种"
+ },
+ {
+  "cn": "欧洲金豺",
+  "la": "Canis aureus moreoticus",
+  "parent_en": "Golden Jackal",
+  "rank": "亚种"
+ },
+ {
+  "cn": "非洲金豺",
+  "la": "Canis aureus algirensis",
+  "parent_en": "Golden Jackal",
+  "rank": "亚种"
+ },
+ {
+  "cn": "金豺（克鲁埃塞马尼亚种）",
+  "la": "Canis aureus cruesemanni",
+  "parent_en": "Golden Jackal",
+  "rank": "亚种"
+ },
+ {
+  "cn": "金豺（伊恩迪库斯亚种）",
+  "la": "Canis aureus indicus",
+  "parent_en": "Golden Jackal",
+  "rank": "亚种"
+ },
+ {
+  "cn": "金豺（纳里阿亚种）",
+  "la": "Canis aureus naria",
+  "parent_en": "Golden Jackal",
+  "rank": "亚种"
+ },
+ {
+  "cn": "金豺（斯伊尔亚库斯亚种）",
+  "la": "Canis aureus syriacus",
+  "parent_en": "Golden Jackal",
+  "rank": "亚种"
+ },
+ {
+  "cn": "埃塞俄比亚狼（指名亚种）",
+  "la": "Canis simensis simensis",
+  "parent_en": "Ethiopian Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "南部埃塞俄比亚狼",
+  "la": "Canis simensis citernii",
+  "parent_en": "Ethiopian Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "非洲狼（阿尔吉尔恩西斯亚种）",
+  "la": "Canis lupaster algirensis",
+  "parent_en": "African Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "非洲狼（贝阿亚种）",
+  "la": "Canis lupaster bea",
+  "parent_en": "African Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "非洲狼（加拉恩西斯亚种）",
+  "la": "Canis lupaster gallaensis",
+  "parent_en": "African Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "非洲狼（拉姆佩尔蒂亚种）",
+  "la": "Canis lupaster lamperti",
+  "parent_en": "African Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "非洲狼（指名亚种）",
+  "la": "Canis lupaster lupaster",
+  "parent_en": "African Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "非洲狼（克阿塔尔恩西斯亚种）",
+  "la": "Canis lupaster qattarensis",
+  "parent_en": "African Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "非洲狼（里帕里乌斯亚种）",
+  "la": "Canis lupaster riparius",
+  "parent_en": "African Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "非洲狼（塞内加尔恩西斯亚种）",
+  "la": "Canis lupaster senegalensis",
+  "parent_en": "African Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "非洲狼（索乌达尼库斯亚种）",
+  "la": "Canis lupaster soudanicus",
+  "parent_en": "African Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "南非黑背胡狼",
+  "la": "Lupulella mesomelas mesomelas",
+  "parent_en": "Black-backed Jackal",
+  "rank": "亚种"
+ },
+ {
+  "cn": "东非黑背胡狼",
+  "la": "Lupulella mesomelas schmidti",
+  "parent_en": "Black-backed Jackal",
+  "rank": "亚种"
+ },
+ {
+  "cn": "黑背胡狼（拉蒂罗斯特里斯亚种）",
+  "la": "Lupulella mesomelas latirostris",
+  "parent_en": "Black-backed Jackal",
+  "rank": "亚种"
+ },
+ {
+  "cn": "黑背胡狼（帕波斯亚种）",
+  "la": "Lupulella mesomelas pappos",
+  "parent_en": "Black-backed Jackal",
+  "rank": "亚种"
+ },
+ {
+  "cn": "侧纹胡狼（指名亚种）",
+  "la": "Lupulella adusta adusta",
+  "parent_en": "Side-striped Jackal",
+  "rank": "亚种"
+ },
+ {
+  "cn": "东非侧纹胡狼",
+  "la": "Lupulella adusta bweha",
+  "parent_en": "Side-striped Jackal",
+  "rank": "亚种"
+ },
+ {
+  "cn": "侧纹胡狼（卡弗恩西斯亚种）",
+  "la": "Lupulella adusta kaffensis",
+  "parent_en": "Side-striped Jackal",
+  "rank": "亚种"
+ },
+ {
+  "cn": "侧纹胡狼（拉特拉利斯亚种）",
+  "la": "Lupulella adusta lateralis",
+  "parent_en": "Side-striped Jackal",
+  "rank": "亚种"
+ },
+ {
+  "cn": "侧纹胡狼（纳姆鲁伊亚种）",
+  "la": "Lupulella adusta namrui",
+  "parent_en": "Side-striped Jackal",
+  "rank": "亚种"
+ },
+ {
+  "cn": "侧纹胡狼（诺塔亚种）",
+  "la": "Lupulella adusta notata",
+  "parent_en": "Side-striped Jackal",
+  "rank": "亚种"
+ },
+ {
+  "cn": "非洲野犬（指名亚种）",
+  "la": "Lycaon pictus pictus",
+  "parent_en": "African Wild Dog",
+  "rank": "亚种"
+ },
+ {
+  "cn": "东非非洲野犬",
+  "la": "Lycaon pictus lupinus",
+  "parent_en": "African Wild Dog",
+  "rank": "亚种"
+ },
+ {
+  "cn": "西非非洲野犬",
+  "la": "Lycaon pictus manguensis",
+  "parent_en": "African Wild Dog",
+  "rank": "亚种"
+ },
+ {
+  "cn": "中非非洲野犬",
+  "la": "Lycaon pictus sharicus",
+  "parent_en": "African Wild Dog",
+  "rank": "亚种"
+ },
+ {
+  "cn": "索马里非洲野犬",
+  "la": "Lycaon pictus somalicus",
+  "parent_en": "African Wild Dog",
+  "rank": "亚种"
+ },
+ {
+  "cn": "豺（指名亚种）",
+  "la": "Cuon alpinus alpinus",
+  "parent_en": "Dhole",
+  "rank": "亚种"
+ },
+ {
+  "cn": "中国豺",
+  "la": "Cuon alpinus lepturus",
+  "parent_en": "Dhole",
+  "rank": "亚种"
+ },
+ {
+  "cn": "东南亚豺",
+  "la": "Cuon alpinus hesperius",
+  "parent_en": "Dhole",
+  "rank": "亚种"
+ },
+ {
+  "cn": "豺（阿恩蒂库斯亚种）",
+  "la": "Cuon alpinus antiquus",
+  "parent_en": "Dhole",
+  "rank": "亚种"
+ },
+ {
+  "cn": "豺（卡乌卡西库斯亚种）",
+  "la": "Cuon alpinus caucasicus",
+  "parent_en": "Dhole",
+  "rank": "亚种"
+ },
+ {
+  "cn": "豺（卡韦尔纳利斯亚种）",
+  "la": "Cuon alpinus cavernalis",
+  "parent_en": "Dhole",
+  "rank": "亚种"
+ },
+ {
+  "cn": "豺（欧罗帕埃乌斯亚种）",
+  "la": "Cuon alpinus europaeus",
+  "parent_en": "Dhole",
+  "rank": "亚种"
+ },
+ {
+  "cn": "豺（福西利斯亚种）",
+  "la": "Cuon alpinus fossilis",
+  "parent_en": "Dhole",
+  "rank": "亚种"
+ },
+ {
+  "cn": "豺（普里斯库斯亚种）",
+  "la": "Cuon alpinus priscus",
+  "parent_en": "Dhole",
+  "rank": "亚种"
+ },
+ {
+  "cn": "豺（苏马特尔恩西斯亚种）",
+  "la": "Cuon alpinus sumatrensis",
+  "parent_en": "Dhole",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（指名亚种）",
+  "la": "Vulpes vulpes vulpes",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "北美赤狐",
+  "la": "Vulpes vulpes fulvus",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "日本赤狐",
+  "la": "Vulpes vulpes japonica",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "阿拉伯赤狐",
+  "la": "Vulpes vulpes arabica",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "北非赤狐",
+  "la": "Vulpes vulpes barbara",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "印度赤狐",
+  "la": "Vulpes vulpes montana",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（阿比埃特奥鲁姆亚种）",
+  "la": "Vulpes vulpes abietorum",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（阿拉斯克恩西斯亚种）",
+  "la": "Vulpes vulpes alascensis",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（阿尔费拉克伊亚种）",
+  "la": "Vulpes vulpes alpherakyi",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（阿纳托利卡亚种）",
+  "la": "Vulpes vulpes anatolica",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（阿特拉恩蒂卡亚种）",
+  "la": "Vulpes vulpes atlantica",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（巴恩格斯伊亚种）",
+  "la": "Vulpes vulpes bangsi",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（贝里恩吉阿纳亚种）",
+  "la": "Vulpes vulpes beringiana",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（卡斯卡德恩西斯亚种）",
+  "la": "Vulpes vulpes cascadensis",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（卡乌卡西卡亚种）",
+  "la": "Vulpes vulpes caucasica",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（克鲁西格拉亚种）",
+  "la": "Vulpes vulpes crucigera",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（达乌里卡亚种）",
+  "la": "Vulpes vulpes daurica",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（德莱特里克斯亚种）",
+  "la": "Vulpes vulpes deletrix",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（多利科克拉尼阿亚种）",
+  "la": "Vulpes vulpes dolichocrania",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（多尔萨利斯亚种）",
+  "la": "Vulpes vulpes dorsalis",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（夫尔瓦亚种）",
+  "la": "Vulpes vulpes fulva",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（格里菲特伊亚种）",
+  "la": "Vulpes vulpes griffithii",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（哈里马尼亚种）",
+  "la": "Vulpes vulpes harrimani",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（希马拉伊卡亚种）",
+  "la": "Vulpes vulpes himalaica",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ }
+]

@@ -1,0 +1,462 @@
+[
+ {
+  "cn": "果子狸（沃罗乌格托尼亚种）",
+  "en": "Masked Palm Civet (subspecies wroughtoni)"
+ },
+ {
+  "cn": "熊狸（阿尔比弗罗恩斯亚种）",
+  "en": "Binturong (subspecies albifrons)"
+ },
+ {
+  "cn": "熊狸（指名亚种）",
+  "en": "Binturong (nominate subspecies)"
+ },
+ {
+  "cn": "熊狸（凯尔克赫奥韦尼亚种）",
+  "en": "Binturong (subspecies kerkhoveni)"
+ },
+ {
+  "cn": "熊狸（梅恩格拉恩西斯亚种）",
+  "en": "Binturong (subspecies menglaensis)"
+ },
+ {
+  "cn": "熊狸（佩尼西拉塔亚种）",
+  "en": "Binturong (subspecies penicillata)"
+ },
+ {
+  "cn": "熊狸（沃希特伊亚种）",
+  "en": "Binturong (subspecies whitei)"
+ },
+ {
+  "cn": "小齿狸（巴恩卡纳亚种）",
+  "en": "Small-toothed Palm Civet (subspecies bancana)"
+ },
+ {
+  "cn": "小齿狸（夫斯卡亚种）",
+  "en": "Small-toothed Palm Civet (subspecies fusca)"
+ },
+ {
+  "cn": "小齿狸（伊诺尔纳塔亚种）",
+  "en": "Small-toothed Palm Civet (subspecies inornata)"
+ },
+ {
+  "cn": "小齿狸（莱乌科蒂斯亚种）",
+  "en": "Small-toothed Palm Civet (subspecies leucotis)"
+ },
+ {
+  "cn": "小齿狸（马克拉亚种）",
+  "en": "Small-toothed Palm Civet (subspecies macra)"
+ },
+ {
+  "cn": "小齿狸（马乔尔亚种）",
+  "en": "Small-toothed Palm Civet (subspecies major)"
+ },
+ {
+  "cn": "小齿狸（米尔西亚种）",
+  "en": "Small-toothed Palm Civet (subspecies millsi)"
+ },
+ {
+  "cn": "小齿狸（米诺尔亚种）",
+  "en": "Small-toothed Palm Civet (subspecies minor)"
+ },
+ {
+  "cn": "小齿狸（西姆普莱克斯亚种）",
+  "en": "Small-toothed Palm Civet (subspecies simplex)"
+ },
+ {
+  "cn": "小齿狸（斯蒂格马蒂卡亚种）",
+  "en": "Small-toothed Palm Civet (subspecies stigmatica)"
+ },
+ {
+  "cn": "小齿狸（苏马特拉纳亚种）",
+  "en": "Small-toothed Palm Civet (subspecies sumatrana)"
+ },
+ {
+  "cn": "小齿狸（蒂恩吉阿亚种）",
+  "en": "Small-toothed Palm Civet (subspecies tingia)"
+ },
+ {
+  "cn": "小齿狸（特里利内阿塔亚种）",
+  "en": "Small-toothed Palm Civet (subspecies trilineata)"
+ },
+ {
+  "cn": "小齿狸（指名亚种）",
+  "en": "Small-toothed Palm Civet (nominate subspecies)"
+ },
+ {
+  "cn": "缟灵猫（博伊埃伊亚种）",
+  "en": "Banded Civet (subspecies boiei)"
+ },
+ {
+  "cn": "缟灵猫（指名亚种）",
+  "en": "Banded Civet (nominate subspecies)"
+ },
+ {
+  "cn": "缟灵猫（米诺尔亚种）",
+  "en": "Banded Civet (subspecies minor)"
+ },
+ {
+  "cn": "缟灵猫（西波拉亚种）",
+  "en": "Banded Civet (subspecies sipora)"
+ },
+ {
+  "cn": "狐獴（指名亚种）",
+  "en": "Meerkat (nominate subspecies)"
+ },
+ {
+  "cn": "安哥拉狐獴",
+  "en": "Angolan Meerkat"
+ },
+ {
+  "cn": "狐獴（马尔乔里埃亚种）",
+  "en": "Meerkat (subspecies marjoriae)"
+ },
+ {
+  "cn": "印度獴（指名亚种）",
+  "en": "Indian Grey Mongoose (nominate subspecies)"
+ },
+ {
+  "cn": "斯里兰卡獴",
+  "en": "Sri Lankan Indian Grey Mongoose"
+ },
+ {
+  "cn": "印度獴（费鲁吉内阿亚种）",
+  "en": "Indian Grey Mongoose (subspecies ferruginea)"
+ },
+ {
+  "cn": "印度獴（莫恩塔纳亚种）",
+  "en": "Indian Grey Mongoose (subspecies montana)"
+ },
+ {
+  "cn": "印度獴（恩尤拉亚种）",
+  "en": "Indian Grey Mongoose (subspecies nyula)"
+ },
+ {
+  "cn": "红颊獴（指名亚种）",
+  "en": "Small Indian Mongoose (nominate subspecies)"
+ },
+ {
+  "cn": "东南亚红颊獴",
+  "en": "Southeast Asian Small Indian Mongoose"
+ },
+ {
+  "cn": "红颊獴（帕利佩斯亚种）",
+  "en": "Small Indian Mongoose (subspecies pallipes)"
+ },
+ {
+  "cn": "红颊獴（帕卢斯特里斯亚种）",
+  "en": "Small Indian Mongoose (subspecies palustris)"
+ },
+ {
+  "cn": "蟹獴（阿纳姆恩西斯亚种）",
+  "en": "Crab-eating Mongoose (subspecies annamensis)"
+ },
+ {
+  "cn": "蟹獴（福尔莫萨纳亚种）",
+  "en": "Crab-eating Mongoose (subspecies formosana)"
+ },
+ {
+  "cn": "蟹獴（西恩恩西斯亚种）",
+  "en": "Crab-eating Mongoose (subspecies sinensis)"
+ },
+ {
+  "cn": "蟹獴（指名亚种）",
+  "en": "Crab-eating Mongoose (nominate subspecies)"
+ },
+ {
+  "cn": "赤獴（指名亚种）",
+  "en": "Ruddy Mongoose (nominate subspecies)"
+ },
+ {
+  "cn": "赤獴（特伊斯阿努拉亚种）",
+  "en": "Ruddy Mongoose (subspecies thysanura)"
+ },
+ {
+  "cn": "赤獴（泽伊拉尼阿亚种）",
+  "en": "Ruddy Mongoose (subspecies zeylania)"
+ },
+ {
+  "cn": "狼獴（帕拉瓦纳亚种）",
+  "en": "Collared Mongoose (subspecies palawana)"
+ },
+ {
+  "cn": "狼獴（帕尔瓦亚种）",
+  "en": "Collared Mongoose (subspecies parva)"
+ },
+ {
+  "cn": "狼獴（指名亚种）",
+  "en": "Collared Mongoose (nominate subspecies)"
+ },
+ {
+  "cn": "狼獴（乌尼福尔米斯亚种）",
+  "en": "Collared Mongoose (subspecies uniformis)"
+ },
+ {
+  "cn": "短尾獴（指名亚种）",
+  "en": "Short-tailed Mongoose (nominate subspecies)"
+ },
+ {
+  "cn": "短尾獴（贾瓦恩恩西斯亚种）",
+  "en": "Short-tailed Mongoose (subspecies javanensis)"
+ },
+ {
+  "cn": "短尾獴（拉贾赫亚种）",
+  "en": "Short-tailed Mongoose (subspecies rajah)"
+ },
+ {
+  "cn": "短尾獴（苏马特里阿亚种）",
+  "en": "Short-tailed Mongoose (subspecies sumatria)"
+ },
+ {
+  "cn": "褐獴（弗拉维德恩斯亚种）",
+  "en": "Indian Brown Mongoose (subspecies flavidens)"
+ },
+ {
+  "cn": "褐獴（指名亚种）",
+  "en": "Indian Brown Mongoose (nominate subspecies)"
+ },
+ {
+  "cn": "褐獴（马卡尔蒂埃亚种）",
+  "en": "Indian Brown Mongoose (subspecies maccarthiae)"
+ },
+ {
+  "cn": "褐獴（鲁比迪奥尔亚种）",
+  "en": "Indian Brown Mongoose (subspecies rubidior)"
+ },
+ {
+  "cn": "褐獴（西卡塔亚种）",
+  "en": "Indian Brown Mongoose (subspecies siccata)"
+ },
+ {
+  "cn": "条纹颈獴（伊诺尔纳塔亚种）",
+  "en": "Stripe-necked Mongoose (subspecies inornata)"
+ },
+ {
+  "cn": "条纹颈獴（指名亚种）",
+  "en": "Stripe-necked Mongoose (nominate subspecies)"
+ },
+ {
+  "cn": "爪哇獴（埃克西利斯亚种）",
+  "en": "Javan Mongoose (subspecies exilis)"
+ },
+ {
+  "cn": "爪哇獴（指名亚种）",
+  "en": "Javan Mongoose (nominate subspecies)"
+ },
+ {
+  "cn": "爪哇獴（奥里埃恩塔利斯亚种）",
+  "en": "Javan Mongoose (subspecies orientalis)"
+ },
+ {
+  "cn": "爪哇獴（佩尼恩苏尔埃亚种）",
+  "en": "Javan Mongoose (subspecies peninsulae)"
+ },
+ {
+  "cn": "爪哇獴（佩拉克恩西斯亚种）",
+  "en": "Javan Mongoose (subspecies perakensis)"
+ },
+ {
+  "cn": "爪哇獴（拉弗莱斯伊亚种）",
+  "en": "Javan Mongoose (subspecies rafflesii)"
+ },
+ {
+  "cn": "爪哇獴（鲁布里弗罗恩斯亚种）",
+  "en": "Javan Mongoose (subspecies rubrifrons)"
+ },
+ {
+  "cn": "爪哇獴（西阿姆恩西斯亚种）",
+  "en": "Javan Mongoose (subspecies siamensis)"
+ },
+ {
+  "cn": "爪哇獴（特杰拉帕伊亚种）",
+  "en": "Javan Mongoose (subspecies tjerapai)"
+ },
+ {
+  "cn": "白尾獴（指名亚种）",
+  "en": "White-tailed Mongoose (nominate subspecies)"
+ },
+ {
+  "cn": "东非白尾獴",
+  "en": "East African White-tailed Mongoose"
+ },
+ {
+  "cn": "白尾獴（格拉恩迪斯亚种）",
+  "en": "White-tailed Mongoose (subspecies grandis)"
+ },
+ {
+  "cn": "白尾獴（哈阿格内里亚种）",
+  "en": "White-tailed Mongoose (subspecies haagneri)"
+ },
+ {
+  "cn": "白尾獴（伊贝阿纳亚种）",
+  "en": "White-tailed Mongoose (subspecies ibeana)"
+ },
+ {
+  "cn": "白尾獴（洛阿恩德埃亚种）",
+  "en": "White-tailed Mongoose (subspecies loandae)"
+ },
+ {
+  "cn": "白尾獴（洛埃姆波亚种）",
+  "en": "White-tailed Mongoose (subspecies loempo)"
+ },
+ {
+  "cn": "埃及獴（指名亚种）",
+  "en": "Egyptian Mongoose (nominate subspecies)"
+ },
+ {
+  "cn": "伊比利亚埃及獴",
+  "en": "Iberian Egyptian Mongoose"
+ },
+ {
+  "cn": "埃及獴（艾托斯亚种）",
+  "en": "Egyptian Mongoose (subspecies aithos)"
+ },
+ {
+  "cn": "埃及獴（阿恩戈尔恩西斯亚种）",
+  "en": "Egyptian Mongoose (subspecies angolensis)"
+ },
+ {
+  "cn": "埃及獴（卡费尔亚种）",
+  "en": "Egyptian Mongoose (subspecies cafer)"
+ },
+ {
+  "cn": "埃及獴（塞恩特拉利斯亚种）",
+  "en": "Egyptian Mongoose (subspecies centralis)"
+ },
+ {
+  "cn": "埃及獴（夫内斯图斯亚种）",
+  "en": "Egyptian Mongoose (subspecies funestus)"
+ },
+ {
+  "cn": "埃及獴（马巴比恩西斯亚种）",
+  "en": "Egyptian Mongoose (subspecies mababiensis)"
+ },
+ {
+  "cn": "埃及獴（梅索斯亚种）",
+  "en": "Egyptian Mongoose (subspecies mesos)"
+ },
+ {
+  "cn": "埃及獴（努米迪库斯亚种）",
+  "en": "Egyptian Mongoose (subspecies numidicus)"
+ },
+ {
+  "cn": "埃及獴（奥西德恩塔利斯亚种）",
+  "en": "Egyptian Mongoose (subspecies occidentalis)"
+ },
+ {
+  "cn": "埃及獴（帕尔维德恩斯亚种）",
+  "en": "Egyptian Mongoose (subspecies parvidens)"
+ },
+ {
+  "cn": "埃及獴（萨比恩西斯亚种）",
+  "en": "Egyptian Mongoose (subspecies sabiensis)"
+ },
+ {
+  "cn": "埃及獴（萨恩格罗尼齐亚种）",
+  "en": "Egyptian Mongoose (subspecies sangronizi)"
+ },
+ {
+  "cn": "细尾獴（卡努斯亚种）",
+  "en": "Slender Mongoose (subspecies canus)"
+ },
+ {
+  "cn": "细尾獴（卡乌伊亚种）",
+  "en": "Slender Mongoose (subspecies cauui)"
+ },
+ {
+  "cn": "细尾獴（达西尔瓦伊亚种）",
+  "en": "Slender Mongoose (subspecies dasilvai)"
+ },
+ {
+  "cn": "细尾獴（德恩蒂费尔亚种）",
+  "en": "Slender Mongoose (subspecies dentifer)"
+ },
+ {
+  "cn": "细尾獴（加尔布斯亚种）",
+  "en": "Slender Mongoose (subspecies galbus)"
+ },
+ {
+  "cn": "细尾獴（格拉西利斯亚种）",
+  "en": "Slender Mongoose (subspecies gracilis)"
+ },
+ {
+  "cn": "细尾獴（格拉恩特伊亚种）",
+  "en": "Slender Mongoose (subspecies grantii)"
+ },
+ {
+  "cn": "细尾獴（伊贝埃亚种）",
+  "en": "Slender Mongoose (subspecies ibeae)"
+ },
+ {
+  "cn": "细尾獴（伊格尼图斯亚种）",
+  "en": "Slender Mongoose (subspecies ignitus)"
+ },
+ {
+  "cn": "细尾獴（拉恩卡斯特里亚种）",
+  "en": "Slender Mongoose (subspecies lancasteri)"
+ },
+ {
+  "cn": "细尾獴（梅拉努鲁斯亚种）",
+  "en": "Slender Mongoose (subspecies melanurus)"
+ },
+ {
+  "cn": "细尾獴（莫萨姆比库斯亚种）",
+  "en": "Slender Mongoose (subspecies mossambicus)"
+ },
+ {
+  "cn": "细尾獴（穆斯特拉亚种）",
+  "en": "Slender Mongoose (subspecies mustela)"
+ },
+ {
+  "cn": "细尾獴（穆特吉格拉亚种）",
+  "en": "Slender Mongoose (subspecies mutgigella)"
+ },
+ {
+  "cn": "细尾獴（奥雷斯特斯亚种）",
+  "en": "Slender Mongoose (subspecies orestes)"
+ },
+ {
+  "cn": "细尾獴（帕尔维佩斯亚种）",
+  "en": "Slender Mongoose (subspecies parvipes)"
+ },
+ {
+  "cn": "细尾獴（福埃尼库鲁斯亚种）",
+  "en": "Slender Mongoose (subspecies phoenicurus)"
+ },
+ {
+  "cn": "细尾獴（普罗特乌斯亚种）",
+  "en": "Slender Mongoose (subspecies proteus)"
+ },
+ {
+  "cn": "细尾獴（雷恩迪利斯亚种）",
+  "en": "Slender Mongoose (subspecies rendilis)"
+ },
+ {
+  "cn": "细尾獴（鲁费斯塞恩斯亚种）",
+  "en": "Slender Mongoose (subspecies rufescens)"
+ },
+ {
+  "cn": "细尾獴（萨哈尔埃亚种）",
+  "en": "Slender Mongoose (subspecies saharae)"
+ },
+ {
+  "cn": "细尾獴（指名亚种）",
+  "en": "Slender Mongoose (nominate subspecies)"
+ },
+ {
+  "cn": "细尾獴（斯瓦利乌斯亚种）",
+  "en": "Slender Mongoose (subspecies swalius)"
+ },
+ {
+  "cn": "细尾獴（斯维恩伊亚种）",
+  "en": "Slender Mongoose (subspecies swinnyi)"
+ },
+ {
+  "cn": "细尾獴（乌加恩德埃亚种）",
+  "en": "Slender Mongoose (subspecies ugandae)"
+ },
+ {
+  "cn": "索马里细尾獴（博卡格伊亚种）",
+  "en": "Somali Slender Mongoose (subspecies bocagei)"
+ }
+]

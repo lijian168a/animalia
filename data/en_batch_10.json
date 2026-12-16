@@ -1,0 +1,644 @@
+[
+ {
+  "cn": "智利臭鼬（吉布索尼亚种）",
+  "la": "Conepatus chinga gibsoni",
+  "parent_en": "Molina's Hog-nosed Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "智利臭鼬（伊恩卡亚种）",
+  "la": "Conepatus chinga inca",
+  "parent_en": "Molina's Hog-nosed Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "智利臭鼬（梅恩多苏斯亚种）",
+  "la": "Conepatus chinga mendosus",
+  "parent_en": "Molina's Hog-nosed Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "智利臭鼬（普罗特乌斯亚种）",
+  "la": "Conepatus chinga proteus",
+  "parent_en": "Molina's Hog-nosed Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "智利臭鼬（雷克斯亚种）",
+  "la": "Conepatus chinga rex",
+  "parent_en": "Molina's Hog-nosed Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "智利臭鼬（苏福卡恩斯亚种）",
+  "la": "Conepatus chinga suffocans",
+  "parent_en": "Molina's Hog-nosed Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "马来臭獾（指名亚种）",
+  "la": "Mydaus javanensis javanensis",
+  "parent_en": "Sunda Stink Badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "马来臭獾（卢西费尔亚种）",
+  "la": "Mydaus javanensis lucifer",
+  "parent_en": "Sunda Stink Badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "马来臭獾（奥卢拉亚种）",
+  "la": "Mydaus javanensis ollula",
+  "parent_en": "Sunda Stink Badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "浣熊（指名亚种）",
+  "la": "Procyon lotor lotor",
+  "parent_en": "Raccoon",
+  "rank": "亚种"
+ },
+ {
+  "cn": "佛罗里达浣熊",
+  "la": "Procyon lotor elucus",
+  "parent_en": "Raccoon",
+  "rank": "亚种"
+ },
+ {
+  "cn": "墨西哥浣熊",
+  "la": "Procyon lotor hernandezii",
+  "parent_en": "Raccoon",
+  "rank": "亚种"
+ },
+ {
+  "cn": "浣熊（奥斯皮卡图斯亚种）",
+  "la": "Procyon lotor auspicatus",
+  "parent_en": "Raccoon",
+  "rank": "亚种"
+ },
+ {
+  "cn": "浣熊（埃克斯塞尔苏斯亚种）",
+  "la": "Procyon lotor excelsus",
+  "parent_en": "Raccoon",
+  "rank": "亚种"
+ },
+ {
+  "cn": "浣熊（夫斯西佩斯亚种）",
+  "la": "Procyon lotor fuscipes",
+  "parent_en": "Raccoon",
+  "rank": "亚种"
+ },
+ {
+  "cn": "浣熊（格洛韦拉莱尼亚种）",
+  "la": "Procyon lotor gloveralleni",
+  "parent_en": "Raccoon",
+  "rank": "亚种"
+ },
+ {
+  "cn": "浣熊（格里内利亚种）",
+  "la": "Procyon lotor grinnelli",
+  "parent_en": "Raccoon",
+  "rank": "亚种"
+ },
+ {
+  "cn": "浣熊（希尔图斯亚种）",
+  "la": "Procyon lotor hirtus",
+  "parent_en": "Raccoon",
+  "rank": "亚种"
+ },
+ {
+  "cn": "浣熊（伊恩卡乌图斯亚种）",
+  "la": "Procyon lotor incautus",
+  "parent_en": "Raccoon",
+  "rank": "亚种"
+ },
+ {
+  "cn": "浣熊（伊内斯佩拉图斯亚种）",
+  "la": "Procyon lotor inesperatus",
+  "parent_en": "Raccoon",
+  "rank": "亚种"
+ },
+ {
+  "cn": "浣熊（伊恩苏拉里斯亚种）",
+  "la": "Procyon lotor insularis",
+  "parent_en": "Raccoon",
+  "rank": "亚种"
+ },
+ {
+  "cn": "浣熊（利托雷乌斯亚种）",
+  "la": "Procyon lotor litoreus",
+  "parent_en": "Raccoon",
+  "rank": "亚种"
+ },
+ {
+  "cn": "浣熊（马里努斯亚种）",
+  "la": "Procyon lotor marinus",
+  "parent_en": "Raccoon",
+  "rank": "亚种"
+ },
+ {
+  "cn": "浣熊（马伊纳尔迪亚种）",
+  "la": "Procyon lotor maynardi",
+  "parent_en": "Raccoon",
+  "rank": "亚种"
+ },
+ {
+  "cn": "浣熊（梅加洛多乌斯亚种）",
+  "la": "Procyon lotor megalodous",
+  "parent_en": "Raccoon",
+  "rank": "亚种"
+ },
+ {
+  "cn": "浣熊（帕西菲库斯亚种）",
+  "la": "Procyon lotor pacificus",
+  "parent_en": "Raccoon",
+  "rank": "亚种"
+ },
+ {
+  "cn": "浣熊（帕利杜斯亚种）",
+  "la": "Procyon lotor pallidus",
+  "parent_en": "Raccoon",
+  "rank": "亚种"
+ },
+ {
+  "cn": "浣熊（普索拉亚种）",
+  "la": "Procyon lotor psora",
+  "parent_en": "Raccoon",
+  "rank": "亚种"
+ },
+ {
+  "cn": "浣熊（普米卢斯亚种）",
+  "la": "Procyon lotor pumilus",
+  "parent_en": "Raccoon",
+  "rank": "亚种"
+ },
+ {
+  "cn": "浣熊（西穆斯亚种）",
+  "la": "Procyon lotor simus",
+  "parent_en": "Raccoon",
+  "rank": "亚种"
+ },
+ {
+  "cn": "浣熊（瓦恩科乌韦尔恩西斯亚种）",
+  "la": "Procyon lotor vancouverensis",
+  "parent_en": "Raccoon",
+  "rank": "亚种"
+ },
+ {
+  "cn": "食蟹浣熊（埃卡托里阿利斯亚种）",
+  "la": "Procyon cancrivorus aequatorialis",
+  "parent_en": "Crab-eating Raccoon",
+  "rank": "亚种"
+ },
+ {
+  "cn": "食蟹浣熊（指名亚种）",
+  "la": "Procyon cancrivorus cancrivorus",
+  "parent_en": "Crab-eating Raccoon",
+  "rank": "亚种"
+ },
+ {
+  "cn": "食蟹浣熊（尼格里佩斯亚种）",
+  "la": "Procyon cancrivorus nigripes",
+  "parent_en": "Crab-eating Raccoon",
+  "rank": "亚种"
+ },
+ {
+  "cn": "食蟹浣熊（帕纳姆恩西斯亚种）",
+  "la": "Procyon cancrivorus panamensis",
+  "parent_en": "Crab-eating Raccoon",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长鼻浣熊（指名亚种）",
+  "la": "Nasua nasua nasua",
+  "parent_en": "South American Coati",
+  "rank": "亚种"
+ },
+ {
+  "cn": "玻利维亚长鼻浣熊",
+  "la": "Nasua nasua boliviensis",
+  "parent_en": "South American Coati",
+  "rank": "亚种"
+ },
+ {
+  "cn": "巴拉圭长鼻浣熊",
+  "la": "Nasua nasua paraguayae",
+  "parent_en": "South American Coati",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长鼻浣熊（阿里卡纳亚种）",
+  "la": "Nasua nasua aricana",
+  "parent_en": "South American Coati",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长鼻浣熊（卡恩达塞亚种）",
+  "la": "Nasua nasua candace",
+  "parent_en": "South American Coati",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长鼻浣熊（西内拉斯塞恩斯亚种）",
+  "la": "Nasua nasua cinerascens",
+  "parent_en": "South American Coati",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长鼻浣熊（多尔萨利斯亚种）",
+  "la": "Nasua nasua dorsalis",
+  "parent_en": "South American Coati",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长鼻浣熊（马恩伊乌姆亚种）",
+  "la": "Nasua nasua manium",
+  "parent_en": "South American Coati",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长鼻浣熊（莫恩塔纳亚种）",
+  "la": "Nasua nasua montana",
+  "parent_en": "South American Coati",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长鼻浣熊（基库阿亚种）",
+  "la": "Nasua nasua quichua",
+  "parent_en": "South American Coati",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长鼻浣熊（索利塔里斯亚种）",
+  "la": "Nasua nasua solitaris",
+  "parent_en": "South American Coati",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长鼻浣熊（斯帕迪塞阿亚种）",
+  "la": "Nasua nasua spadicea",
+  "parent_en": "South American Coati",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长鼻浣熊（维塔亚种）",
+  "la": "Nasua nasua vittata",
+  "parent_en": "South American Coati",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白鼻浣熊（莫拉里斯亚种）",
+  "la": "Nasua narica molaris",
+  "parent_en": "White-nosed Coati",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白鼻浣熊（指名亚种）",
+  "la": "Nasua narica narica",
+  "parent_en": "White-nosed Coati",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白鼻浣熊（内尔索尼亚种）",
+  "la": "Nasua narica nelsoni",
+  "parent_en": "White-nosed Coati",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白鼻浣熊（尤卡塔尼卡亚种）",
+  "la": "Nasua narica yucatanica",
+  "parent_en": "White-nosed Coati",
+  "rank": "亚种"
+ },
+ {
+  "cn": "奥凌戈（赫尔斯赫克奥维特齐亚种）",
+  "la": "Bassaricyon neblina hershkovitzi",
+  "parent_en": "Olinguito",
+  "rank": "亚种"
+ },
+ {
+  "cn": "奥凌戈（指名亚种）",
+  "la": "Bassaricyon neblina neblina",
+  "parent_en": "Olinguito",
+  "rank": "亚种"
+ },
+ {
+  "cn": "奥凌戈（奥斯博尔尼亚种）",
+  "la": "Bassaricyon neblina osborni",
+  "parent_en": "Olinguito",
+  "rank": "亚种"
+ },
+ {
+  "cn": "奥凌戈（鲁贝尔亚种）",
+  "la": "Bassaricyon neblina ruber",
+  "parent_en": "Olinguito",
+  "rank": "亚种"
+ },
+ {
+  "cn": "安第斯犬浣熊（指名亚种）",
+  "la": "Bassaricyon medius medius",
+  "parent_en": "Andean Olingo",
+  "rank": "亚种"
+ },
+ {
+  "cn": "安第斯犬浣熊（奥里诺穆斯亚种）",
+  "la": "Bassaricyon medius orinomus",
+  "parent_en": "Andean Olingo",
+  "rank": "亚种"
+ },
+ {
+  "cn": "巴拿马犬浣熊（指名亚种）",
+  "la": "Bassaricyon alleni alleni",
+  "parent_en": "Allen's Olingo",
+  "rank": "亚种"
+ },
+ {
+  "cn": "巴拿马犬浣熊（贝达尔迪亚种）",
+  "la": "Bassaricyon alleni beddardi",
+  "parent_en": "Allen's Olingo",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蓬尾浣熊（阿里佐恩恩西斯亚种）",
+  "la": "Bassariscus astutus arizonensis",
+  "parent_en": "Ring-tailed Cat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蓬尾浣熊（指名亚种）",
+  "la": "Bassariscus astutus astutus",
+  "parent_en": "Ring-tailed Cat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蓬尾浣熊（博莱伊亚种）",
+  "la": "Bassariscus astutus bolei",
+  "parent_en": "Ring-tailed Cat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蓬尾浣熊（科恩西图斯亚种）",
+  "la": "Bassariscus astutus consitus",
+  "parent_en": "Ring-tailed Cat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蓬尾浣熊（弗拉武斯亚种）",
+  "la": "Bassariscus astutus flavus",
+  "parent_en": "Ring-tailed Cat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蓬尾浣熊（伊恩苏利科拉亚种）",
+  "la": "Bassariscus astutus insulicola",
+  "parent_en": "Ring-tailed Cat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蓬尾浣熊（马克多乌加利亚种）",
+  "la": "Bassariscus astutus macdougalli",
+  "parent_en": "Ring-tailed Cat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蓬尾浣熊（内瓦德恩西斯亚种）",
+  "la": "Bassariscus astutus nevadensis",
+  "parent_en": "Ring-tailed Cat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蓬尾浣熊（奥克塔武斯亚种）",
+  "la": "Bassariscus astutus octavus",
+  "parent_en": "Ring-tailed Cat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蓬尾浣熊（帕尔马里乌斯亚种）",
+  "la": "Bassariscus astutus palmarius",
+  "parent_en": "Ring-tailed Cat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蓬尾浣熊（拉普托尔亚种）",
+  "la": "Bassariscus astutus raptor",
+  "parent_en": "Ring-tailed Cat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蓬尾浣熊（萨克西科拉亚种）",
+  "la": "Bassariscus astutus saxicola",
+  "parent_en": "Ring-tailed Cat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蓬尾浣熊（维莱蒂亚种）",
+  "la": "Bassariscus astutus willetti",
+  "parent_en": "Ring-tailed Cat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蓬尾浣熊（尤马恩恩西斯亚种）",
+  "la": "Bassariscus astutus yumanensis",
+  "parent_en": "Ring-tailed Cat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "中美洲环尾浣熊（拉特拉恩斯亚种）",
+  "la": "Bassariscus sumichrasti latrans",
+  "parent_en": "Cacomistle",
+  "rank": "亚种"
+ },
+ {
+  "cn": "中美洲环尾浣熊（诺蒂努斯亚种）",
+  "la": "Bassariscus sumichrasti notinus",
+  "parent_en": "Cacomistle",
+  "rank": "亚种"
+ },
+ {
+  "cn": "中美洲环尾浣熊（奥阿克萨克恩西斯亚种）",
+  "la": "Bassariscus sumichrasti oaxacensis",
+  "parent_en": "Cacomistle",
+  "rank": "亚种"
+ },
+ {
+  "cn": "中美洲环尾浣熊（指名亚种）",
+  "la": "Bassariscus sumichrasti sumichrasti",
+  "parent_en": "Cacomistle",
+  "rank": "亚种"
+ },
+ {
+  "cn": "中美洲环尾浣熊（瓦里阿比利斯亚种）",
+  "la": "Bassariscus sumichrasti variabilis",
+  "parent_en": "Cacomistle",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蜜熊（指名亚种）",
+  "la": "Potos flavus flavus",
+  "parent_en": "Kinkajou",
+  "rank": "亚种"
+ },
+ {
+  "cn": "中美蜜熊",
+  "la": "Potos flavus chiriquensis",
+  "parent_en": "Kinkajou",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蜜熊（卡帕德恩西斯亚种）",
+  "la": "Potos flavus chapadensis",
+  "parent_en": "Kinkajou",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蜜熊（梅加洛图斯亚种）",
+  "la": "Potos flavus megalotus",
+  "parent_en": "Kinkajou",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蜜熊（梅里德恩西斯亚种）",
+  "la": "Potos flavus meridensis",
+  "parent_en": "Kinkajou",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蜜熊（莫德斯图斯亚种）",
+  "la": "Potos flavus modestus",
+  "parent_en": "Kinkajou",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蜜熊（诺克图尔努斯亚种）",
+  "la": "Potos flavus nocturnus",
+  "parent_en": "Kinkajou",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蜜熊（普雷赫恩西利斯亚种）",
+  "la": "Potos flavus prehensilis",
+  "parent_en": "Kinkajou",
+  "rank": "亚种"
+ },
+ {
+  "cn": "小熊猫（指名亚种）",
+  "la": "Ailurus fulgens fulgens",
+  "parent_en": "Red Panda",
+  "rank": "亚种"
+ },
+ {
+  "cn": "西部北海狮",
+  "la": "Eumetopias jubatus jubatus",
+  "parent_en": "Steller Sea Lion",
+  "rank": "亚种"
+ },
+ {
+  "cn": "东部北海狮",
+  "la": "Eumetopias jubatus monteriensis",
+  "parent_en": "Steller Sea Lion",
+  "rank": "亚种"
+ },
+ {
+  "cn": "海狗（指名亚种）",
+  "la": "Callorhinus ursinus ursinus",
+  "parent_en": "Northern Fur Seal",
+  "rank": "亚种"
+ },
+ {
+  "cn": "阿拉斯加海狗",
+  "la": "Callorhinus ursinus alascanus",
+  "parent_en": "Northern Fur Seal",
+  "rank": "亚种"
+ },
+ {
+  "cn": "南非海狗（多里费鲁斯亚种）",
+  "la": "Arctocephalus pusillus doriferus",
+  "parent_en": "Cape Fur Seal",
+  "rank": "亚种"
+ },
+ {
+  "cn": "南非海狗（指名亚种）",
+  "la": "Arctocephalus pusillus pusillus",
+  "parent_en": "Cape Fur Seal",
+  "rank": "亚种"
+ },
+ {
+  "cn": "太平洋海象",
+  "la": "Odobenus rosmarus divergens",
+  "parent_en": "Walrus",
+  "rank": "亚种"
+ },
+ {
+  "cn": "大西洋海象",
+  "la": "Odobenus rosmarus rosmarus",
+  "parent_en": "Walrus",
+  "rank": "亚种"
+ },
+ {
+  "cn": "港海豹（梅洛恩埃亚种）",
+  "la": "Phoca vitulina mellonae",
+  "parent_en": "Harbour Seal",
+  "rank": "亚种"
+ },
+ {
+  "cn": "港海豹（里卡尔德伊亚种）",
+  "la": "Phoca vitulina richardii",
+  "parent_en": "Harbour Seal",
+  "rank": "亚种"
+ },
+ {
+  "cn": "港海豹（指名亚种）",
+  "la": "Phoca vitulina vitulina",
+  "parent_en": "Harbour Seal",
+  "rank": "亚种"
+ },
+ {
+  "cn": "环斑海豹（指名亚种）",
+  "la": "Pusa hispida hispida",
+  "parent_en": "Ringed Seal",
+  "rank": "亚种"
+ },
+ {
+  "cn": "波的尼亚环斑海豹",
+  "la": "Pusa hispida botnica",
+  "parent_en": "Ringed Seal",
+  "rank": "亚种"
+ },
+ {
+  "cn": "拉多加环斑海豹",
+  "la": "Pusa hispida ladogensis",
+  "parent_en": "Ringed Seal",
+  "rank": "亚种"
+ },
+ {
+  "cn": "鄂霍次克环斑海豹",
+  "la": "Pusa hispida ochotensis",
+  "parent_en": "Ringed Seal",
+  "rank": "亚种"
+ },
+ {
+  "cn": "髯海豹（指名亚种）",
+  "la": "Erignathus barbatus barbatus",
+  "parent_en": "Bearded Seal",
+  "rank": "亚种"
+ },
+ {
+  "cn": "髯海豹（纳乌蒂库斯亚种）",
+  "la": "Erignathus barbatus nauticus",
+  "parent_en": "Bearded Seal",
+  "rank": "亚种"
+ },
+ {
+  "cn": "灰海豹（阿特拉恩蒂库斯亚种）",
+  "la": "Halichoerus grypus atlanticus",
+  "parent_en": "Grey Seal",
+  "rank": "亚种"
+ },
+ {
+  "cn": "灰海豹（指名亚种）",
+  "la": "Halichoerus grypus grypus",
+  "parent_en": "Grey Seal",
+  "rank": "亚种"
+ }
+]

@@ -1,0 +1,692 @@
+[
+ {
+  "cn": "果子狸（沃罗乌格托尼亚种）",
+  "la": "Paguma larvata wroughtoni",
+  "parent_en": "Masked Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "熊狸（阿尔比弗罗恩斯亚种）",
+  "la": "Arctictis binturong albifrons",
+  "parent_en": "Binturong",
+  "rank": "亚种"
+ },
+ {
+  "cn": "熊狸（指名亚种）",
+  "la": "Arctictis binturong binturong",
+  "parent_en": "Binturong",
+  "rank": "亚种"
+ },
+ {
+  "cn": "熊狸（凯尔克赫奥韦尼亚种）",
+  "la": "Arctictis binturong kerkhoveni",
+  "parent_en": "Binturong",
+  "rank": "亚种"
+ },
+ {
+  "cn": "熊狸（梅恩格拉恩西斯亚种）",
+  "la": "Arctictis binturong menglaensis",
+  "parent_en": "Binturong",
+  "rank": "亚种"
+ },
+ {
+  "cn": "熊狸（佩尼西拉塔亚种）",
+  "la": "Arctictis binturong penicillata",
+  "parent_en": "Binturong",
+  "rank": "亚种"
+ },
+ {
+  "cn": "熊狸（沃希特伊亚种）",
+  "la": "Arctictis binturong whitei",
+  "parent_en": "Binturong",
+  "rank": "亚种"
+ },
+ {
+  "cn": "小齿狸（巴恩卡纳亚种）",
+  "la": "Arctogalidia trivirgata bancana",
+  "parent_en": "Small-toothed Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "小齿狸（夫斯卡亚种）",
+  "la": "Arctogalidia trivirgata fusca",
+  "parent_en": "Small-toothed Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "小齿狸（伊诺尔纳塔亚种）",
+  "la": "Arctogalidia trivirgata inornata",
+  "parent_en": "Small-toothed Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "小齿狸（莱乌科蒂斯亚种）",
+  "la": "Arctogalidia trivirgata leucotis",
+  "parent_en": "Small-toothed Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "小齿狸（马克拉亚种）",
+  "la": "Arctogalidia trivirgata macra",
+  "parent_en": "Small-toothed Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "小齿狸（马乔尔亚种）",
+  "la": "Arctogalidia trivirgata major",
+  "parent_en": "Small-toothed Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "小齿狸（米尔西亚种）",
+  "la": "Arctogalidia trivirgata millsi",
+  "parent_en": "Small-toothed Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "小齿狸（米诺尔亚种）",
+  "la": "Arctogalidia trivirgata minor",
+  "parent_en": "Small-toothed Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "小齿狸（西姆普莱克斯亚种）",
+  "la": "Arctogalidia trivirgata simplex",
+  "parent_en": "Small-toothed Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "小齿狸（斯蒂格马蒂卡亚种）",
+  "la": "Arctogalidia trivirgata stigmatica",
+  "parent_en": "Small-toothed Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "小齿狸（苏马特拉纳亚种）",
+  "la": "Arctogalidia trivirgata sumatrana",
+  "parent_en": "Small-toothed Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "小齿狸（蒂恩吉阿亚种）",
+  "la": "Arctogalidia trivirgata tingia",
+  "parent_en": "Small-toothed Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "小齿狸（特里利内阿塔亚种）",
+  "la": "Arctogalidia trivirgata trilineata",
+  "parent_en": "Small-toothed Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "小齿狸（指名亚种）",
+  "la": "Arctogalidia trivirgata trivirgata",
+  "parent_en": "Small-toothed Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "缟灵猫（博伊埃伊亚种）",
+  "la": "Hemigalus derbyanus boiei",
+  "parent_en": "Banded Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "缟灵猫（指名亚种）",
+  "la": "Hemigalus derbyanus derbyanus",
+  "parent_en": "Banded Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "缟灵猫（米诺尔亚种）",
+  "la": "Hemigalus derbyanus minor",
+  "parent_en": "Banded Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "缟灵猫（西波拉亚种）",
+  "la": "Hemigalus derbyanus sipora",
+  "parent_en": "Banded Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狐獴（指名亚种）",
+  "la": "Suricata suricatta suricatta",
+  "parent_en": "Meerkat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "安哥拉狐獴",
+  "la": "Suricata suricatta iona",
+  "parent_en": "Meerkat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狐獴（马尔乔里埃亚种）",
+  "la": "Suricata suricatta marjoriae",
+  "parent_en": "Meerkat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "印度獴（指名亚种）",
+  "la": "Urva edwardsii edwardsii",
+  "parent_en": "Indian Grey Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "斯里兰卡獴",
+  "la": "Urva edwardsii lanka",
+  "parent_en": "Indian Grey Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "印度獴（费鲁吉内阿亚种）",
+  "la": "Urva edwardsii ferruginea",
+  "parent_en": "Indian Grey Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "印度獴（莫恩塔纳亚种）",
+  "la": "Urva edwardsii montana",
+  "parent_en": "Indian Grey Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "印度獴（恩尤拉亚种）",
+  "la": "Urva edwardsii nyula",
+  "parent_en": "Indian Grey Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "红颊獴（指名亚种）",
+  "la": "Urva auropunctata auropunctata",
+  "parent_en": "Small Indian Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "东南亚红颊獴",
+  "la": "Urva auropunctata birmanica",
+  "parent_en": "Small Indian Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "红颊獴（帕利佩斯亚种）",
+  "la": "Urva auropunctata pallipes",
+  "parent_en": "Small Indian Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "红颊獴（帕卢斯特里斯亚种）",
+  "la": "Urva auropunctata palustris",
+  "parent_en": "Small Indian Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蟹獴（阿纳姆恩西斯亚种）",
+  "la": "Urva urva annamensis",
+  "parent_en": "Crab-eating Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蟹獴（福尔莫萨纳亚种）",
+  "la": "Urva urva formosana",
+  "parent_en": "Crab-eating Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蟹獴（西恩恩西斯亚种）",
+  "la": "Urva urva sinensis",
+  "parent_en": "Crab-eating Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蟹獴（指名亚种）",
+  "la": "Urva urva urva",
+  "parent_en": "Crab-eating Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤獴（指名亚种）",
+  "la": "Urva smithii smithii",
+  "parent_en": "Ruddy Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤獴（特伊斯阿努拉亚种）",
+  "la": "Urva smithii thysanura",
+  "parent_en": "Ruddy Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤獴（泽伊拉尼阿亚种）",
+  "la": "Urva smithii zeylania",
+  "parent_en": "Ruddy Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狼獴（帕拉瓦纳亚种）",
+  "la": "Urva semitorquata palawana",
+  "parent_en": "Collared Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狼獴（帕尔瓦亚种）",
+  "la": "Urva semitorquata parva",
+  "parent_en": "Collared Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狼獴（指名亚种）",
+  "la": "Urva semitorquata semitorquata",
+  "parent_en": "Collared Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狼獴（乌尼福尔米斯亚种）",
+  "la": "Urva semitorquata uniformis",
+  "parent_en": "Collared Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "短尾獴（指名亚种）",
+  "la": "Urva brachyurus brachyurus",
+  "parent_en": "Short-tailed Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "短尾獴（贾瓦恩恩西斯亚种）",
+  "la": "Urva brachyurus javanensis",
+  "parent_en": "Short-tailed Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "短尾獴（拉贾赫亚种）",
+  "la": "Urva brachyurus rajah",
+  "parent_en": "Short-tailed Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "短尾獴（苏马特里阿亚种）",
+  "la": "Urva brachyurus sumatria",
+  "parent_en": "Short-tailed Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "褐獴（弗拉维德恩斯亚种）",
+  "la": "Urva fusca flavidens",
+  "parent_en": "Indian Brown Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "褐獴（指名亚种）",
+  "la": "Urva fusca fusca",
+  "parent_en": "Indian Brown Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "褐獴（马卡尔蒂埃亚种）",
+  "la": "Urva fusca maccarthiae",
+  "parent_en": "Indian Brown Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "褐獴（鲁比迪奥尔亚种）",
+  "la": "Urva fusca rubidior",
+  "parent_en": "Indian Brown Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "褐獴（西卡塔亚种）",
+  "la": "Urva fusca siccata",
+  "parent_en": "Indian Brown Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "条纹颈獴（伊诺尔纳塔亚种）",
+  "la": "Urva vitticollis inornata",
+  "parent_en": "Stripe-necked Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "条纹颈獴（指名亚种）",
+  "la": "Urva vitticollis vitticollis",
+  "parent_en": "Stripe-necked Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "爪哇獴（埃克西利斯亚种）",
+  "la": "Urva javanica exilis",
+  "parent_en": "Javan Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "爪哇獴（指名亚种）",
+  "la": "Urva javanica javanica",
+  "parent_en": "Javan Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "爪哇獴（奥里埃恩塔利斯亚种）",
+  "la": "Urva javanica orientalis",
+  "parent_en": "Javan Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "爪哇獴（佩尼恩苏尔埃亚种）",
+  "la": "Urva javanica peninsulae",
+  "parent_en": "Javan Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "爪哇獴（佩拉克恩西斯亚种）",
+  "la": "Urva javanica perakensis",
+  "parent_en": "Javan Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "爪哇獴（拉弗莱斯伊亚种）",
+  "la": "Urva javanica rafflesii",
+  "parent_en": "Javan Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "爪哇獴（鲁布里弗罗恩斯亚种）",
+  "la": "Urva javanica rubrifrons",
+  "parent_en": "Javan Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "爪哇獴（西阿姆恩西斯亚种）",
+  "la": "Urva javanica siamensis",
+  "parent_en": "Javan Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "爪哇獴（特杰拉帕伊亚种）",
+  "la": "Urva javanica tjerapai",
+  "parent_en": "Javan Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白尾獴（指名亚种）",
+  "la": "Ichneumia albicauda albicauda",
+  "parent_en": "White-tailed Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "东非白尾獴",
+  "la": "Ichneumia albicauda dialeucos",
+  "parent_en": "White-tailed Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白尾獴（格拉恩迪斯亚种）",
+  "la": "Ichneumia albicauda grandis",
+  "parent_en": "White-tailed Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白尾獴（哈阿格内里亚种）",
+  "la": "Ichneumia albicauda haagneri",
+  "parent_en": "White-tailed Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白尾獴（伊贝阿纳亚种）",
+  "la": "Ichneumia albicauda ibeana",
+  "parent_en": "White-tailed Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白尾獴（洛阿恩德埃亚种）",
+  "la": "Ichneumia albicauda loandae",
+  "parent_en": "White-tailed Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白尾獴（洛埃姆波亚种）",
+  "la": "Ichneumia albicauda loempo",
+  "parent_en": "White-tailed Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "埃及獴（指名亚种）",
+  "la": "Herpestes ichneumon ichneumon",
+  "parent_en": "Egyptian Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "伊比利亚埃及獴",
+  "la": "Herpestes ichneumon widdringtonii",
+  "parent_en": "Egyptian Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "埃及獴（艾托斯亚种）",
+  "la": "Herpestes ichneumon aithos",
+  "parent_en": "Egyptian Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "埃及獴（阿恩戈尔恩西斯亚种）",
+  "la": "Herpestes ichneumon angolensis",
+  "parent_en": "Egyptian Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "埃及獴（卡费尔亚种）",
+  "la": "Herpestes ichneumon cafer",
+  "parent_en": "Egyptian Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "埃及獴（塞恩特拉利斯亚种）",
+  "la": "Herpestes ichneumon centralis",
+  "parent_en": "Egyptian Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "埃及獴（夫内斯图斯亚种）",
+  "la": "Herpestes ichneumon funestus",
+  "parent_en": "Egyptian Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "埃及獴（马巴比恩西斯亚种）",
+  "la": "Herpestes ichneumon mababiensis",
+  "parent_en": "Egyptian Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "埃及獴（梅索斯亚种）",
+  "la": "Herpestes ichneumon mesos",
+  "parent_en": "Egyptian Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "埃及獴（努米迪库斯亚种）",
+  "la": "Herpestes ichneumon numidicus",
+  "parent_en": "Egyptian Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "埃及獴（奥西德恩塔利斯亚种）",
+  "la": "Herpestes ichneumon occidentalis",
+  "parent_en": "Egyptian Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "埃及獴（帕尔维德恩斯亚种）",
+  "la": "Herpestes ichneumon parvidens",
+  "parent_en": "Egyptian Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "埃及獴（萨比恩西斯亚种）",
+  "la": "Herpestes ichneumon sabiensis",
+  "parent_en": "Egyptian Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "埃及獴（萨恩格罗尼齐亚种）",
+  "la": "Herpestes ichneumon sangronizi",
+  "parent_en": "Egyptian Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "细尾獴（卡努斯亚种）",
+  "la": "Herpestes sanguineus canus",
+  "parent_en": "Slender Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "细尾獴（卡乌伊亚种）",
+  "la": "Herpestes sanguineus cauui",
+  "parent_en": "Slender Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "细尾獴（达西尔瓦伊亚种）",
+  "la": "Herpestes sanguineus dasilvai",
+  "parent_en": "Slender Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "细尾獴（德恩蒂费尔亚种）",
+  "la": "Herpestes sanguineus dentifer",
+  "parent_en": "Slender Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "细尾獴（加尔布斯亚种）",
+  "la": "Herpestes sanguineus galbus",
+  "parent_en": "Slender Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "细尾獴（格拉西利斯亚种）",
+  "la": "Herpestes sanguineus gracilis",
+  "parent_en": "Slender Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "细尾獴（格拉恩特伊亚种）",
+  "la": "Herpestes sanguineus grantii",
+  "parent_en": "Slender Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "细尾獴（伊贝埃亚种）",
+  "la": "Herpestes sanguineus ibeae",
+  "parent_en": "Slender Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "细尾獴（伊格尼图斯亚种）",
+  "la": "Herpestes sanguineus ignitus",
+  "parent_en": "Slender Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "细尾獴（拉恩卡斯特里亚种）",
+  "la": "Herpestes sanguineus lancasteri",
+  "parent_en": "Slender Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "细尾獴（梅拉努鲁斯亚种）",
+  "la": "Herpestes sanguineus melanurus",
+  "parent_en": "Slender Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "细尾獴（莫萨姆比库斯亚种）",
+  "la": "Herpestes sanguineus mossambicus",
+  "parent_en": "Slender Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "细尾獴（穆斯特拉亚种）",
+  "la": "Herpestes sanguineus mustela",
+  "parent_en": "Slender Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "细尾獴（穆特吉格拉亚种）",
+  "la": "Herpestes sanguineus mutgigella",
+  "parent_en": "Slender Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "细尾獴（奥雷斯特斯亚种）",
+  "la": "Herpestes sanguineus orestes",
+  "parent_en": "Slender Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "细尾獴（帕尔维佩斯亚种）",
+  "la": "Herpestes sanguineus parvipes",
+  "parent_en": "Slender Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "细尾獴（福埃尼库鲁斯亚种）",
+  "la": "Herpestes sanguineus phoenicurus",
+  "parent_en": "Slender Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "细尾獴（普罗特乌斯亚种）",
+  "la": "Herpestes sanguineus proteus",
+  "parent_en": "Slender Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "细尾獴（雷恩迪利斯亚种）",
+  "la": "Herpestes sanguineus rendilis",
+  "parent_en": "Slender Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "细尾獴（鲁费斯塞恩斯亚种）",
+  "la": "Herpestes sanguineus rufescens",
+  "parent_en": "Slender Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "细尾獴（萨哈尔埃亚种）",
+  "la": "Herpestes sanguineus saharae",
+  "parent_en": "Slender Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "细尾獴（指名亚种）",
+  "la": "Herpestes sanguineus sanguineus",
+  "parent_en": "Slender Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "细尾獴（斯瓦利乌斯亚种）",
+  "la": "Herpestes sanguineus swalius",
+  "parent_en": "Slender Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "细尾獴（斯维恩伊亚种）",
+  "la": "Herpestes sanguineus swinnyi",
+  "parent_en": "Slender Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "细尾獴（乌加恩德埃亚种）",
+  "la": "Herpestes sanguineus ugandae",
+  "parent_en": "Slender Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "索马里细尾獴（博卡格伊亚种）",
+  "la": "Herpestes ochraceus bocagei",
+  "parent_en": "Somali Slender Mongoose",
+  "rank": "亚种"
+ }
+]

@@ -1,0 +1,5 @@
+# 核心构建（build_carnivora_html.py / build_deploy.py）
+pypinyin>=0.49
+
+# 可选：图片导入、图标/预览生成
+Pillow>=10.0

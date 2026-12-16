@@ -1,0 +1,6854 @@
+[
+ {
+  "cn": "亚洲金猫（指名亚种）",
+  "la": "Catopuma temminckii temminckii",
+  "parent_en": "Asian Golden Cat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "苏门答腊金猫",
+  "la": "Catopuma temminckii sumatrana",
+  "parent_en": "Asian Golden Cat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狞猫（指名亚种）",
+  "la": "Caracal caracal caracal",
+  "parent_en": "Caracal",
+  "rank": "亚种"
+ },
+ {
+  "cn": "亚洲狞猫",
+  "la": "Caracal caracal schmitzi",
+  "parent_en": "Caracal",
+  "rank": "亚种"
+ },
+ {
+  "cn": "西非狞猫",
+  "la": "Caracal caracal poecilotis",
+  "parent_en": "Caracal",
+  "rank": "亚种"
+ },
+ {
+  "cn": "豹猫（指名亚种）",
+  "la": "Prionailurus bengalensis bengalensis",
+  "parent_en": "Leopard Cat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "中华豹猫",
+  "la": "Prionailurus bengalensis chinensis",
+  "parent_en": "Leopard Cat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "台湾豹猫",
+  "la": "Prionailurus bengalensis horsfieldii",
+  "parent_en": "Leopard Cat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "菲律宾豹猫",
+  "la": "Prionailurus bengalensis rabori",
+  "parent_en": "Leopard Cat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "渔猫（指名亚种）",
+  "la": "Prionailurus viverrinus viverrinus",
+  "parent_en": "Fishing Cat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "爪哇渔猫",
+  "la": "Prionailurus viverrinus rhizophoreus",
+  "parent_en": "Fishing Cat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "扁头猫（指名亚种）",
+  "la": "Prionailurus planiceps planiceps",
+  "parent_en": "Flat-headed Cat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "婆罗洲扁头猫",
+  "la": "Prionailurus planiceps borneoensis",
+  "parent_en": "Flat-headed Cat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "锈斑猫（指名亚种）",
+  "la": "Prionailurus rubiginosus rubiginosus",
+  "parent_en": "Rusty-spotted Cat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "斯里兰卡锈斑猫",
+  "la": "Prionailurus rubiginosus phillipsi",
+  "parent_en": "Rusty-spotted Cat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "黑足猫（指名亚种）",
+  "la": "Felis nigripes nigripes",
+  "parent_en": "Black-footed Cat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "卡拉哈里黑足猫",
+  "la": "Felis nigripes thomasi",
+  "parent_en": "Black-footed Cat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "丛林猫（指名亚种）",
+  "la": "Felis chaus chaus",
+  "parent_en": "Jungle Cat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "印度丛林猫",
+  "la": "Felis chaus affinis",
+  "parent_en": "Jungle Cat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "东南亚丛林猫",
+  "la": "Felis chaus fulvidina",
+  "parent_en": "Jungle Cat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "恐鬣狗",
+  "la": "Dinocrocuta gigantea",
+  "parent_en": "",
+  "rank": "种"
+ },
+ {
+  "cn": "中鬣狗",
+  "la": "Ictitherium viverrinum",
+  "parent_en": "",
+  "rank": "种"
+ },
+ {
+  "cn": "大灵猫（指名亚种）",
+  "la": "Viverra zibetha zibetha",
+  "parent_en": "Large Indian Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "印支大灵猫",
+  "la": "Viverra zibetha picta",
+  "parent_en": "Large Indian Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "大灵猫（阿斯赫特奥尼亚种）",
+  "la": "Viverra zibetha ashtoni",
+  "parent_en": "Large Indian Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "大灵猫（哈伊纳亚种）",
+  "la": "Viverra zibetha hainana",
+  "parent_en": "Large Indian Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "大灵猫（普鲁伊诺萨亚种）",
+  "la": "Viverra zibetha pruinosa",
+  "parent_en": "Large Indian Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "马来灵猫（拉恩卡夫恩西斯亚种）",
+  "la": "Viverra tangalunga lancavensis",
+  "parent_en": "Malayan Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "马来灵猫（指名亚种）",
+  "la": "Viverra tangalunga tangalunga",
+  "parent_en": "Malayan Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "小灵猫（指名亚种）",
+  "la": "Viverricula indica indica",
+  "parent_en": "Small Indian Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "中国小灵猫",
+  "la": "Viverricula indica pallida",
+  "parent_en": "Small Indian Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "泰国小灵猫",
+  "la": "Viverricula indica thai",
+  "parent_en": "Small Indian Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "小灵猫（阿特基恩恩西斯亚种）",
+  "la": "Viverricula indica atchinensis",
+  "parent_en": "Small Indian Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "小灵猫（巴利恩西斯亚种）",
+  "la": "Viverricula indica baliensis",
+  "parent_en": "Small Indian Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "小灵猫（巴普蒂斯特埃亚种）",
+  "la": "Viverricula indica baptistae",
+  "parent_en": "Small Indian Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "小灵猫（贝恩加尔恩西斯亚种）",
+  "la": "Viverricula indica bengalensis",
+  "parent_en": "Small Indian Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "小灵猫（德塞尔蒂亚种）",
+  "la": "Viverricula indica deserti",
+  "parent_en": "Small Indian Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "小灵猫（克洛西亚种）",
+  "la": "Viverricula indica klossi",
+  "parent_en": "Small Indian Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "小灵猫（马约里亚种）",
+  "la": "Viverricula indica mayori",
+  "parent_en": "Small Indian Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "小灵猫（穆里阿夫恩西斯亚种）",
+  "la": "Viverricula indica muriavensis",
+  "parent_en": "Small Indian Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "小灵猫（拉塞亚种）",
+  "la": "Viverricula indica rasse",
+  "parent_en": "Small Indian Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "小灵猫（斯克莱格尔伊亚种）",
+  "la": "Viverricula indica schlegelii",
+  "parent_en": "Small Indian Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "小灵猫（韦尔西亚种）",
+  "la": "Viverricula indica wellsi",
+  "parent_en": "Small Indian Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "非洲灵猫（指名亚种）",
+  "la": "Civettictis civetta civetta",
+  "parent_en": "African Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "南非非洲灵猫",
+  "la": "Civettictis civetta australis",
+  "parent_en": "African Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "非洲灵猫（科恩吉卡亚种）",
+  "la": "Civettictis civetta congica",
+  "parent_en": "African Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "非洲灵猫（帕乌利亚种）",
+  "la": "Civettictis civetta pauli",
+  "parent_en": "African Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "非洲灵猫（斯克沃阿尔齐亚种）",
+  "la": "Civettictis civetta schwarzi",
+  "parent_en": "African Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "非洲灵猫（沃尔克姆阿尼亚种）",
+  "la": "Civettictis civetta volkmanni",
+  "parent_en": "African Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "非洲獛（阿弗拉亚种）",
+  "la": "Genetta genetta afra",
+  "parent_en": "Common Genet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "非洲獛（多恩加拉纳亚种）",
+  "la": "Genetta genetta dongalana",
+  "parent_en": "Common Genet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "非洲獛（指名亚种）",
+  "la": "Genetta genetta genetta",
+  "parent_en": "Common Genet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "非洲獛（普尔克拉亚种）",
+  "la": "Genetta genetta pulchra",
+  "parent_en": "Common Genet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "非洲獛（塞内加尔恩西斯亚种）",
+  "la": "Genetta genetta senegalensis",
+  "parent_en": "Common Genet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "大斑獛（梅蒂亚种）",
+  "la": "Genetta tigrina methi",
+  "parent_en": "Cape Genet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "大斑獛（指名亚种）",
+  "la": "Genetta tigrina tigrina",
+  "parent_en": "Cape Genet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "舍氏獛（阿尔凯里亚种）",
+  "la": "Genetta servalina archeri",
+  "parent_en": "Servaline Genet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "舍氏獛（贝托尼亚种）",
+  "la": "Genetta servalina bettoni",
+  "parent_en": "Servaline Genet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "舍氏獛（洛韦伊亚种）",
+  "la": "Genetta servalina lowei",
+  "parent_en": "Servaline Genet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "舍氏獛（斯克沃阿尔齐亚种）",
+  "la": "Genetta servalina schwarzi",
+  "parent_en": "Servaline Genet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "舍氏獛（指名亚种）",
+  "la": "Genetta servalina servalina",
+  "parent_en": "Servaline Genet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "中非林灵猫（奥克拉塞阿亚种）",
+  "la": "Poiana richardsonii ochracea",
+  "parent_en": "Central African Linsang",
+  "rank": "亚种"
+ },
+ {
+  "cn": "中非林灵猫（指名亚种）",
+  "la": "Poiana richardsonii richardsonii",
+  "parent_en": "Central African Linsang",
+  "rank": "亚种"
+ },
+ {
+  "cn": "椰子猫（指名亚种）",
+  "la": "Paradoxurus hermaphroditus hermaphroditus",
+  "parent_en": "Asian Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "马来椰子猫",
+  "la": "Paradoxurus hermaphroditus setosus",
+  "parent_en": "Asian Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "椰子猫（博恩达尔亚种）",
+  "la": "Paradoxurus hermaphroditus bondar",
+  "parent_en": "Asian Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "椰子猫（多恩格弗阿恩格恩西斯亚种）",
+  "la": "Paradoxurus hermaphroditus dongfangensis",
+  "parent_en": "Asian Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "椰子猫（埃克西图斯亚种）",
+  "la": "Paradoxurus hermaphroditus exitus",
+  "parent_en": "Asian Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "椰子猫（拉内乌斯亚种）",
+  "la": "Paradoxurus hermaphroditus laneus",
+  "parent_en": "Asian Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "椰子猫（拉奥图姆亚种）",
+  "la": "Paradoxurus hermaphroditus laotum",
+  "parent_en": "Asian Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "椰子猫（尼克蒂塔恩斯亚种）",
+  "la": "Paradoxurus hermaphroditus nictitatans",
+  "parent_en": "Asian Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "椰子猫（帕拉斯伊亚种）",
+  "la": "Paradoxurus hermaphroditus pallasii",
+  "parent_en": "Asian Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "椰子猫（斯西恩迪埃亚种）",
+  "la": "Paradoxurus hermaphroditus scindiae",
+  "parent_en": "Asian Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "椰子猫（韦莱罗苏斯亚种）",
+  "la": "Paradoxurus hermaphroditus vellerosus",
+  "parent_en": "Asian Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "褐棕榈猫（卡尼斯库斯亚种）",
+  "la": "Paradoxurus jerdoni caniscus",
+  "parent_en": "Brown Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "褐棕榈猫（指名亚种）",
+  "la": "Paradoxurus jerdoni jerdoni",
+  "parent_en": "Brown Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "苏门答腊椰子猫（巴利库斯亚种）",
+  "la": "Paradoxurus musanga balicus",
+  "parent_en": "Sumatran Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "苏门答腊椰子猫（卡内斯塞恩斯亚种）",
+  "la": "Paradoxurus musanga canescens",
+  "parent_en": "Sumatran Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "苏门答腊椰子猫（卡努斯亚种）",
+  "la": "Paradoxurus musanga canus",
+  "parent_en": "Sumatran Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "苏门答腊椰子猫（科基恩恩西斯亚种）",
+  "la": "Paradoxurus musanga cochinensis",
+  "parent_en": "Sumatran Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "苏门答腊椰子猫（科尼斯贝埃伊亚种）",
+  "la": "Paradoxurus musanga conisbeei",
+  "parent_en": "Sumatran Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "苏门答腊椰子猫（埃恩加努斯亚种）",
+  "la": "Paradoxurus musanga enganus",
+  "parent_en": "Sumatran Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "苏门答腊椰子猫（贾瓦尼库斯亚种）",
+  "la": "Paradoxurus musanga javanicus",
+  "parent_en": "Sumatran Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "苏门答腊椰子猫（卡恩格阿努斯亚种）",
+  "la": "Paradoxurus musanga kangeanus",
+  "parent_en": "Sumatran Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "苏门答腊椰子猫（莱赫马尼亚种）",
+  "la": "Paradoxurus musanga lehmanni",
+  "parent_en": "Sumatran Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "苏门答腊椰子猫（米莱里亚种）",
+  "la": "Paradoxurus musanga milleri",
+  "parent_en": "Sumatran Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "苏门答腊椰子猫（米诺尔亚种）",
+  "la": "Paradoxurus musanga minor",
+  "parent_en": "Sumatran Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "苏门答腊椰子猫（指名亚种）",
+  "la": "Paradoxurus musanga musanga",
+  "parent_en": "Sumatran Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "苏门答腊椰子猫（帕莱恩斯亚种）",
+  "la": "Paradoxurus musanga pallens",
+  "parent_en": "Sumatran Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "苏门答腊椰子猫（帕尔武斯亚种）",
+  "la": "Paradoxurus musanga parvus",
+  "parent_en": "Sumatran Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "苏门答腊椰子猫（普格纳克斯亚种）",
+  "la": "Paradoxurus musanga pugnax",
+  "parent_en": "Sumatran Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "苏门答腊椰子猫（普尔凯尔亚种）",
+  "la": "Paradoxurus musanga pulcher",
+  "parent_en": "Sumatran Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "苏门答腊椰子猫（里恩德杰阿尼库斯亚种）",
+  "la": "Paradoxurus musanga rindjanicus",
+  "parent_en": "Sumatran Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "苏门答腊椰子猫（萨塞尔亚种）",
+  "la": "Paradoxurus musanga sacer",
+  "parent_en": "Sumatran Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "苏门答腊椰子猫（塞内克斯亚种）",
+  "la": "Paradoxurus musanga senex",
+  "parent_en": "Sumatran Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "苏门答腊椰子猫（塞托苏斯亚种）",
+  "la": "Paradoxurus musanga setosus",
+  "parent_en": "Sumatran Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "苏门答腊椰子猫（西姆普莱克斯亚种）",
+  "la": "Paradoxurus musanga simplex",
+  "parent_en": "Sumatran Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "苏门答腊椰子猫（苏姆巴努斯亚种）",
+  "la": "Paradoxurus musanga sumbanus",
+  "parent_en": "Sumatran Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "菲律宾椰子猫（利格尼科洛尔亚种）",
+  "la": "Paradoxurus philippinensis lignicolor",
+  "parent_en": "Philippine Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "菲律宾椰子猫（指名亚种）",
+  "la": "Paradoxurus philippinensis philippinensis",
+  "parent_en": "Philippine Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "果子狸（指名亚种）",
+  "la": "Paguma larvata larvata",
+  "parent_en": "Masked Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "台湾果子狸",
+  "la": "Paguma larvata taivana",
+  "parent_en": "Masked Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "果子狸（基恩格恩西斯亚种）",
+  "la": "Paguma larvata chichingensis",
+  "parent_en": "Masked Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "果子狸（格拉伊亚种）",
+  "la": "Paguma larvata grayi",
+  "parent_en": "Masked Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "果子狸（哈伊纳亚种）",
+  "la": "Paguma larvata hainana",
+  "parent_en": "Masked Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "果子狸（伊恩特鲁德恩斯亚种）",
+  "la": "Paguma larvata intrudens",
+  "parent_en": "Masked Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "果子狸（贾内塔亚种）",
+  "la": "Paguma larvata janetta",
+  "parent_en": "Masked Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "果子狸（乔乌尔达恩伊亚种）",
+  "la": "Paguma larvata jourdanii",
+  "parent_en": "Masked Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "果子狸（拉尼格拉亚种）",
+  "la": "Paguma larvata lanigera",
+  "parent_en": "Masked Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "果子狸（莱乌科姆伊斯特阿克斯亚种）",
+  "la": "Paguma larvata leucomystax",
+  "parent_en": "Masked Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "果子狸（内格莱克塔亚种）",
+  "la": "Paguma larvata neglecta",
+  "parent_en": "Masked Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "果子狸（尼格里塞普斯亚种）",
+  "la": "Paguma larvata nigriceps",
+  "parent_en": "Masked Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "果子狸（奥吉尔布伊亚种）",
+  "la": "Paguma larvata ogilbyi",
+  "parent_en": "Masked Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "果子狸（罗布斯塔亚种）",
+  "la": "Paguma larvata robusta",
+  "parent_en": "Masked Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "果子狸（特伊特尔埃尔伊亚种）",
+  "la": "Paguma larvata tytlerii",
+  "parent_en": "Masked Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "果子狸（沃罗乌格托尼亚种）",
+  "la": "Paguma larvata wroughtoni",
+  "parent_en": "Masked Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "熊狸（阿尔比弗罗恩斯亚种）",
+  "la": "Arctictis binturong albifrons",
+  "parent_en": "Binturong",
+  "rank": "亚种"
+ },
+ {
+  "cn": "熊狸（指名亚种）",
+  "la": "Arctictis binturong binturong",
+  "parent_en": "Binturong",
+  "rank": "亚种"
+ },
+ {
+  "cn": "熊狸（凯尔克赫奥韦尼亚种）",
+  "la": "Arctictis binturong kerkhoveni",
+  "parent_en": "Binturong",
+  "rank": "亚种"
+ },
+ {
+  "cn": "熊狸（梅恩格拉恩西斯亚种）",
+  "la": "Arctictis binturong menglaensis",
+  "parent_en": "Binturong",
+  "rank": "亚种"
+ },
+ {
+  "cn": "熊狸（佩尼西拉塔亚种）",
+  "la": "Arctictis binturong penicillata",
+  "parent_en": "Binturong",
+  "rank": "亚种"
+ },
+ {
+  "cn": "熊狸（沃希特伊亚种）",
+  "la": "Arctictis binturong whitei",
+  "parent_en": "Binturong",
+  "rank": "亚种"
+ },
+ {
+  "cn": "小齿狸（巴恩卡纳亚种）",
+  "la": "Arctogalidia trivirgata bancana",
+  "parent_en": "Small-toothed Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "小齿狸（夫斯卡亚种）",
+  "la": "Arctogalidia trivirgata fusca",
+  "parent_en": "Small-toothed Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "小齿狸（伊诺尔纳塔亚种）",
+  "la": "Arctogalidia trivirgata inornata",
+  "parent_en": "Small-toothed Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "小齿狸（莱乌科蒂斯亚种）",
+  "la": "Arctogalidia trivirgata leucotis",
+  "parent_en": "Small-toothed Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "小齿狸（马克拉亚种）",
+  "la": "Arctogalidia trivirgata macra",
+  "parent_en": "Small-toothed Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "小齿狸（马乔尔亚种）",
+  "la": "Arctogalidia trivirgata major",
+  "parent_en": "Small-toothed Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "小齿狸（米尔西亚种）",
+  "la": "Arctogalidia trivirgata millsi",
+  "parent_en": "Small-toothed Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "小齿狸（米诺尔亚种）",
+  "la": "Arctogalidia trivirgata minor",
+  "parent_en": "Small-toothed Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "小齿狸（西姆普莱克斯亚种）",
+  "la": "Arctogalidia trivirgata simplex",
+  "parent_en": "Small-toothed Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "小齿狸（斯蒂格马蒂卡亚种）",
+  "la": "Arctogalidia trivirgata stigmatica",
+  "parent_en": "Small-toothed Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "小齿狸（苏马特拉纳亚种）",
+  "la": "Arctogalidia trivirgata sumatrana",
+  "parent_en": "Small-toothed Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "小齿狸（蒂恩吉阿亚种）",
+  "la": "Arctogalidia trivirgata tingia",
+  "parent_en": "Small-toothed Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "小齿狸（特里利内阿塔亚种）",
+  "la": "Arctogalidia trivirgata trilineata",
+  "parent_en": "Small-toothed Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "小齿狸（指名亚种）",
+  "la": "Arctogalidia trivirgata trivirgata",
+  "parent_en": "Small-toothed Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "缟灵猫（博伊埃伊亚种）",
+  "la": "Hemigalus derbyanus boiei",
+  "parent_en": "Banded Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "缟灵猫（指名亚种）",
+  "la": "Hemigalus derbyanus derbyanus",
+  "parent_en": "Banded Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "缟灵猫（米诺尔亚种）",
+  "la": "Hemigalus derbyanus minor",
+  "parent_en": "Banded Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "缟灵猫（西波拉亚种）",
+  "la": "Hemigalus derbyanus sipora",
+  "parent_en": "Banded Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狐獴（指名亚种）",
+  "la": "Suricata suricatta suricatta",
+  "parent_en": "Meerkat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "安哥拉狐獴",
+  "la": "Suricata suricatta iona",
+  "parent_en": "Meerkat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狐獴（马尔乔里埃亚种）",
+  "la": "Suricata suricatta marjoriae",
+  "parent_en": "Meerkat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "印度獴（指名亚种）",
+  "la": "Urva edwardsii edwardsii",
+  "parent_en": "Indian Grey Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "斯里兰卡獴",
+  "la": "Urva edwardsii lanka",
+  "parent_en": "Indian Grey Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "印度獴（费鲁吉内阿亚种）",
+  "la": "Urva edwardsii ferruginea",
+  "parent_en": "Indian Grey Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "印度獴（莫恩塔纳亚种）",
+  "la": "Urva edwardsii montana",
+  "parent_en": "Indian Grey Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "印度獴（恩尤拉亚种）",
+  "la": "Urva edwardsii nyula",
+  "parent_en": "Indian Grey Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "红颊獴（指名亚种）",
+  "la": "Urva auropunctata auropunctata",
+  "parent_en": "Small Indian Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "东南亚红颊獴",
+  "la": "Urva auropunctata birmanica",
+  "parent_en": "Small Indian Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "红颊獴（帕利佩斯亚种）",
+  "la": "Urva auropunctata pallipes",
+  "parent_en": "Small Indian Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "红颊獴（帕卢斯特里斯亚种）",
+  "la": "Urva auropunctata palustris",
+  "parent_en": "Small Indian Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蟹獴（阿纳姆恩西斯亚种）",
+  "la": "Urva urva annamensis",
+  "parent_en": "Crab-eating Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蟹獴（福尔莫萨纳亚种）",
+  "la": "Urva urva formosana",
+  "parent_en": "Crab-eating Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蟹獴（西恩恩西斯亚种）",
+  "la": "Urva urva sinensis",
+  "parent_en": "Crab-eating Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蟹獴（指名亚种）",
+  "la": "Urva urva urva",
+  "parent_en": "Crab-eating Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤獴（指名亚种）",
+  "la": "Urva smithii smithii",
+  "parent_en": "Ruddy Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤獴（特伊斯阿努拉亚种）",
+  "la": "Urva smithii thysanura",
+  "parent_en": "Ruddy Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤獴（泽伊拉尼阿亚种）",
+  "la": "Urva smithii zeylania",
+  "parent_en": "Ruddy Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狼獴（帕拉瓦纳亚种）",
+  "la": "Urva semitorquata palawana",
+  "parent_en": "Collared Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狼獴（帕尔瓦亚种）",
+  "la": "Urva semitorquata parva",
+  "parent_en": "Collared Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狼獴（指名亚种）",
+  "la": "Urva semitorquata semitorquata",
+  "parent_en": "Collared Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狼獴（乌尼福尔米斯亚种）",
+  "la": "Urva semitorquata uniformis",
+  "parent_en": "Collared Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "短尾獴（指名亚种）",
+  "la": "Urva brachyurus brachyurus",
+  "parent_en": "Short-tailed Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "短尾獴（贾瓦恩恩西斯亚种）",
+  "la": "Urva brachyurus javanensis",
+  "parent_en": "Short-tailed Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "短尾獴（拉贾赫亚种）",
+  "la": "Urva brachyurus rajah",
+  "parent_en": "Short-tailed Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "短尾獴（苏马特里阿亚种）",
+  "la": "Urva brachyurus sumatria",
+  "parent_en": "Short-tailed Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "褐獴（弗拉维德恩斯亚种）",
+  "la": "Urva fusca flavidens",
+  "parent_en": "Indian Brown Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "褐獴（指名亚种）",
+  "la": "Urva fusca fusca",
+  "parent_en": "Indian Brown Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "褐獴（马卡尔蒂埃亚种）",
+  "la": "Urva fusca maccarthiae",
+  "parent_en": "Indian Brown Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "褐獴（鲁比迪奥尔亚种）",
+  "la": "Urva fusca rubidior",
+  "parent_en": "Indian Brown Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "褐獴（西卡塔亚种）",
+  "la": "Urva fusca siccata",
+  "parent_en": "Indian Brown Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "条纹颈獴（伊诺尔纳塔亚种）",
+  "la": "Urva vitticollis inornata",
+  "parent_en": "Stripe-necked Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "条纹颈獴（指名亚种）",
+  "la": "Urva vitticollis vitticollis",
+  "parent_en": "Stripe-necked Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "爪哇獴（埃克西利斯亚种）",
+  "la": "Urva javanica exilis",
+  "parent_en": "Javan Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "爪哇獴（指名亚种）",
+  "la": "Urva javanica javanica",
+  "parent_en": "Javan Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "爪哇獴（奥里埃恩塔利斯亚种）",
+  "la": "Urva javanica orientalis",
+  "parent_en": "Javan Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "爪哇獴（佩尼恩苏尔埃亚种）",
+  "la": "Urva javanica peninsulae",
+  "parent_en": "Javan Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "爪哇獴（佩拉克恩西斯亚种）",
+  "la": "Urva javanica perakensis",
+  "parent_en": "Javan Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "爪哇獴（拉弗莱斯伊亚种）",
+  "la": "Urva javanica rafflesii",
+  "parent_en": "Javan Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "爪哇獴（鲁布里弗罗恩斯亚种）",
+  "la": "Urva javanica rubrifrons",
+  "parent_en": "Javan Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "爪哇獴（西阿姆恩西斯亚种）",
+  "la": "Urva javanica siamensis",
+  "parent_en": "Javan Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "爪哇獴（特杰拉帕伊亚种）",
+  "la": "Urva javanica tjerapai",
+  "parent_en": "Javan Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白尾獴（指名亚种）",
+  "la": "Ichneumia albicauda albicauda",
+  "parent_en": "White-tailed Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "东非白尾獴",
+  "la": "Ichneumia albicauda dialeucos",
+  "parent_en": "White-tailed Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白尾獴（格拉恩迪斯亚种）",
+  "la": "Ichneumia albicauda grandis",
+  "parent_en": "White-tailed Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白尾獴（哈阿格内里亚种）",
+  "la": "Ichneumia albicauda haagneri",
+  "parent_en": "White-tailed Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白尾獴（伊贝阿纳亚种）",
+  "la": "Ichneumia albicauda ibeana",
+  "parent_en": "White-tailed Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白尾獴（洛阿恩德埃亚种）",
+  "la": "Ichneumia albicauda loandae",
+  "parent_en": "White-tailed Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白尾獴（洛埃姆波亚种）",
+  "la": "Ichneumia albicauda loempo",
+  "parent_en": "White-tailed Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "埃及獴（指名亚种）",
+  "la": "Herpestes ichneumon ichneumon",
+  "parent_en": "Egyptian Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "伊比利亚埃及獴",
+  "la": "Herpestes ichneumon widdringtonii",
+  "parent_en": "Egyptian Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "埃及獴（艾托斯亚种）",
+  "la": "Herpestes ichneumon aithos",
+  "parent_en": "Egyptian Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "埃及獴（阿恩戈尔恩西斯亚种）",
+  "la": "Herpestes ichneumon angolensis",
+  "parent_en": "Egyptian Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "埃及獴（卡费尔亚种）",
+  "la": "Herpestes ichneumon cafer",
+  "parent_en": "Egyptian Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "埃及獴（塞恩特拉利斯亚种）",
+  "la": "Herpestes ichneumon centralis",
+  "parent_en": "Egyptian Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "埃及獴（夫内斯图斯亚种）",
+  "la": "Herpestes ichneumon funestus",
+  "parent_en": "Egyptian Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "埃及獴（马巴比恩西斯亚种）",
+  "la": "Herpestes ichneumon mababiensis",
+  "parent_en": "Egyptian Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "埃及獴（梅索斯亚种）",
+  "la": "Herpestes ichneumon mesos",
+  "parent_en": "Egyptian Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "埃及獴（努米迪库斯亚种）",
+  "la": "Herpestes ichneumon numidicus",
+  "parent_en": "Egyptian Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "埃及獴（奥西德恩塔利斯亚种）",
+  "la": "Herpestes ichneumon occidentalis",
+  "parent_en": "Egyptian Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "埃及獴（帕尔维德恩斯亚种）",
+  "la": "Herpestes ichneumon parvidens",
+  "parent_en": "Egyptian Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "埃及獴（萨比恩西斯亚种）",
+  "la": "Herpestes ichneumon sabiensis",
+  "parent_en": "Egyptian Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "埃及獴（萨恩格罗尼齐亚种）",
+  "la": "Herpestes ichneumon sangronizi",
+  "parent_en": "Egyptian Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "细尾獴（卡努斯亚种）",
+  "la": "Herpestes sanguineus canus",
+  "parent_en": "Slender Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "细尾獴（卡乌伊亚种）",
+  "la": "Herpestes sanguineus cauui",
+  "parent_en": "Slender Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "细尾獴（达西尔瓦伊亚种）",
+  "la": "Herpestes sanguineus dasilvai",
+  "parent_en": "Slender Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "细尾獴（德恩蒂费尔亚种）",
+  "la": "Herpestes sanguineus dentifer",
+  "parent_en": "Slender Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "细尾獴（加尔布斯亚种）",
+  "la": "Herpestes sanguineus galbus",
+  "parent_en": "Slender Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "细尾獴（格拉西利斯亚种）",
+  "la": "Herpestes sanguineus gracilis",
+  "parent_en": "Slender Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "细尾獴（格拉恩特伊亚种）",
+  "la": "Herpestes sanguineus grantii",
+  "parent_en": "Slender Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "细尾獴（伊贝埃亚种）",
+  "la": "Herpestes sanguineus ibeae",
+  "parent_en": "Slender Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "细尾獴（伊格尼图斯亚种）",
+  "la": "Herpestes sanguineus ignitus",
+  "parent_en": "Slender Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "细尾獴（拉恩卡斯特里亚种）",
+  "la": "Herpestes sanguineus lancasteri",
+  "parent_en": "Slender Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "细尾獴（梅拉努鲁斯亚种）",
+  "la": "Herpestes sanguineus melanurus",
+  "parent_en": "Slender Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "细尾獴（莫萨姆比库斯亚种）",
+  "la": "Herpestes sanguineus mossambicus",
+  "parent_en": "Slender Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "细尾獴（穆斯特拉亚种）",
+  "la": "Herpestes sanguineus mustela",
+  "parent_en": "Slender Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "细尾獴（穆特吉格拉亚种）",
+  "la": "Herpestes sanguineus mutgigella",
+  "parent_en": "Slender Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "细尾獴（奥雷斯特斯亚种）",
+  "la": "Herpestes sanguineus orestes",
+  "parent_en": "Slender Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "细尾獴（帕尔维佩斯亚种）",
+  "la": "Herpestes sanguineus parvipes",
+  "parent_en": "Slender Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "细尾獴（福埃尼库鲁斯亚种）",
+  "la": "Herpestes sanguineus phoenicurus",
+  "parent_en": "Slender Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "细尾獴（普罗特乌斯亚种）",
+  "la": "Herpestes sanguineus proteus",
+  "parent_en": "Slender Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "细尾獴（雷恩迪利斯亚种）",
+  "la": "Herpestes sanguineus rendilis",
+  "parent_en": "Slender Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "细尾獴（鲁费斯塞恩斯亚种）",
+  "la": "Herpestes sanguineus rufescens",
+  "parent_en": "Slender Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "细尾獴（萨哈尔埃亚种）",
+  "la": "Herpestes sanguineus saharae",
+  "parent_en": "Slender Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "细尾獴（指名亚种）",
+  "la": "Herpestes sanguineus sanguineus",
+  "parent_en": "Slender Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "细尾獴（斯瓦利乌斯亚种）",
+  "la": "Herpestes sanguineus swalius",
+  "parent_en": "Slender Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "细尾獴（斯维恩伊亚种）",
+  "la": "Herpestes sanguineus swinnyi",
+  "parent_en": "Slender Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "细尾獴（乌加恩德埃亚种）",
+  "la": "Herpestes sanguineus ugandae",
+  "parent_en": "Slender Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "索马里细尾獴（博卡格伊亚种）",
+  "la": "Herpestes ochraceus bocagei",
+  "parent_en": "Somali Slender Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "索马里细尾獴（夫尔维迪奥尔亚种）",
+  "la": "Herpestes ochraceus fulvidior",
+  "parent_en": "Somali Slender Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "索马里细尾獴（指名亚种）",
+  "la": "Herpestes ochraceus ochraceus",
+  "parent_en": "Somali Slender Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "索马里细尾獴（佩尔夫尔维杜斯亚种）",
+  "la": "Herpestes ochraceus perfulvidus",
+  "parent_en": "Somali Slender Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "南非獴（巴苏蒂库斯亚种）",
+  "la": "Herpestes pulverulentus basuticus",
+  "parent_en": "Cape Gray Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "南非獴（指名亚种）",
+  "la": "Herpestes pulverulentus pulverulentus",
+  "parent_en": "Cape Gray Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "南非獴（鲁迪亚种）",
+  "la": "Herpestes pulverulentus ruddi",
+  "parent_en": "Cape Gray Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "沼泽獴（古伊内恩西斯亚种）",
+  "la": "Atilax paludinosus guineensis",
+  "parent_en": "Marsh Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "沼泽獴（马克罗多恩亚种）",
+  "la": "Atilax paludinosus macrodon",
+  "parent_en": "Marsh Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "沼泽獴（米蒂斯亚种）",
+  "la": "Atilax paludinosus mitis",
+  "parent_en": "Marsh Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "沼泽獴（莫尔达克斯亚种）",
+  "la": "Atilax paludinosus mordax",
+  "parent_en": "Marsh Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "沼泽獴（指名亚种）",
+  "la": "Atilax paludinosus paludinosus",
+  "parent_en": "Marsh Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "沼泽獴（普卢托亚种）",
+  "la": "Atilax paludinosus pluto",
+  "parent_en": "Marsh Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "沼泽獴（罗布斯图斯亚种）",
+  "la": "Atilax paludinosus robustus",
+  "parent_en": "Marsh Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "沼泽獴（鲁贝卢斯亚种）",
+  "la": "Atilax paludinosus rubellus",
+  "parent_en": "Marsh Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "沼泽獴（鲁贝斯塞恩斯亚种）",
+  "la": "Atilax paludinosus rubescens",
+  "parent_en": "Marsh Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "沼泽獴（斯帕迪塞乌斯亚种）",
+  "la": "Atilax paludinosus spadiceus",
+  "parent_en": "Marsh Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "沼泽獴（特拉恩斯夫阿尔恩西斯亚种）",
+  "la": "Atilax paludinosus transvaalensis",
+  "parent_en": "Marsh Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "粗尾黑脚獴（指名亚种）",
+  "la": "Bdeogale crassicauda crassicauda",
+  "parent_en": "Bushy-tailed Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "粗尾黑脚獴（尼格雷斯塞恩斯亚种）",
+  "la": "Bdeogale crassicauda nigrescens",
+  "parent_en": "Bushy-tailed Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "粗尾黑脚獴（普伊萨亚种）",
+  "la": "Bdeogale crassicauda puisa",
+  "parent_en": "Bushy-tailed Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "粗尾黑脚獴（特努伊斯亚种）",
+  "la": "Bdeogale crassicauda tenuis",
+  "parent_en": "Bushy-tailed Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蒙哥（贝库阿恩埃亚种）",
+  "la": "Cynictis penicillata bechuanae",
+  "parent_en": "Yellow Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蒙哥（布拉克约多恩亚种）",
+  "la": "Cynictis penicillata brachyodon",
+  "parent_en": "Yellow Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蒙哥（布拉克尤拉亚种）",
+  "la": "Cynictis penicillata brachyura",
+  "parent_en": "Yellow Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蒙哥（布拉德菲埃尔迪亚种）",
+  "la": "Cynictis penicillata bradfieldi",
+  "parent_en": "Yellow Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蒙哥（西恩德雷拉亚种）",
+  "la": "Cynictis penicillata cinderella",
+  "parent_en": "Yellow Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蒙哥（科奥姆布斯伊亚种）",
+  "la": "Cynictis penicillata coombsi",
+  "parent_en": "Yellow Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蒙哥（伊恩特恩萨亚种）",
+  "la": "Cynictis penicillata intensa",
+  "parent_en": "Yellow Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蒙哥（卡拉哈里卡亚种）",
+  "la": "Cynictis penicillata kalaharica",
+  "parent_en": "Yellow Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蒙哥（卡拉斯恩西斯亚种）",
+  "la": "Cynictis penicillata karasensis",
+  "parent_en": "Yellow Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蒙哥（莱普图拉亚种）",
+  "la": "Cynictis penicillata leptura",
+  "parent_en": "Yellow Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蒙哥（奥吉尔布伊伊亚种）",
+  "la": "Cynictis penicillata ogilbyii",
+  "parent_en": "Yellow Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蒙哥（帕利迪奥尔亚种）",
+  "la": "Cynictis penicillata pallidior",
+  "parent_en": "Yellow Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蒙哥（指名亚种）",
+  "la": "Cynictis penicillata penicillata",
+  "parent_en": "Yellow Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "姆氏獴（拉恩吉亚种）",
+  "la": "Rhynchogale melleri langi",
+  "parent_en": "Meller's Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "姆氏獴（指名亚种）",
+  "la": "Rhynchogale melleri melleri",
+  "parent_en": "Meller's Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "塞尔氏獴（贝库阿恩埃亚种）",
+  "la": "Paracynictis selousi bechuanae",
+  "parent_en": "Selous' Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "塞尔氏獴（恩加米恩西斯亚种）",
+  "la": "Paracynictis selousi ngamiensis",
+  "parent_en": "Selous' Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "塞尔氏獴（指名亚种）",
+  "la": "Paracynictis selousi selousi",
+  "parent_en": "Selous' Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "塞尔氏獴（塞恩加阿尼亚种）",
+  "la": "Paracynictis selousi sengaani",
+  "parent_en": "Selous' Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "安氏长鼻獴（指名亚种）",
+  "la": "Crossarchus ansorgei ansorgei",
+  "parent_en": "Ansorge's Cusimanse",
+  "rank": "亚种"
+ },
+ {
+  "cn": "安氏长鼻獴（尼格里科洛尔亚种）",
+  "la": "Crossarchus ansorgei nigricolor",
+  "parent_en": "Ansorge's Cusimanse",
+  "rank": "亚种"
+ },
+ {
+  "cn": "侏獴（阿特基恩索尼亚种）",
+  "la": "Helogale parvula atkinsoni",
+  "parent_en": "Common Dwarf Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "侏獴（伊沃里亚种）",
+  "la": "Helogale parvula ivori",
+  "parent_en": "Common Dwarf Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "侏獴（马克米拉尼亚种）",
+  "la": "Helogale parvula macmillani",
+  "parent_en": "Common Dwarf Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "侏獴（米梅特拉亚种）",
+  "la": "Helogale parvula mimetra",
+  "parent_en": "Common Dwarf Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "侏獴（内罗亚种）",
+  "la": "Helogale parvula nero",
+  "parent_en": "Common Dwarf Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "侏獴（奥克拉塞阿亚种）",
+  "la": "Helogale parvula ochracea",
+  "parent_en": "Common Dwarf Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "侏獴（指名亚种）",
+  "la": "Helogale parvula parvula",
+  "parent_en": "Common Dwarf Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "侏獴（鲁菲塞普斯亚种）",
+  "la": "Helogale parvula ruficeps",
+  "parent_en": "Common Dwarf Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "侏獴（鲁夫拉亚种）",
+  "la": "Helogale parvula rufula",
+  "parent_en": "Common Dwarf Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "侏獴（乌恩杜拉塔亚种）",
+  "la": "Helogale parvula undulata",
+  "parent_en": "Common Dwarf Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "侏獴（瓦里阿亚种）",
+  "la": "Helogale parvula varia",
+  "parent_en": "Common Dwarf Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "侏獴（韦图拉亚种）",
+  "la": "Helogale parvula vetula",
+  "parent_en": "Common Dwarf Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "侏獴（维克托里纳亚种）",
+  "la": "Helogale parvula victorina",
+  "parent_en": "Common Dwarf Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "埃塞俄比亚侏獴（阿赫尔斯埃利亚种）",
+  "la": "Helogale hirtula ahlselli",
+  "parent_en": "Ethiopian Dwarf Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "埃塞俄比亚侏獴（阿努拉塔亚种）",
+  "la": "Helogale hirtula annulata",
+  "parent_en": "Ethiopian Dwarf Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "埃塞俄比亚侏獴（指名亚种）",
+  "la": "Helogale hirtula hirtula",
+  "parent_en": "Ethiopian Dwarf Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "埃塞俄比亚侏獴（卢特斯塞恩斯亚种）",
+  "la": "Helogale hirtula lutescens",
+  "parent_en": "Ethiopian Dwarf Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "埃塞俄比亚侏獴（佩尔西瓦利亚种）",
+  "la": "Helogale hirtula percivali",
+  "parent_en": "Ethiopian Dwarf Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "埃塞俄比亚侏獴（波韦利亚种）",
+  "la": "Helogale hirtula powelli",
+  "parent_en": "Ethiopian Dwarf Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "环颈獴（博罗尔恩西斯亚种）",
+  "la": "Mungos mungo bororensis",
+  "parent_en": "Banded Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "环颈獴（卡乌里努斯亚种）",
+  "la": "Mungos mungo caurinus",
+  "parent_en": "Banded Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "环颈獴（科洛努斯亚种）",
+  "la": "Mungos mungo colonus",
+  "parent_en": "Banded Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "环颈獴（达马尔恩西斯亚种）",
+  "la": "Mungos mungo damarensis",
+  "parent_en": "Banded Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "环颈獴（格里索纳克斯亚种）",
+  "la": "Mungos mungo grisonax",
+  "parent_en": "Banded Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "环颈獴（莱乌科斯特蒂库斯亚种）",
+  "la": "Mungos mungo leucostethicus",
+  "parent_en": "Banded Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "环颈獴（马克鲁斯亚种）",
+  "la": "Mungos mungo macrurus",
+  "parent_en": "Banded Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "环颈獴（马恩德杰阿鲁姆亚种）",
+  "la": "Mungos mungo mandjarum",
+  "parent_en": "Banded Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "环颈獴（指名亚种）",
+  "la": "Mungos mungo mungo",
+  "parent_en": "Banded Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "环颈獴（恩加米恩西斯亚种）",
+  "la": "Mungos mungo ngamiensis",
+  "parent_en": "Banded Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "环颈獴（帕利迪佩斯亚种）",
+  "la": "Mungos mungo pallidipes",
+  "parent_en": "Banded Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "环颈獴（罗西亚种）",
+  "la": "Mungos mungo rossi",
+  "parent_en": "Banded Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "环颈獴（塞内斯塞恩斯亚种）",
+  "la": "Mungos mungo senescens",
+  "parent_en": "Banded Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "环颈獴（索马利库斯亚种）",
+  "la": "Mungos mungo somalicus",
+  "parent_en": "Banded Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "环颈獴（塔尔博蒂亚种）",
+  "la": "Mungos mungo talboti",
+  "parent_en": "Banded Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "环颈獴（泽布拉亚种）",
+  "la": "Mungos mungo zebra",
+  "parent_en": "Banded Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "环颈獴（泽布罗伊德斯亚种）",
+  "la": "Mungos mungo zebroides",
+  "parent_en": "Banded Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "条纹林狸（指名亚种）",
+  "la": "Prionodon linsang linsang",
+  "parent_en": "Banded Linsang",
+  "rank": "亚种"
+ },
+ {
+  "cn": "婆罗洲林狸",
+  "la": "Prionodon linsang gracilis",
+  "parent_en": "Banded Linsang",
+  "rank": "亚种"
+ },
+ {
+  "cn": "斑林狸（指名亚种）",
+  "la": "Prionodon pardicolor pardicolor",
+  "parent_en": "Spotted Linsang",
+  "rank": "亚种"
+ },
+ {
+  "cn": "斑林狸（普雷西努斯亚种）",
+  "la": "Prionodon pardicolor presinus",
+  "parent_en": "Spotted Linsang",
+  "rank": "亚种"
+ },
+ {
+  "cn": "非洲椰子狸（指名亚种）",
+  "la": "Nandinia binotata binotata",
+  "parent_en": "African Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "东非椰子狸",
+  "la": "Nandinia binotata arborea",
+  "parent_en": "African Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "非洲椰子狸（格拉尔迪亚种）",
+  "la": "Nandinia binotata gerrardi",
+  "parent_en": "African Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "非洲椰子狸（伊恩特恩萨亚种）",
+  "la": "Nandinia binotata intensa",
+  "parent_en": "African Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "小齿獴（指名亚种）",
+  "la": "Eupleres goudotii goudotii",
+  "parent_en": "Falanouc",
+  "rank": "亚种"
+ },
+ {
+  "cn": "西部小齿獴",
+  "la": "Eupleres goudotii major",
+  "parent_en": "Falanouc",
+  "rank": "亚种"
+ },
+ {
+  "cn": "环尾獴（达姆布尔恩西斯亚种）",
+  "la": "Galidia elegans dambrensis",
+  "parent_en": "Ring-tailed Vontsira",
+  "rank": "亚种"
+ },
+ {
+  "cn": "环尾獴（指名亚种）",
+  "la": "Galidia elegans elegans",
+  "parent_en": "Ring-tailed Vontsira",
+  "rank": "亚种"
+ },
+ {
+  "cn": "环尾獴（奥西德恩塔利斯亚种）",
+  "la": "Galidia elegans occidentalis",
+  "parent_en": "Ring-tailed Vontsira",
+  "rank": "亚种"
+ },
+ {
+  "cn": "宽带獴（指名亚种）",
+  "la": "Galidictis fasciata fasciata",
+  "parent_en": "Broad-striped Vontsira",
+  "rank": "亚种"
+ },
+ {
+  "cn": "宽带獴（斯特里阿塔亚种）",
+  "la": "Galidictis fasciata striata",
+  "parent_en": "Broad-striped Vontsira",
+  "rank": "亚种"
+ },
+ {
+  "cn": "马岛窄纹獴（指名亚种）",
+  "la": "Mungotictis decemlineata decemlineata",
+  "parent_en": "Narrow-striped Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "马岛窄纹獴（利内阿塔亚种）",
+  "la": "Mungotictis decemlineata lineata",
+  "parent_en": "Narrow-striped Mongoose",
+  "rank": "亚种"
+ },
+ {
+  "cn": "欧亚狼",
+  "la": "Canis lupus lupus",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "苔原狼",
+  "la": "Canis lupus tundrarum",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "北极狼",
+  "la": "Canis lupus arctos",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "育空狼",
+  "la": "Canis lupus pambasileus",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "大平原狼",
+  "la": "Canis lupus nubilus",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "墨西哥狼",
+  "la": "Canis lupus baileyi",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "阿拉伯狼",
+  "la": "Canis lupus arabs",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "印度狼",
+  "la": "Canis lupus pallipes",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "藏狼",
+  "la": "Canis lupus chanco",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "家犬",
+  "la": "Canis lupus familiaris",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "澳洲野犬",
+  "la": "Canis lupus dingo",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "意大利狼",
+  "la": "Canis lupus italicus",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "麦肯齐狼",
+  "la": "Canis lupus occidentalis",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "纽芬兰狼",
+  "la": "Canis lupus beothucus",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "西伯利亚森林狼",
+  "la": "Canis lupus altaicus",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狼（阿尔布斯亚种）",
+  "la": "Canis lupus albus",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狼（阿尔塞斯亚种）",
+  "la": "Canis lupus alces",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狼（巴尔恩恩西斯亚种）",
+  "la": "Canis lupus barnensis",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狼（贝尔纳尔迪亚种）",
+  "la": "Canis lupus bernardi",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狼（卡姆佩斯特里斯亚种）",
+  "la": "Canis lupus campestris",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狼（科卢姆比阿努斯亚种）",
+  "la": "Canis lupus columbianus",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狼（克拉索多恩亚种）",
+  "la": "Canis lupus crassodon",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狼（克里斯塔尔德伊亚种）",
+  "la": "Canis lupus cristaldii",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狼（菲尔克恩埃里亚种）",
+  "la": "Canis lupus filchneri",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狼（夫尔洛恩吉亚种）",
+  "la": "Canis lupus furlongi",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狼（夫斯库斯亚种）",
+  "la": "Canis lupus fuscus",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狼（格里塞奥阿尔布斯亚种）",
+  "la": "Canis lupus griseoalbus",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狼（哈塔伊亚种）",
+  "la": "Canis lupus hattai",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狼（霍多菲拉克斯亚种）",
+  "la": "Canis lupus hodophilax",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狼（胡德索尼库斯亚种）",
+  "la": "Canis lupus hudsonicus",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狼（伊雷莫图斯亚种）",
+  "la": "Canis lupus irremotus",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狼（拉布拉多里乌斯亚种）",
+  "la": "Canis lupus labradorius",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狼（拉尼格尔亚种）",
+  "la": "Canis lupus laniger",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狼（利戈尼亚种）",
+  "la": "Canis lupus ligoni",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狼（卢内尔恩西斯亚种）",
+  "la": "Canis lupus lunellensis",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狼（马克凯恩兹伊亚种）",
+  "la": "Canis lupus mackenzii",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狼（马尼恩吉亚种）",
+  "la": "Canis lupus manningi",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狼（马克西穆斯亚种）",
+  "la": "Canis lupus maximus",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狼（莫戈洛恩恩西斯亚种）",
+  "la": "Canis lupus mogollonensis",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狼（莫恩斯特尔阿比利斯亚种）",
+  "la": "Canis lupus monstrabilis",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狼（奥里奥恩亚种）",
+  "la": "Canis lupus orion",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狼（萨恩特纳伊西恩西斯亚种）",
+  "la": "Canis lupus santenaisiensis",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狼（斯佩拉埃乌斯亚种）",
+  "la": "Canis lupus spelaeus",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狼（约乌恩吉亚种）",
+  "la": "Canis lupus youngi",
+  "parent_en": "Gray Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "郊狼（指名亚种）",
+  "la": "Canis latrans latrans",
+  "parent_en": "Coyote",
+  "rank": "亚种"
+ },
+ {
+  "cn": "墨西哥郊狼",
+  "la": "Canis latrans cagottis",
+  "parent_en": "Coyote",
+  "rank": "亚种"
+ },
+ {
+  "cn": "东北郊狼",
+  "la": "Canis latrans thamnos",
+  "parent_en": "Coyote",
+  "rank": "亚种"
+ },
+ {
+  "cn": "加州郊狼",
+  "la": "Canis latrans ochropus",
+  "parent_en": "Coyote",
+  "rank": "亚种"
+ },
+ {
+  "cn": "德州郊狼",
+  "la": "Canis latrans texensis",
+  "parent_en": "Coyote",
+  "rank": "亚种"
+ },
+ {
+  "cn": "郊狼（卡内洛恩西斯亚种）",
+  "la": "Canis latrans caneloensis",
+  "parent_en": "Coyote",
+  "rank": "亚种"
+ },
+ {
+  "cn": "郊狼（克莱普蒂库斯亚种）",
+  "la": "Canis latrans clepticus",
+  "parent_en": "Coyote",
+  "rank": "亚种"
+ },
+ {
+  "cn": "郊狼（迪克凯伊亚种）",
+  "la": "Canis latrans dickeyi",
+  "parent_en": "Coyote",
+  "rank": "亚种"
+ },
+ {
+  "cn": "郊狼（弗鲁斯特罗尔亚种）",
+  "la": "Canis latrans frustror",
+  "parent_en": "Coyote",
+  "rank": "亚种"
+ },
+ {
+  "cn": "郊狼（戈尔德姆阿尼亚种）",
+  "la": "Canis latrans goldmani",
+  "parent_en": "Coyote",
+  "rank": "亚种"
+ },
+ {
+  "cn": "郊狼（哈里斯克尔乌基亚种）",
+  "la": "Canis latrans harriscrooki",
+  "parent_en": "Coyote",
+  "rank": "亚种"
+ },
+ {
+  "cn": "郊狼（霍恩杜尔恩西斯亚种）",
+  "la": "Canis latrans hondurensis",
+  "parent_en": "Coyote",
+  "rank": "亚种"
+ },
+ {
+  "cn": "郊狼（伊姆帕维杜斯亚种）",
+  "la": "Canis latrans impavidus",
+  "parent_en": "Coyote",
+  "rank": "亚种"
+ },
+ {
+  "cn": "郊狼（伊恩科拉图斯亚种）",
+  "la": "Canis latrans incolatus",
+  "parent_en": "Coyote",
+  "rank": "亚种"
+ },
+ {
+  "cn": "郊狼（伊尔维恩格特奥恩恩西斯亚种）",
+  "la": "Canis latrans irvingtonensis",
+  "parent_en": "Coyote",
+  "rank": "亚种"
+ },
+ {
+  "cn": "郊狼（贾梅西亚种）",
+  "la": "Canis latrans jamesi",
+  "parent_en": "Coyote",
+  "rank": "亚种"
+ },
+ {
+  "cn": "郊狼（莱斯特斯亚种）",
+  "la": "Canis latrans lestes",
+  "parent_en": "Coyote",
+  "rank": "亚种"
+ },
+ {
+  "cn": "郊狼（梅阿尔恩斯伊亚种）",
+  "la": "Canis latrans mearnsi",
+  "parent_en": "Coyote",
+  "rank": "亚种"
+ },
+ {
+  "cn": "郊狼（米克罗多恩亚种）",
+  "la": "Canis latrans microdon",
+  "parent_en": "Coyote",
+  "rank": "亚种"
+ },
+ {
+  "cn": "郊狼（奥尔库蒂亚种）",
+  "la": "Canis latrans orcutti",
+  "parent_en": "Coyote",
+  "rank": "亚种"
+ },
+ {
+  "cn": "郊狼（佩尼恩苏尔埃亚种）",
+  "la": "Canis latrans peninsulae",
+  "parent_en": "Coyote",
+  "rank": "亚种"
+ },
+ {
+  "cn": "郊狼（里维韦罗尼斯亚种）",
+  "la": "Canis latrans riviveronis",
+  "parent_en": "Coyote",
+  "rank": "亚种"
+ },
+ {
+  "cn": "郊狼（乌姆普克恩西斯亚种）",
+  "la": "Canis latrans umpquensis",
+  "parent_en": "Coyote",
+  "rank": "亚种"
+ },
+ {
+  "cn": "郊狼（维吉利斯亚种）",
+  "la": "Canis latrans vigilis",
+  "parent_en": "Coyote",
+  "rank": "亚种"
+ },
+ {
+  "cn": "金豺（指名亚种）",
+  "la": "Canis aureus aureus",
+  "parent_en": "Golden Jackal",
+  "rank": "亚种"
+ },
+ {
+  "cn": "欧洲金豺",
+  "la": "Canis aureus moreoticus",
+  "parent_en": "Golden Jackal",
+  "rank": "亚种"
+ },
+ {
+  "cn": "非洲金豺",
+  "la": "Canis aureus algirensis",
+  "parent_en": "Golden Jackal",
+  "rank": "亚种"
+ },
+ {
+  "cn": "金豺（克鲁埃塞马尼亚种）",
+  "la": "Canis aureus cruesemanni",
+  "parent_en": "Golden Jackal",
+  "rank": "亚种"
+ },
+ {
+  "cn": "金豺（伊恩迪库斯亚种）",
+  "la": "Canis aureus indicus",
+  "parent_en": "Golden Jackal",
+  "rank": "亚种"
+ },
+ {
+  "cn": "金豺（纳里阿亚种）",
+  "la": "Canis aureus naria",
+  "parent_en": "Golden Jackal",
+  "rank": "亚种"
+ },
+ {
+  "cn": "金豺（斯伊尔亚库斯亚种）",
+  "la": "Canis aureus syriacus",
+  "parent_en": "Golden Jackal",
+  "rank": "亚种"
+ },
+ {
+  "cn": "埃塞俄比亚狼（指名亚种）",
+  "la": "Canis simensis simensis",
+  "parent_en": "Ethiopian Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "南部埃塞俄比亚狼",
+  "la": "Canis simensis citernii",
+  "parent_en": "Ethiopian Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "非洲狼（阿尔吉尔恩西斯亚种）",
+  "la": "Canis lupaster algirensis",
+  "parent_en": "African Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "非洲狼（贝阿亚种）",
+  "la": "Canis lupaster bea",
+  "parent_en": "African Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "非洲狼（加拉恩西斯亚种）",
+  "la": "Canis lupaster gallaensis",
+  "parent_en": "African Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "非洲狼（拉姆佩尔蒂亚种）",
+  "la": "Canis lupaster lamperti",
+  "parent_en": "African Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "非洲狼（指名亚种）",
+  "la": "Canis lupaster lupaster",
+  "parent_en": "African Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "非洲狼（克阿塔尔恩西斯亚种）",
+  "la": "Canis lupaster qattarensis",
+  "parent_en": "African Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "非洲狼（里帕里乌斯亚种）",
+  "la": "Canis lupaster riparius",
+  "parent_en": "African Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "非洲狼（塞内加尔恩西斯亚种）",
+  "la": "Canis lupaster senegalensis",
+  "parent_en": "African Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "非洲狼（索乌达尼库斯亚种）",
+  "la": "Canis lupaster soudanicus",
+  "parent_en": "African Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "南非黑背胡狼",
+  "la": "Lupulella mesomelas mesomelas",
+  "parent_en": "Black-backed Jackal",
+  "rank": "亚种"
+ },
+ {
+  "cn": "东非黑背胡狼",
+  "la": "Lupulella mesomelas schmidti",
+  "parent_en": "Black-backed Jackal",
+  "rank": "亚种"
+ },
+ {
+  "cn": "黑背胡狼（拉蒂罗斯特里斯亚种）",
+  "la": "Lupulella mesomelas latirostris",
+  "parent_en": "Black-backed Jackal",
+  "rank": "亚种"
+ },
+ {
+  "cn": "黑背胡狼（帕波斯亚种）",
+  "la": "Lupulella mesomelas pappos",
+  "parent_en": "Black-backed Jackal",
+  "rank": "亚种"
+ },
+ {
+  "cn": "侧纹胡狼（指名亚种）",
+  "la": "Lupulella adusta adusta",
+  "parent_en": "Side-striped Jackal",
+  "rank": "亚种"
+ },
+ {
+  "cn": "东非侧纹胡狼",
+  "la": "Lupulella adusta bweha",
+  "parent_en": "Side-striped Jackal",
+  "rank": "亚种"
+ },
+ {
+  "cn": "侧纹胡狼（卡弗恩西斯亚种）",
+  "la": "Lupulella adusta kaffensis",
+  "parent_en": "Side-striped Jackal",
+  "rank": "亚种"
+ },
+ {
+  "cn": "侧纹胡狼（拉特拉利斯亚种）",
+  "la": "Lupulella adusta lateralis",
+  "parent_en": "Side-striped Jackal",
+  "rank": "亚种"
+ },
+ {
+  "cn": "侧纹胡狼（纳姆鲁伊亚种）",
+  "la": "Lupulella adusta namrui",
+  "parent_en": "Side-striped Jackal",
+  "rank": "亚种"
+ },
+ {
+  "cn": "侧纹胡狼（诺塔亚种）",
+  "la": "Lupulella adusta notata",
+  "parent_en": "Side-striped Jackal",
+  "rank": "亚种"
+ },
+ {
+  "cn": "非洲野犬（指名亚种）",
+  "la": "Lycaon pictus pictus",
+  "parent_en": "African Wild Dog",
+  "rank": "亚种"
+ },
+ {
+  "cn": "东非非洲野犬",
+  "la": "Lycaon pictus lupinus",
+  "parent_en": "African Wild Dog",
+  "rank": "亚种"
+ },
+ {
+  "cn": "西非非洲野犬",
+  "la": "Lycaon pictus manguensis",
+  "parent_en": "African Wild Dog",
+  "rank": "亚种"
+ },
+ {
+  "cn": "中非非洲野犬",
+  "la": "Lycaon pictus sharicus",
+  "parent_en": "African Wild Dog",
+  "rank": "亚种"
+ },
+ {
+  "cn": "索马里非洲野犬",
+  "la": "Lycaon pictus somalicus",
+  "parent_en": "African Wild Dog",
+  "rank": "亚种"
+ },
+ {
+  "cn": "豺（指名亚种）",
+  "la": "Cuon alpinus alpinus",
+  "parent_en": "Dhole",
+  "rank": "亚种"
+ },
+ {
+  "cn": "中国豺",
+  "la": "Cuon alpinus lepturus",
+  "parent_en": "Dhole",
+  "rank": "亚种"
+ },
+ {
+  "cn": "东南亚豺",
+  "la": "Cuon alpinus hesperius",
+  "parent_en": "Dhole",
+  "rank": "亚种"
+ },
+ {
+  "cn": "豺（阿恩蒂库斯亚种）",
+  "la": "Cuon alpinus antiquus",
+  "parent_en": "Dhole",
+  "rank": "亚种"
+ },
+ {
+  "cn": "豺（卡乌卡西库斯亚种）",
+  "la": "Cuon alpinus caucasicus",
+  "parent_en": "Dhole",
+  "rank": "亚种"
+ },
+ {
+  "cn": "豺（卡韦尔纳利斯亚种）",
+  "la": "Cuon alpinus cavernalis",
+  "parent_en": "Dhole",
+  "rank": "亚种"
+ },
+ {
+  "cn": "豺（欧罗帕埃乌斯亚种）",
+  "la": "Cuon alpinus europaeus",
+  "parent_en": "Dhole",
+  "rank": "亚种"
+ },
+ {
+  "cn": "豺（福西利斯亚种）",
+  "la": "Cuon alpinus fossilis",
+  "parent_en": "Dhole",
+  "rank": "亚种"
+ },
+ {
+  "cn": "豺（普里斯库斯亚种）",
+  "la": "Cuon alpinus priscus",
+  "parent_en": "Dhole",
+  "rank": "亚种"
+ },
+ {
+  "cn": "豺（苏马特尔恩西斯亚种）",
+  "la": "Cuon alpinus sumatrensis",
+  "parent_en": "Dhole",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（指名亚种）",
+  "la": "Vulpes vulpes vulpes",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "北美赤狐",
+  "la": "Vulpes vulpes fulvus",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "日本赤狐",
+  "la": "Vulpes vulpes japonica",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "阿拉伯赤狐",
+  "la": "Vulpes vulpes arabica",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "北非赤狐",
+  "la": "Vulpes vulpes barbara",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "印度赤狐",
+  "la": "Vulpes vulpes montana",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（阿比埃特奥鲁姆亚种）",
+  "la": "Vulpes vulpes abietorum",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（阿拉斯克恩西斯亚种）",
+  "la": "Vulpes vulpes alascensis",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（阿尔费拉克伊亚种）",
+  "la": "Vulpes vulpes alpherakyi",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（阿纳托利卡亚种）",
+  "la": "Vulpes vulpes anatolica",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（阿特拉恩蒂卡亚种）",
+  "la": "Vulpes vulpes atlantica",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（巴恩格斯伊亚种）",
+  "la": "Vulpes vulpes bangsi",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（贝里恩吉阿纳亚种）",
+  "la": "Vulpes vulpes beringiana",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（卡斯卡德恩西斯亚种）",
+  "la": "Vulpes vulpes cascadensis",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（卡乌卡西卡亚种）",
+  "la": "Vulpes vulpes caucasica",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（克鲁西格拉亚种）",
+  "la": "Vulpes vulpes crucigera",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（达乌里卡亚种）",
+  "la": "Vulpes vulpes daurica",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（德莱特里克斯亚种）",
+  "la": "Vulpes vulpes deletrix",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（多利科克拉尼阿亚种）",
+  "la": "Vulpes vulpes dolichocrania",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（多尔萨利斯亚种）",
+  "la": "Vulpes vulpes dorsalis",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（夫尔瓦亚种）",
+  "la": "Vulpes vulpes fulva",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（格里菲特伊亚种）",
+  "la": "Vulpes vulpes griffithii",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（哈里马尼亚种）",
+  "la": "Vulpes vulpes harrimani",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（希马拉伊卡亚种）",
+  "la": "Vulpes vulpes himalaica",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（霍奥莱亚种）",
+  "la": "Vulpes vulpes hoole",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（伊克努斯埃亚种）",
+  "la": "Vulpes vulpes ichnusae",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（伊恩杜塔亚种）",
+  "la": "Vulpes vulpes induta",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（贾库特恩西斯亚种）",
+  "la": "Vulpes vulpes jakutensis",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（贾恩索尼亚种）",
+  "la": "Vulpes vulpes jansoni",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（卡拉加恩亚种）",
+  "la": "Vulpes vulpes karagan",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（凯纳伊恩西斯亚种）",
+  "la": "Vulpes vulpes kenaiensis",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（库尔迪斯塔尼卡亚种）",
+  "la": "Vulpes vulpes kurdistanica",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（马克罗乌拉亚种）",
+  "la": "Vulpes vulpes macroura",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（内卡托尔亚种）",
+  "la": "Vulpes vulpes necator",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（尼洛蒂卡亚种）",
+  "la": "Vulpes vulpes nilotica",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（奥克罗克萨恩塔亚种）",
+  "la": "Vulpes vulpes ochroxantha",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（帕拉埃斯蒂纳亚种）",
+  "la": "Vulpes vulpes palaestina",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（帕特维恩亚种）",
+  "la": "Vulpes vulpes patwin",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（佩库利奥萨亚种）",
+  "la": "Vulpes vulpes peculiosa",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（普西拉亚种）",
+  "la": "Vulpes vulpes pusilla",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（雷加利斯亚种）",
+  "la": "Vulpes vulpes regalis",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（鲁布里科萨亚种）",
+  "la": "Vulpes vulpes rubricosa",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（斯克雷恩克伊亚种）",
+  "la": "Vulpes vulpes schrencki",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（西拉塞阿亚种）",
+  "la": "Vulpes vulpes silacea",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（斯普莱恩迪西马亚种）",
+  "la": "Vulpes vulpes splendidissima",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（托博利卡亚种）",
+  "la": "Vulpes vulpes tobolica",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "赤狐（特斯克伊利恩西斯亚种）",
+  "la": "Vulpes vulpes tschiliensis",
+  "parent_en": "Red Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "沙狐（指名亚种）",
+  "la": "Vulpes corsac corsac",
+  "parent_en": "Corsac Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "突厥斯坦沙狐",
+  "la": "Vulpes corsac turcmenicus",
+  "parent_en": "Corsac Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "沙狐（卡尔姆伊克奥鲁姆亚种）",
+  "la": "Vulpes corsac kalmykorum",
+  "parent_en": "Corsac Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "孟加拉狐（指名亚种）",
+  "la": "Vulpes bengalensis bengalensis",
+  "parent_en": "Bengal Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "南印度孟加拉狐",
+  "la": "Vulpes bengalensis leucopus",
+  "parent_en": "Bengal Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "吕佩尔狐（卡埃西阿亚种）",
+  "la": "Vulpes rueppellii caesia",
+  "parent_en": "Rüppell's Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "吕佩尔狐（克伊尔埃纳伊卡亚种）",
+  "la": "Vulpes rueppellii cyrenaica",
+  "parent_en": "Rüppell's Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "吕佩尔狐（指名亚种）",
+  "la": "Vulpes rueppellii rueppellii",
+  "parent_en": "Rüppell's Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "吕佩尔狐（萨巴埃阿亚种）",
+  "la": "Vulpes rueppellii sabaea",
+  "parent_en": "Rüppell's Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "吕佩尔狐（扎鲁德恩伊亚种）",
+  "la": "Vulpes rueppellii zarudnyi",
+  "parent_en": "Rüppell's Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "苍狐（指名亚种）",
+  "la": "Vulpes pallida pallida",
+  "parent_en": "Pale Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "西非苍狐",
+  "la": "Vulpes pallida oertzeni",
+  "parent_en": "Pale Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "敏狐（指名亚种）",
+  "la": "Vulpes macrotis macrotis",
+  "parent_en": "Kit Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "加州敏狐",
+  "la": "Vulpes macrotis mutica",
+  "parent_en": "Kit Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "德州敏狐",
+  "la": "Vulpes macrotis neomexicana",
+  "parent_en": "Kit Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "北极狐（指名亚种）",
+  "la": "Vulpes lagopus lagopus",
+  "parent_en": "Arctic Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "格陵兰北极狐",
+  "la": "Vulpes lagopus groenlandicus",
+  "parent_en": "Arctic Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "普里比洛夫北极狐",
+  "la": "Vulpes lagopus pribilofensis",
+  "parent_en": "Arctic Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "冰岛北极狐",
+  "la": "Vulpes lagopus fuliginosus",
+  "parent_en": "Arctic Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "北极狐（贝里恩格恩西斯亚种）",
+  "la": "Vulpes lagopus beringensis",
+  "parent_en": "Arctic Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "北极狐（福西利斯亚种）",
+  "la": "Vulpes lagopus fossilis",
+  "parent_en": "Arctic Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "北极狐（夫利吉诺萨亚种）",
+  "la": "Vulpes lagopus fuliginosa",
+  "parent_en": "Arctic Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "北极狐（梅里迪奥纳利斯亚种）",
+  "la": "Vulpes lagopus meridionalis",
+  "parent_en": "Arctic Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "北极狐（罗西卡亚种）",
+  "la": "Vulpes lagopus rossica",
+  "parent_en": "Arctic Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "灰狐（指名亚种）",
+  "la": "Urocyon cinereoargenteus cinereoargenteus",
+  "parent_en": "Gray Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "加州灰狐",
+  "la": "Urocyon cinereoargenteus californicus",
+  "parent_en": "Gray Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "中美灰狐",
+  "la": "Urocyon cinereoargenteus guatemalae",
+  "parent_en": "Gray Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "灰狐（博雷阿利斯亚种）",
+  "la": "Urocyon cinereoargenteus borealis",
+  "parent_en": "Gray Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "灰狐（科利姆恩西斯亚种）",
+  "la": "Urocyon cinereoargenteus colimensis",
+  "parent_en": "Gray Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "灰狐（科斯塔里克恩西斯亚种）",
+  "la": "Urocyon cinereoargenteus costaricensis",
+  "parent_en": "Gray Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "灰狐（弗洛里达努斯亚种）",
+  "la": "Urocyon cinereoargenteus floridanus",
+  "parent_en": "Gray Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "灰狐（弗拉特尔库卢斯亚种）",
+  "la": "Urocyon cinereoargenteus fraterculus",
+  "parent_en": "Gray Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "灰狐（夫尔武斯亚种）",
+  "la": "Urocyon cinereoargenteus furvus",
+  "parent_en": "Gray Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "灰狐（马德尔恩西斯亚种）",
+  "la": "Urocyon cinereoargenteus madrensis",
+  "parent_en": "Gray Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "灰狐（尼格里罗斯特里斯亚种）",
+  "la": "Urocyon cinereoargenteus nigrirostris",
+  "parent_en": "Gray Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "灰狐（奥克伊特奥斯亚种）",
+  "la": "Urocyon cinereoargenteus ocythous",
+  "parent_en": "Gray Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "灰狐（奥里诺穆斯亚种）",
+  "la": "Urocyon cinereoargenteus orinomus",
+  "parent_en": "Gray Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "灰狐（佩尼恩苏拉里斯亚种）",
+  "la": "Urocyon cinereoargenteus peninsularis",
+  "parent_en": "Gray Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "灰狐（斯科特伊亚种）",
+  "la": "Urocyon cinereoargenteus scottii",
+  "parent_en": "Gray Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "灰狐（托沃恩斯埃恩迪亚种）",
+  "la": "Urocyon cinereoargenteus townsendi",
+  "parent_en": "Gray Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "灰狐（韦内祖埃尔埃亚种）",
+  "la": "Urocyon cinereoargenteus venezuelae",
+  "parent_en": "Gray Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "岛屿灰狐（指名亚种）",
+  "la": "Urocyon littoralis littoralis",
+  "parent_en": "Island Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "圣尼古拉斯岛屿灰狐",
+  "la": "Urocyon littoralis dickeyi",
+  "parent_en": "Island Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "岛屿灰狐（卡塔利恩埃亚种）",
+  "la": "Urocyon littoralis catalinae",
+  "parent_en": "Island Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "岛屿灰狐（克莱梅恩特埃亚种）",
+  "la": "Urocyon littoralis clementae",
+  "parent_en": "Island Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "岛屿灰狐（萨恩塔克鲁兹埃亚种）",
+  "la": "Urocyon littoralis santacruzae",
+  "parent_en": "Island Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "岛屿灰狐（萨恩塔罗斯埃亚种）",
+  "la": "Urocyon littoralis santarosae",
+  "parent_en": "Island Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "大耳狐（指名亚种）",
+  "la": "Otocyon megalotis megalotis",
+  "parent_en": "Bat-eared Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "东非大耳狐",
+  "la": "Otocyon megalotis virgatus",
+  "parent_en": "Bat-eared Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "埃塞俄比亚大耳狐",
+  "la": "Otocyon megalotis canescens",
+  "parent_en": "Bat-eared Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "貉（指名亚种）",
+  "la": "Nyctereutes procyonoides procyonoides",
+  "parent_en": "Raccoon Dog",
+  "rank": "亚种"
+ },
+ {
+  "cn": "东北貉",
+  "la": "Nyctereutes procyonoides ussuriensis",
+  "parent_en": "Raccoon Dog",
+  "rank": "亚种"
+ },
+ {
+  "cn": "韩国貉",
+  "la": "Nyctereutes procyonoides koreensis",
+  "parent_en": "Raccoon Dog",
+  "rank": "亚种"
+ },
+ {
+  "cn": "西南貉",
+  "la": "Nyctereutes procyonoides orestes",
+  "parent_en": "Raccoon Dog",
+  "rank": "亚种"
+ },
+ {
+  "cn": "日本貉（阿尔布斯亚种）",
+  "la": "Nyctereutes viverrinus albus",
+  "parent_en": "Japanese Raccoon Dog",
+  "rank": "亚种"
+ },
+ {
+  "cn": "日本貉（指名亚种）",
+  "la": "Nyctereutes viverrinus viverrinus",
+  "parent_en": "Japanese Raccoon Dog",
+  "rank": "亚种"
+ },
+ {
+  "cn": "食蟹狐（指名亚种）",
+  "la": "Cerdocyon thous thous",
+  "parent_en": "Crab-eating Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "南美食蟹狐",
+  "la": "Cerdocyon thous azarae",
+  "parent_en": "Crab-eating Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "食蟹狐（阿基卢斯亚种）",
+  "la": "Cerdocyon thous aquilus",
+  "parent_en": "Crab-eating Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "食蟹狐（埃恩特雷里阿努斯亚种）",
+  "la": "Cerdocyon thous entrerianus",
+  "parent_en": "Crab-eating Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "食蟹狐（格尔马努斯亚种）",
+  "la": "Cerdocyon thous germanus",
+  "parent_en": "Crab-eating Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "丛林犬（帕纳姆恩西斯亚种）",
+  "la": "Speothos venaticus panamensis",
+  "parent_en": "Bush Dog",
+  "rank": "亚种"
+ },
+ {
+  "cn": "丛林犬（指名亚种）",
+  "la": "Speothos venaticus venaticus",
+  "parent_en": "Bush Dog",
+  "rank": "亚种"
+ },
+ {
+  "cn": "丛林犬（维恩格伊亚种）",
+  "la": "Speothos venaticus wingei",
+  "parent_en": "Bush Dog",
+  "rank": "亚种"
+ },
+ {
+  "cn": "山狐（阿恩迪纳亚种）",
+  "la": "Lycalopex culpaeus andina",
+  "parent_en": "Culpeo",
+  "rank": "亚种"
+ },
+ {
+  "cn": "山狐（指名亚种）",
+  "la": "Lycalopex culpaeus culpaeus",
+  "parent_en": "Culpeo",
+  "rank": "亚种"
+ },
+ {
+  "cn": "山狐（雷伊斯伊亚种）",
+  "la": "Lycalopex culpaeus reissii",
+  "parent_en": "Culpeo",
+  "rank": "亚种"
+ },
+ {
+  "cn": "南美灰狐（指名亚种）",
+  "la": "Lycalopex grisea grisea",
+  "parent_en": "South American Gray Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "阿根廷南美灰狐",
+  "la": "Lycalopex grisea domeykoanus",
+  "parent_en": "South American Gray Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "潘帕斯狐（指名亚种）",
+  "la": "Lycalopex gymnocerca gymnocerca",
+  "parent_en": "Pampas Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "巴拉圭潘帕斯狐",
+  "la": "Lycalopex gymnocerca antiquus",
+  "parent_en": "Pampas Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "潘帕斯狐（阿扎里卡亚种）",
+  "la": "Lycalopex gymnocerca azarica",
+  "parent_en": "Pampas Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "潘帕斯狐（多梅伊科阿纳亚种）",
+  "la": "Lycalopex gymnocerca domeykoana",
+  "parent_en": "Pampas Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "潘帕斯狐（格拉西利斯亚种）",
+  "la": "Lycalopex gymnocerca gracilis",
+  "parent_en": "Pampas Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "潘帕斯狐（洛尔迪亚种）",
+  "la": "Lycalopex gymnocerca lordi",
+  "parent_en": "Pampas Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "潘帕斯狐（马乌利尼卡亚种）",
+  "la": "Lycalopex gymnocerca maullinica",
+  "parent_en": "Pampas Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "鬃狼（指名亚种）",
+  "la": "Chrysocyon brachyurus brachyurus",
+  "parent_en": "Maned Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "南鬃狼",
+  "la": "Chrysocyon brachyurus jubatus",
+  "parent_en": "Maned Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "黄昏犬",
+  "la": "Hesperocyon gregarius",
+  "parent_en": "",
+  "rank": "种"
+ },
+ {
+  "cn": "威尔逊原黄昏犬",
+  "la": "Prohesperocyon wilsoni",
+  "parent_en": "",
+  "rank": "种"
+ },
+ {
+  "cn": "冠中犬",
+  "la": "Mesocyon coryphaeus",
+  "parent_en": "",
+  "rank": "种"
+ },
+ {
+  "cn": "厚齿强犬",
+  "la": "Enhydrocyon crassidens",
+  "parent_en": "",
+  "rank": "种"
+ },
+ {
+  "cn": "弗里克奥斯本犬",
+  "la": "Osbornodon fricki",
+  "parent_en": "",
+  "rank": "种"
+ },
+ {
+  "cn": "约瑟夫副强犬",
+  "la": "Paraenhydrocyon josephi",
+  "parent_en": "",
+  "rank": "种"
+ },
+ {
+  "cn": "海滨噬骨犬",
+  "la": "Borophagus littoralis",
+  "parent_en": "",
+  "rank": "种"
+ },
+ {
+  "cn": "上犬",
+  "la": "Epicyon haydeni",
+  "parent_en": "",
+  "rank": "种"
+ },
+ {
+  "cn": "凶上犬",
+  "la": "Epicyon saevus",
+  "parent_en": "",
+  "rank": "种"
+ },
+ {
+  "cn": "凶猛猫犬",
+  "la": "Aelurodon ferox",
+  "parent_en": "",
+  "rank": "种"
+ },
+ {
+  "cn": "獾形猫犬",
+  "la": "Aelurodon taxoides",
+  "parent_en": "",
+  "rank": "种"
+ },
+ {
+  "cn": "短吻汤氏犬",
+  "la": "Tomarctus brevirostris",
+  "parent_en": "",
+  "rank": "种"
+ },
+ {
+  "cn": "细齿始犬",
+  "la": "Archaeocyon leptodus",
+  "parent_en": "",
+  "rank": "种"
+ },
+ {
+  "cn": "四川大熊猫",
+  "la": "Ailuropoda melanoleuca melanoleuca",
+  "parent_en": "Giant Panda",
+  "rank": "亚种"
+ },
+ {
+  "cn": "秦岭大熊猫",
+  "la": "Ailuropoda melanoleuca qinlingensis",
+  "parent_en": "Giant Panda",
+  "rank": "亚种"
+ },
+ {
+  "cn": "大熊猫（巴科尼亚种）",
+  "la": "Ailuropoda melanoleuca baconi",
+  "parent_en": "Giant Panda",
+  "rank": "亚种"
+ },
+ {
+  "cn": "印度熊",
+  "la": "Indarctos arctoides",
+  "parent_en": "",
+  "rank": "种"
+ },
+ {
+  "cn": "棕熊（指名亚种）",
+  "la": "Ursus arctos arctos",
+  "parent_en": "Brown Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "堪察加棕熊",
+  "la": "Ursus arctos beringianus",
+  "parent_en": "Brown Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "科迪亚克棕熊",
+  "la": "Ursus arctos middendorffi",
+  "parent_en": "Brown Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "灰熊",
+  "la": "Ursus arctos horribilis",
+  "parent_en": "Brown Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "西藏棕熊",
+  "la": "Ursus arctos pruinosus",
+  "parent_en": "Brown Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "喜马拉雅棕熊",
+  "la": "Ursus arctos isabellinus",
+  "parent_en": "Brown Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "叙利亚棕熊",
+  "la": "Ursus arctos syriacus",
+  "parent_en": "Brown Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "戈壁棕熊",
+  "la": "Ursus arctos gobiensis",
+  "parent_en": "Brown Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "阿特拉斯棕熊",
+  "la": "Ursus arctos crowtheri",
+  "parent_en": "Brown Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "加州灰熊",
+  "la": "Ursus arctos californicus",
+  "parent_en": "Brown Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "乌苏里棕熊",
+  "la": "Ursus arctos lasiotus",
+  "parent_en": "Brown Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "满洲棕熊",
+  "la": "Ursus arctos manchuricus",
+  "parent_en": "Brown Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "日本棕熊",
+  "la": "Ursus arctos yesoensis",
+  "parent_en": "Brown Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "棕熊（阿拉斯克恩西斯亚种）",
+  "la": "Ursus arctos alascensis",
+  "parent_en": "Brown Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "棕熊（比纳加德恩西斯亚种）",
+  "la": "Ursus arctos binagadensis",
+  "parent_en": "Brown Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "棕熊（科拉里斯亚种）",
+  "la": "Ursus arctos collaris",
+  "parent_en": "Brown Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "棕熊（达利亚种）",
+  "la": "Ursus arctos dalli",
+  "parent_en": "Brown Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "棕熊（法伊德赫尔比阿努斯亚种）",
+  "la": "Ursus arctos faidherbianus",
+  "parent_en": "Brown Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "棕熊（格亚斯亚种）",
+  "la": "Ursus arctos gyas",
+  "parent_en": "Brown Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "棕熊（卡米恩西斯亚种）",
+  "la": "Ursus arctos kamiensis",
+  "parent_en": "Brown Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "棕熊（拉尔特蒂阿努斯亚种）",
+  "la": "Ursus arctos lartetianus",
+  "parent_en": "Brown Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "棕熊（普里斯库斯亚种）",
+  "la": "Ursus arctos priscus",
+  "parent_en": "Brown Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "棕熊（西特克恩西斯亚种）",
+  "la": "Ursus arctos sitkensis",
+  "parent_en": "Brown Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "棕熊（斯蒂凯埃恩恩西斯亚种）",
+  "la": "Ursus arctos stikeenensis",
+  "parent_en": "Brown Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "棕熊（塔乌巴克恩西斯亚种）",
+  "la": "Ursus arctos taubachensis",
+  "parent_en": "Brown Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲黑熊（指名亚种）",
+  "la": "Ursus americanus americanus",
+  "parent_en": "American Black Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "佛罗里达黑熊",
+  "la": "Ursus americanus floridanus",
+  "parent_en": "American Black Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "路易斯安那黑熊",
+  "la": "Ursus americanus luteolus",
+  "parent_en": "American Black Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "墨西哥黑熊",
+  "la": "Ursus americanus eremicus",
+  "parent_en": "American Black Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "加拿大黑熊",
+  "la": "Ursus americanus canadensis",
+  "parent_en": "American Black Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "基奈黑熊",
+  "la": "Ursus americanus perniger",
+  "parent_en": "American Black Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "温哥华黑熊",
+  "la": "Ursus americanus vancouveri",
+  "parent_en": "American Black Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "新墨西哥黑熊",
+  "la": "Ursus americanus amblyceps",
+  "parent_en": "American Black Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲黑熊（阿尔蒂弗罗恩塔利斯亚种）",
+  "la": "Ursus americanus altifrontalis",
+  "parent_en": "American Black Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲黑熊（阿姆普利德恩斯亚种）",
+  "la": "Ursus americanus amplidens",
+  "parent_en": "American Black Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲黑熊（卡利福尔尼恩西斯亚种）",
+  "la": "Ursus americanus californiensis",
+  "parent_en": "American Black Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲黑熊（卡尔洛特埃亚种）",
+  "la": "Ursus americanus carlottae",
+  "parent_en": "American Black Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲黑熊（西纳莫穆姆亚种）",
+  "la": "Ursus americanus cinnamomum",
+  "parent_en": "American Black Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲黑熊（埃莫恩斯伊亚种）",
+  "la": "Ursus americanus emmonsii",
+  "parent_en": "American Black Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲黑熊（哈米尔托尼亚种）",
+  "la": "Ursus americanus hamiltoni",
+  "parent_en": "American Black Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲黑熊（凯尔莫德伊亚种）",
+  "la": "Ursus americanus kermodei",
+  "parent_en": "American Black Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲黑熊（马凯特斯亚种）",
+  "la": "Ursus americanus machetes",
+  "parent_en": "American Black Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲黑熊（普格纳克斯亚种）",
+  "la": "Ursus americanus pugnax",
+  "parent_en": "American Black Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "亚洲黑熊（指名亚种）",
+  "la": "Ursus thibetanus thibetanus",
+  "parent_en": "Asian Black Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "东北黑熊",
+  "la": "Ursus thibetanus ussuricus",
+  "parent_en": "Asian Black Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "华南黑熊",
+  "la": "Ursus thibetanus mupinensis",
+  "parent_en": "Asian Black Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "台湾黑熊",
+  "la": "Ursus thibetanus formosanus",
+  "parent_en": "Asian Black Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "日本黑熊",
+  "la": "Ursus thibetanus japonicus",
+  "parent_en": "Asian Black Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "亚洲黑熊（科凯尼亚种）",
+  "la": "Ursus thibetanus kokeni",
+  "parent_en": "Asian Black Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "亚洲黑熊（拉尼格尔亚种）",
+  "la": "Ursus thibetanus laniger",
+  "parent_en": "Asian Black Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "亚洲黑熊（梅迪特拉内乌斯亚种）",
+  "la": "Ursus thibetanus mediterraneus",
+  "parent_en": "Asian Black Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "亚洲黑熊（佩尔姆杰阿克亚种）",
+  "la": "Ursus thibetanus permjak",
+  "parent_en": "Asian Black Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "懒熊（指名亚种）",
+  "la": "Melursus ursinus ursinus",
+  "parent_en": "Sloth Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "斯里兰卡懒熊",
+  "la": "Melursus ursinus inornatus",
+  "parent_en": "Sloth Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "马来熊（指名亚种）",
+  "la": "Helarctos malayanus malayanus",
+  "parent_en": "Sun Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "婆罗洲马来熊",
+  "la": "Helarctos malayanus euryspilus",
+  "parent_en": "Sun Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "郊熊",
+  "la": "Agriotherium africanum",
+  "parent_en": "",
+  "rank": "种"
+ },
+ {
+  "cn": "黄鼬（指名亚种）",
+  "la": "Mustela sibirica sibirica",
+  "parent_en": "Siberian Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "东北黄鼬",
+  "la": "Mustela sibirica manchurica",
+  "parent_en": "Siberian Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "四川黄鼬",
+  "la": "Mustela sibirica davidiana",
+  "parent_en": "Siberian Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "黄鼬（福恩塔尼埃尔伊亚种）",
+  "la": "Mustela sibirica fontanierii",
+  "parent_en": "Siberian Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "黄鼬（莫乌皮恩恩西斯亚种）",
+  "la": "Mustela sibirica moupinensis",
+  "parent_en": "Siberian Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "黄鼬（凯尔帕尔蒂斯亚种）",
+  "la": "Mustela sibirica quelpartis",
+  "parent_en": "Siberian Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "黄鼬（苏布赫马卡拉纳亚种）",
+  "la": "Mustela sibirica subhemachalana",
+  "parent_en": "Siberian Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "伶鼬（指名亚种）",
+  "la": "Mustela nivalis nivalis",
+  "parent_en": "Least Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "亚洲伶鼬",
+  "la": "Mustela nivalis vulgaris",
+  "parent_en": "Least Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "北美伶鼬",
+  "la": "Mustela nivalis rixosa",
+  "parent_en": "Least Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "伶鼬（阿莱格尼恩西斯亚种）",
+  "la": "Mustela nivalis allegheniensis",
+  "parent_en": "Least Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "伶鼬（博卡梅拉亚种）",
+  "la": "Mustela nivalis boccamela",
+  "parent_en": "Least Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "伶鼬（卡姆佩斯特里斯亚种）",
+  "la": "Mustela nivalis campestris",
+  "parent_en": "Least Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "伶鼬（卡乌卡西卡亚种）",
+  "la": "Mustela nivalis caucasica",
+  "parent_en": "Least Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "伶鼬（埃斯基莫亚种）",
+  "la": "Mustela nivalis eskimo",
+  "parent_en": "Least Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "伶鼬（福尔莫萨纳亚种）",
+  "la": "Mustela nivalis formosana",
+  "parent_en": "Least Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "伶鼬（赫普特恩埃里亚种）",
+  "la": "Mustela nivalis heptneri",
+  "parent_en": "Least Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "伶鼬（库达尔恩西斯亚种）",
+  "la": "Mustela nivalis kudarensis",
+  "parent_en": "Least Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "伶鼬（莫萨恩恩西斯亚种）",
+  "la": "Mustela nivalis mosanensis",
+  "parent_en": "Least Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "伶鼬（纳米耶伊亚种）",
+  "la": "Mustela nivalis namiyei",
+  "parent_en": "Least Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "伶鼬（努米迪卡亚种）",
+  "la": "Mustela nivalis numidica",
+  "parent_en": "Least Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "伶鼬（帕利达亚种）",
+  "la": "Mustela nivalis pallida",
+  "parent_en": "Least Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "伶鼬（普伊格姆阿埃阿亚种）",
+  "la": "Mustela nivalis pygmaea",
+  "parent_en": "Least Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "伶鼬（罗西卡亚种）",
+  "la": "Mustela nivalis rossica",
+  "parent_en": "Least Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "伶鼬（鲁塞利阿纳亚种）",
+  "la": "Mustela nivalis russelliana",
+  "parent_en": "Least Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "伶鼬（斯托利克兹克阿纳亚种）",
+  "la": "Mustela nivalis stoliczkana",
+  "parent_en": "Least Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "伶鼬（托恩基恩恩西斯亚种）",
+  "la": "Mustela nivalis tonkinensis",
+  "parent_en": "Least Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白鼬（埃斯蒂瓦亚种）",
+  "la": "Mustela erminea aestiva",
+  "parent_en": "Stoat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白鼬（阿尔克特伊卡亚种）",
+  "la": "Mustela erminea arctica",
+  "parent_en": "Stoat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白鼬（指名亚种）",
+  "la": "Mustela erminea erminea",
+  "parent_en": "Stoat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白鼬（费尔加恩埃亚种）",
+  "la": "Mustela erminea ferghanae",
+  "parent_en": "Stoat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白鼬（希贝尔尼卡亚种）",
+  "la": "Mustela erminea hibernica",
+  "parent_en": "Stoat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白鼬（卡内伊亚种）",
+  "la": "Mustela erminea kaneii",
+  "parent_en": "Stoat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白鼬（卡拉吉恩恩西斯亚种）",
+  "la": "Mustela erminea karaginensis",
+  "parent_en": "Stoat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白鼬（尔伊姆阿尼亚种）",
+  "la": "Mustela erminea lymani",
+  "parent_en": "Stoat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白鼬（马尔蒂诺伊亚种）",
+  "la": "Mustela erminea martinoi",
+  "parent_en": "Stoat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白鼬（米尼马亚种）",
+  "la": "Mustela erminea minima",
+  "parent_en": "Stoat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白鼬（莫恩戈利卡亚种）",
+  "la": "Mustela erminea mongolica",
+  "parent_en": "Stoat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白鼬（尼波恩亚种）",
+  "la": "Mustela erminea nippon",
+  "parent_en": "Stoat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白鼬（奥格内维亚种）",
+  "la": "Mustela erminea ognevi",
+  "parent_en": "Stoat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白鼬（波拉里斯亚种）",
+  "la": "Mustela erminea polaris",
+  "parent_en": "Stoat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白鼬（里西恩埃亚种）",
+  "la": "Mustela erminea ricinae",
+  "parent_en": "Stoat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白鼬（萨尔瓦亚种）",
+  "la": "Mustela erminea salva",
+  "parent_en": "Stoat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白鼬（斯塔比利斯亚种）",
+  "la": "Mustela erminea stabilis",
+  "parent_en": "Stoat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白鼬（特贝尔迪纳亚种）",
+  "la": "Mustela erminea teberdina",
+  "parent_en": "Stoat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白鼬（托博利卡亚种）",
+  "la": "Mustela erminea tobolica",
+  "parent_en": "Stoat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "欧洲水貂（比埃德尔马尼亚种）",
+  "la": "Mustela lutreola biedermanni",
+  "parent_en": "European Mink",
+  "rank": "亚种"
+ },
+ {
+  "cn": "欧洲水貂（比诺米纳塔亚种）",
+  "la": "Mustela lutreola binominata",
+  "parent_en": "European Mink",
+  "rank": "亚种"
+ },
+ {
+  "cn": "欧洲水貂（克伊尔伊佩纳亚种）",
+  "la": "Mustela lutreola cylipena",
+  "parent_en": "European Mink",
+  "rank": "亚种"
+ },
+ {
+  "cn": "欧洲水貂（指名亚种）",
+  "la": "Mustela lutreola lutreola",
+  "parent_en": "European Mink",
+  "rank": "亚种"
+ },
+ {
+  "cn": "欧洲水貂（诺维科维亚种）",
+  "la": "Mustela lutreola novikovi",
+  "parent_en": "European Mink",
+  "rank": "亚种"
+ },
+ {
+  "cn": "欧洲水貂（特拉恩斯伊尔夫阿尼卡亚种）",
+  "la": "Mustela lutreola transsylvanica",
+  "parent_en": "European Mink",
+  "rank": "亚种"
+ },
+ {
+  "cn": "欧洲水貂（图罗维亚种）",
+  "la": "Mustela lutreola turovi",
+  "parent_en": "European Mink",
+  "rank": "亚种"
+ },
+ {
+  "cn": "黄腹鼬（卡波里阿科伊亚种）",
+  "la": "Mustela kathiah caporiaccoi",
+  "parent_en": "Yellow-bellied Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "黄腹鼬（指名亚种）",
+  "la": "Mustela kathiah kathiah",
+  "parent_en": "Yellow-bellied Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "马来鼬（莱乌科塞法拉亚种）",
+  "la": "Mustela nudipes leucocephala",
+  "parent_en": "Malaysian Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "马来鼬（指名亚种）",
+  "la": "Mustela nudipes nudipes",
+  "parent_en": "Malaysian Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "香鼬（指名亚种）",
+  "la": "Mustela altaica altaica",
+  "parent_en": "Mountain Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "香鼬（比鲁拉伊亚种）",
+  "la": "Mustela altaica birulai",
+  "parent_en": "Mountain Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "香鼬（拉德伊亚种）",
+  "la": "Mustela altaica raddei",
+  "parent_en": "Mountain Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "香鼬（特莫恩亚种）",
+  "la": "Mustela altaica temon",
+  "parent_en": "Mountain Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "艾鼬（阿德米拉塔亚种）",
+  "la": "Mustela eversmanii admirata",
+  "parent_en": "Steppe Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "艾鼬（阿穆尔恩西斯亚种）",
+  "la": "Mustela eversmanii amurensis",
+  "parent_en": "Steppe Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "艾鼬（贝里恩吉埃亚种）",
+  "la": "Mustela eversmanii beringiae",
+  "parent_en": "Steppe Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "艾鼬（博埃赫姆伊亚种）",
+  "la": "Mustela eversmanii boehmii",
+  "parent_en": "Steppe Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "艾鼬（指名亚种）",
+  "la": "Mustela eversmanii eversmanii",
+  "parent_en": "Steppe Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "艾鼬（胡恩加里卡亚种）",
+  "la": "Mustela eversmanii hungarica",
+  "parent_en": "Steppe Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "艾鼬（拉尔瓦塔亚种）",
+  "la": "Mustela eversmanii larvata",
+  "parent_en": "Steppe Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "艾鼬（米克诺伊亚种）",
+  "la": "Mustela eversmanii michnoi",
+  "parent_en": "Steppe Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "艾鼬（塔拉西卡亚种）",
+  "la": "Mustela eversmanii talassica",
+  "parent_en": "Steppe Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "海达鼬（塞莱恩达亚种）",
+  "la": "Mustela haidarum celenda",
+  "parent_en": "Haida Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "海达鼬（指名亚种）",
+  "la": "Mustela haidarum haidarum",
+  "parent_en": "Haida Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "海达鼬（塞克卢萨亚种）",
+  "la": "Mustela haidarum seclusa",
+  "parent_en": "Haida Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "林鼬（阿恩格利阿亚种）",
+  "la": "Mustela putorius anglia",
+  "parent_en": "European Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "林鼬（奥雷奥拉亚种）",
+  "la": "Mustela putorius aureola",
+  "parent_en": "European Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "林鼬（卡莱多尼埃亚种）",
+  "la": "Mustela putorius caledoniae",
+  "parent_en": "European Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "林鼬（莫斯克恩西斯亚种）",
+  "la": "Mustela putorius mosquensis",
+  "parent_en": "European Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "林鼬（指名亚种）",
+  "la": "Mustela putorius putorius",
+  "parent_en": "European Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "林鼬（罗特斯克伊尔迪亚种）",
+  "la": "Mustela putorius rothschildi",
+  "parent_en": "European Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "理查森鼬（阿拉斯克恩西斯亚种）",
+  "la": "Mustela richardsonii alascensis",
+  "parent_en": "Richardson's Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "理查森鼬（阿恩古伊恩埃亚种）",
+  "la": "Mustela richardsonii anguinae",
+  "parent_en": "Richardson's Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "理查森鼬（阿恩古斯蒂德恩斯亚种）",
+  "la": "Mustela richardsonii angustidens",
+  "parent_en": "Richardson's Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "理查森鼬（巴恩格斯伊亚种）",
+  "la": "Mustela richardsonii bangsi",
+  "parent_en": "Richardson's Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "理查森鼬（西科格纳恩伊亚种）",
+  "la": "Mustela richardsonii cicognanii",
+  "parent_en": "Richardson's Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "理查森鼬（法莱恩达亚种）",
+  "la": "Mustela richardsonii fallenda",
+  "parent_en": "Richardson's Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "理查森鼬（古洛萨亚种）",
+  "la": "Mustela richardsonii gulosa",
+  "parent_en": "Richardson's Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "理查森鼬（伊尼蒂斯亚种）",
+  "la": "Mustela richardsonii initis",
+  "parent_en": "Richardson's Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "理查森鼬（伊恩维克塔亚种）",
+  "la": "Mustela richardsonii invicta",
+  "parent_en": "Richardson's Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "理查森鼬（穆里卡亚种）",
+  "la": "Mustela richardsonii murica",
+  "parent_en": "Richardson's Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "理查森鼬（奥尔伊姆普伊卡亚种）",
+  "la": "Mustela richardsonii olympica",
+  "parent_en": "Richardson's Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "理查森鼬（指名亚种）",
+  "la": "Mustela richardsonii richardsonii",
+  "parent_en": "Richardson's Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "理查森鼬（塞姆普莱伊亚种）",
+  "la": "Mustela richardsonii semplei",
+  "parent_en": "Richardson's Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "理查森鼬（斯特雷阿托里亚种）",
+  "la": "Mustela richardsonii streatori",
+  "parent_en": "Richardson's Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲水貂（指名亚种）",
+  "la": "Neogale vison vison",
+  "parent_en": "American Mink",
+  "rank": "亚种"
+ },
+ {
+  "cn": "阿拉斯加水貂",
+  "la": "Neogale vison ingens",
+  "parent_en": "American Mink",
+  "rank": "亚种"
+ },
+ {
+  "cn": "墨西哥湾水貂",
+  "la": "Neogale vison vulgivagus",
+  "parent_en": "American Mink",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲水貂（埃斯图阿里纳亚种）",
+  "la": "Neogale vison aestuarina",
+  "parent_en": "American Mink",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲水貂（阿尼阿克恩西斯亚种）",
+  "la": "Neogale vison aniakensis",
+  "parent_en": "American Mink",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲水貂（埃内尔古梅诺斯亚种）",
+  "la": "Neogale vison energumenos",
+  "parent_en": "American Mink",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲水貂（埃瓦戈尔亚种）",
+  "la": "Neogale vison evagor",
+  "parent_en": "American Mink",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲水貂（埃韦尔格拉德恩西斯亚种）",
+  "la": "Neogale vison evergladensis",
+  "parent_en": "American Mink",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲水貂（哈利姆内特斯亚种）",
+  "la": "Neogale vison halilimnetes",
+  "parent_en": "American Mink",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲水貂（拉库斯特里斯亚种）",
+  "la": "Neogale vison lacustris",
+  "parent_en": "American Mink",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲水貂（莱蒂费拉亚种）",
+  "la": "Neogale vison letifera",
+  "parent_en": "American Mink",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲水貂（洛沃伊亚种）",
+  "la": "Neogale vison lowii",
+  "parent_en": "American Mink",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲水貂（卢特恩西斯亚种）",
+  "la": "Neogale vison lutensis",
+  "parent_en": "American Mink",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲水貂（梅拉姆佩普拉亚种）",
+  "la": "Neogale vison melampepla",
+  "parent_en": "American Mink",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲水貂（米恩克亚种）",
+  "la": "Neogale vison mink",
+  "parent_en": "American Mink",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲水貂（内索莱斯特斯亚种）",
+  "la": "Neogale vison nesolestes",
+  "parent_en": "American Mink",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲水貂（武尔吉瓦加亚种）",
+  "la": "Neogale vison vulgivaga",
+  "parent_en": "American Mink",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（阿菲尼斯亚种）",
+  "la": "Neogale frenata affinis",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（阿吉利斯亚种）",
+  "la": "Neogale frenata agilis",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（阿莱尼亚种）",
+  "la": "Neogale frenata alleni",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（阿尔蒂弗罗恩塔利斯亚种）",
+  "la": "Neogale frenata altifrontalis",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（阿里佐恩恩西斯亚种）",
+  "la": "Neogale frenata arizonensis",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（阿尔图里亚种）",
+  "la": "Neogale frenata arthuri",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（奥雷奥韦恩特里斯亚种）",
+  "la": "Neogale frenata aureoventris",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（博利维恩西斯亚种）",
+  "la": "Neogale frenata boliviensis",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（科斯塔里克恩西斯亚种）",
+  "la": "Neogale frenata costaricensis",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（埃费拉亚种）",
+  "la": "Neogale frenata effera",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（指名亚种）",
+  "la": "Neogale frenata frenata",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（戈尔德姆阿尼亚种）",
+  "la": "Neogale frenata goldmani",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（格拉西利斯亚种）",
+  "la": "Neogale frenata gracilis",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（赫莱里亚种）",
+  "la": "Neogale frenata helleri",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（伊恩约恩西斯亚种）",
+  "la": "Neogale frenata inyoensis",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（拉蒂罗斯特拉亚种）",
+  "la": "Neogale frenata latirostra",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（莱乌科帕里阿亚种）",
+  "la": "Neogale frenata leucoparia",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（洛恩吉卡乌达亚种）",
+  "la": "Neogale frenata longicauda",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（马克罗福尼阿亚种）",
+  "la": "Neogale frenata macrophonia",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（穆恩达亚种）",
+  "la": "Neogale frenata munda",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（内奥梅克西卡纳亚种）",
+  "la": "Neogale frenata neomexicana",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（内瓦德恩西斯亚种）",
+  "la": "Neogale frenata nevadensis",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（尼卡拉古埃亚种）",
+  "la": "Neogale frenata nicaraguae",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（尼格里阿乌里斯亚种）",
+  "la": "Neogale frenata nigriauris",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（诺蒂阿亚种）",
+  "la": "Neogale frenata notia",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（诺韦博拉克恩西斯亚种）",
+  "la": "Neogale frenata noveboracensis",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（奥西索尔亚种）",
+  "la": "Neogale frenata occisor",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（奥利瓦塞阿亚种）",
+  "la": "Neogale frenata olivacea",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（奥雷戈恩恩西斯亚种）",
+  "la": "Neogale frenata oregonensis",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（奥里巴苏斯亚种）",
+  "la": "Neogale frenata oribasus",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（帕纳姆恩西斯亚种）",
+  "la": "Neogale frenata panamensis",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（佩尼恩苏尔埃亚种）",
+  "la": "Neogale frenata peninsulae",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（佩罗特埃亚种）",
+  "la": "Neogale frenata perotae",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（普里穆利纳亚种）",
+  "la": "Neogale frenata primulina",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（普尔克拉亚种）",
+  "la": "Neogale frenata pulchra",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（萨图拉塔亚种）",
+  "la": "Neogale frenata saturata",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（斯帕迪克斯亚种）",
+  "la": "Neogale frenata spadix",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（特克斯恩西斯亚种）",
+  "la": "Neogale frenata texensis",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（特罗皮卡利斯亚种）",
+  "la": "Neogale frenata tropicalis",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（瓦斯希恩格特奥尼亚种）",
+  "la": "Neogale frenata washingtoni",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾鼬（克萨恩托格恩伊斯亚种）",
+  "la": "Neogale frenata xanthogenys",
+  "parent_en": "Long-tailed Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "非洲鼬（指名亚种）",
+  "la": "Neogale africana africana",
+  "parent_en": "Amazon Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "非洲鼬（斯托尔兹姆阿尼亚种）",
+  "la": "Neogale africana stolzmanni",
+  "parent_en": "Amazon Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "紫貂（指名亚种）",
+  "la": "Martes zibellina zibellina",
+  "parent_en": "Sable",
+  "rank": "亚种"
+ },
+ {
+  "cn": "远东紫貂",
+  "la": "Martes zibellina princeps",
+  "parent_en": "Sable",
+  "rank": "亚种"
+ },
+ {
+  "cn": "萨哈林紫貂",
+  "la": "Martes zibellina sahalinensis",
+  "parent_en": "Sable",
+  "rank": "亚种"
+ },
+ {
+  "cn": "紫貂（阿恩加尔恩西斯亚种）",
+  "la": "Martes zibellina angarensis",
+  "parent_en": "Sable",
+  "rank": "亚种"
+ },
+ {
+  "cn": "紫貂（阿尔塞恩杰维亚种）",
+  "la": "Martes zibellina arsenjevi",
+  "parent_en": "Sable",
+  "rank": "亚种"
+ },
+ {
+  "cn": "紫貂（阿韦里尼亚种）",
+  "la": "Martes zibellina averini",
+  "parent_en": "Sable",
+  "rank": "亚种"
+ },
+ {
+  "cn": "紫貂（布拉克尤拉亚种）",
+  "la": "Martes zibellina brachyura",
+  "parent_en": "Sable",
+  "rank": "亚种"
+ },
+ {
+  "cn": "紫貂（卡姆特斯克阿达利卡亚种）",
+  "la": "Martes zibellina camtschadalica",
+  "parent_en": "Sable",
+  "rank": "亚种"
+ },
+ {
+  "cn": "紫貂（伊利姆皮恩西斯亚种）",
+  "la": "Martes zibellina ilimpiensis",
+  "parent_en": "Sable",
+  "rank": "亚种"
+ },
+ {
+  "cn": "紫貂（贾库特恩西斯亚种）",
+  "la": "Martes zibellina jakutensis",
+  "parent_en": "Sable",
+  "rank": "亚种"
+ },
+ {
+  "cn": "紫貂（利恩科乌恩西斯亚种）",
+  "la": "Martes zibellina linkouensis",
+  "parent_en": "Sable",
+  "rank": "亚种"
+ },
+ {
+  "cn": "紫貂（奥布斯克乌拉亚种）",
+  "la": "Martes zibellina obscura",
+  "parent_en": "Sable",
+  "rank": "亚种"
+ },
+ {
+  "cn": "紫貂（萨贾恩恩西斯亚种）",
+  "la": "Martes zibellina sajanensis",
+  "parent_en": "Sable",
+  "rank": "亚种"
+ },
+ {
+  "cn": "紫貂（斯卡恩塔里卡亚种）",
+  "la": "Martes zibellina schantarica",
+  "parent_en": "Sable",
+  "rank": "亚种"
+ },
+ {
+  "cn": "紫貂（托姆恩西斯亚种）",
+  "la": "Martes zibellina tomensis",
+  "parent_en": "Sable",
+  "rank": "亚种"
+ },
+ {
+  "cn": "紫貂（图恩古斯恩西斯亚种）",
+  "la": "Martes zibellina tungussensis",
+  "parent_en": "Sable",
+  "rank": "亚种"
+ },
+ {
+  "cn": "紫貂（耶尼塞恩西斯亚种）",
+  "la": "Martes zibellina yeniseensis",
+  "parent_en": "Sable",
+  "rank": "亚种"
+ },
+ {
+  "cn": "黄喉貂（指名亚种）",
+  "la": "Martes flavigula flavigula",
+  "parent_en": "Yellow-throated Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "台湾黄喉貂",
+  "la": "Martes flavigula chrysospila",
+  "parent_en": "Yellow-throated Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "海南黄喉貂",
+  "la": "Martes flavigula hainana",
+  "parent_en": "Yellow-throated Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "黄喉貂（阿特里马亚种）",
+  "la": "Martes flavigula aterrima",
+  "parent_en": "Yellow-throated Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "黄喉貂（博雷阿利斯亚种）",
+  "la": "Martes flavigula borealis",
+  "parent_en": "Yellow-throated Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "黄喉貂（赫恩里西亚种）",
+  "la": "Martes flavigula henrici",
+  "parent_en": "Yellow-throated Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "黄喉貂（伊恩多基恩恩西斯亚种）",
+  "la": "Martes flavigula indochinensis",
+  "parent_en": "Yellow-throated Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "黄喉貂（佩尼恩苏拉里斯亚种）",
+  "la": "Martes flavigula peninsularis",
+  "parent_en": "Yellow-throated Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "黄喉貂（罗比恩索尼亚种）",
+  "la": "Martes flavigula robinsoni",
+  "parent_en": "Yellow-throated Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "黄喉貂（萨巴亚种）",
+  "la": "Martes flavigula saba",
+  "parent_en": "Yellow-throated Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "黄喉貂（特伊尔阿努斯亚种）",
+  "la": "Martes flavigula tyrannus",
+  "parent_en": "Yellow-throated Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "石貂（博斯尼阿卡亚种）",
+  "la": "Martes foina bosniaca",
+  "parent_en": "Beech Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "石貂（布尼特斯亚种）",
+  "la": "Martes foina bunites",
+  "parent_en": "Beech Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "石貂（指名亚种）",
+  "la": "Martes foina foina",
+  "parent_en": "Beech Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "石貂（伊恩特尔梅迪阿亚种）",
+  "la": "Martes foina intermedia",
+  "parent_en": "Beech Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "石貂（科兹洛维亚种）",
+  "la": "Martes foina kozlovi",
+  "parent_en": "Beech Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "石貂（梅迪特拉内阿亚种）",
+  "la": "Martes foina mediterranea",
+  "parent_en": "Beech Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "石貂（米莱里亚种）",
+  "la": "Martes foina milleri",
+  "parent_en": "Beech Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "石貂（内赫里恩吉亚种）",
+  "la": "Martes foina nehringi",
+  "parent_en": "Beech Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "石貂（奥格内维亚种）",
+  "la": "Martes foina ognevi",
+  "parent_en": "Beech Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "石貂（帕拉埃斯伊尔亚卡亚种）",
+  "la": "Martes foina palaesyriaca",
+  "parent_en": "Beech Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "石貂（罗萨诺维亚种）",
+  "la": "Martes foina rosanowi",
+  "parent_en": "Beech Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "石貂（斯伊尔亚卡亚种）",
+  "la": "Martes foina syriaca",
+  "parent_en": "Beech Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "石貂（托乌福埃阿亚种）",
+  "la": "Martes foina toufoea",
+  "parent_en": "Beech Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "松貂（库兹内特索维亚种）",
+  "la": "Martes martes kuznetsovi",
+  "parent_en": "Pine Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "松貂（拉蒂恩奥鲁姆亚种）",
+  "la": "Martes martes latinorum",
+  "parent_en": "Pine Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "松貂（洛雷恩齐亚种）",
+  "la": "Martes martes lorenzi",
+  "parent_en": "Pine Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "松貂（指名亚种）",
+  "la": "Martes martes martes",
+  "parent_en": "Pine Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "松貂（米诺里克恩西斯亚种）",
+  "la": "Martes martes minoricensis",
+  "parent_en": "Pine Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "松貂（诺蒂阿利斯亚种）",
+  "la": "Martes martes notialis",
+  "parent_en": "Pine Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "松貂（鲁特纳亚种）",
+  "la": "Martes martes ruthena",
+  "parent_en": "Pine Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "松貂（乌拉尔恩西斯亚种）",
+  "la": "Martes martes uralensis",
+  "parent_en": "Pine Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "纽芬兰貂",
+  "la": "Martes americana atrata",
+  "parent_en": "American Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲貂（阿比埃蒂诺伊德斯亚种）",
+  "la": "Martes americana abietinoides",
+  "parent_en": "American Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲貂（阿克图奥萨亚种）",
+  "la": "Martes americana actuosa",
+  "parent_en": "American Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲貂（指名亚种）",
+  "la": "Martes americana americana",
+  "parent_en": "American Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲貂（凯纳伊恩西斯亚种）",
+  "la": "Martes americana kenaiensis",
+  "parent_en": "American Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "日本貂（科雷恩西斯亚种）",
+  "la": "Martes melampus coreensis",
+  "parent_en": "Japanese Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "日本貂（指名亚种）",
+  "la": "Martes melampus melampus",
+  "parent_en": "Japanese Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "日本貂（特苏恩西斯亚种）",
+  "la": "Martes melampus tsuensis",
+  "parent_en": "Japanese Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "北美貂（指名亚种）",
+  "la": "Martes caurina caurina",
+  "parent_en": "Pacific Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "北美貂（胡姆博尔德特恩西斯亚种）",
+  "la": "Martes caurina humboldtensis",
+  "parent_en": "Pacific Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "北美貂（内索菲拉亚种）",
+  "la": "Martes caurina nesophila",
+  "parent_en": "Pacific Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "北美貂（诺比利斯亚种）",
+  "la": "Martes caurina nobilis",
+  "parent_en": "Pacific Marten",
+  "rank": "亚种"
+ },
+ {
+  "cn": "渔貂（科卢姆比阿纳亚种）",
+  "la": "Pekania pennanti columbiana",
+  "parent_en": "Fisher",
+  "rank": "亚种"
+ },
+ {
+  "cn": "渔貂（帕西菲卡亚种）",
+  "la": "Pekania pennanti pacifica",
+  "parent_en": "Fisher",
+  "rank": "亚种"
+ },
+ {
+  "cn": "渔貂（指名亚种）",
+  "la": "Pekania pennanti pennanti",
+  "parent_en": "Fisher",
+  "rank": "亚种"
+ },
+ {
+  "cn": "欧亚貂熊",
+  "la": "Gulo gulo gulo",
+  "parent_en": "Wolverine",
+  "rank": "亚种"
+ },
+ {
+  "cn": "北美貂熊",
+  "la": "Gulo gulo luscus",
+  "parent_en": "Wolverine",
+  "rank": "亚种"
+ },
+ {
+  "cn": "貂熊（阿尔布斯亚种）",
+  "la": "Gulo gulo albus",
+  "parent_en": "Wolverine",
+  "rank": "亚种"
+ },
+ {
+  "cn": "貂熊（贝雷莱克伊亚种）",
+  "la": "Gulo gulo berelechii",
+  "parent_en": "Wolverine",
+  "rank": "亚种"
+ },
+ {
+  "cn": "貂熊（贾库特恩西斯亚种）",
+  "la": "Gulo gulo jacutensis",
+  "parent_en": "Wolverine",
+  "rank": "亚种"
+ },
+ {
+  "cn": "貂熊（卡特斯克埃马克恩西斯亚种）",
+  "la": "Gulo gulo katschemakensis",
+  "parent_en": "Wolverine",
+  "rank": "亚种"
+ },
+ {
+  "cn": "貂熊（卢特乌斯亚种）",
+  "la": "Gulo gulo luteus",
+  "parent_en": "Wolverine",
+  "rank": "亚种"
+ },
+ {
+  "cn": "貂熊（斯佩拉埃乌斯亚种）",
+  "la": "Gulo gulo spelaeus",
+  "parent_en": "Wolverine",
+  "rank": "亚种"
+ },
+ {
+  "cn": "貂熊（瓦恩科乌韦尔恩西斯亚种）",
+  "la": "Gulo gulo vancouverensis",
+  "parent_en": "Wolverine",
+  "rank": "亚种"
+ },
+ {
+  "cn": "条纹鼬（阿尔贝斯塞恩斯亚种）",
+  "la": "Ictonyx striatus albescens",
+  "parent_en": "Striped Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "条纹鼬（阿雷纳里乌斯亚种）",
+  "la": "Ictonyx striatus arenarius",
+  "parent_en": "Striped Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "条纹鼬（埃尔戈尼斯亚种）",
+  "la": "Ictonyx striatus elgonis",
+  "parent_en": "Striped Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "条纹鼬（埃尔伊特尔阿埃乌斯亚种）",
+  "la": "Ictonyx striatus erythraeus",
+  "parent_en": "Striped Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "条纹鼬（加恩西恩西斯亚种）",
+  "la": "Ictonyx striatus ghansiensis",
+  "parent_en": "Striped Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "条纹鼬（吉加恩特乌斯亚种）",
+  "la": "Ictonyx striatus giganteus",
+  "parent_en": "Striped Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "条纹鼬（伊恩特尔梅迪乌斯亚种）",
+  "la": "Ictonyx striatus intermedius",
+  "parent_en": "Striped Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "条纹鼬（卡拉哈里库斯亚种）",
+  "la": "Ictonyx striatus kalaharicus",
+  "parent_en": "Striped Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "条纹鼬（拉恩卡斯特里亚种）",
+  "la": "Ictonyx striatus lancasteri",
+  "parent_en": "Striped Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "条纹鼬（利姆波恩西斯亚种）",
+  "la": "Ictonyx striatus limpopoensis",
+  "parent_en": "Striped Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "条纹鼬（马克西穆斯亚种）",
+  "la": "Ictonyx striatus maximus",
+  "parent_en": "Striped Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "条纹鼬（奥布斯克乌拉图斯亚种）",
+  "la": "Ictonyx striatus obscuratus",
+  "parent_en": "Striped Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "条纹鼬（奥拉恩吉埃亚种）",
+  "la": "Ictonyx striatus orangiae",
+  "parent_en": "Striped Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "条纹鼬（奥瓦姆博恩西斯亚种）",
+  "la": "Ictonyx striatus ovamboensis",
+  "parent_en": "Striped Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "条纹鼬（普雷托里埃亚种）",
+  "la": "Ictonyx striatus pretoriae",
+  "parent_en": "Striped Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "条纹鼬（塞内加尔恩西斯亚种）",
+  "la": "Ictonyx striatus senegalensis",
+  "parent_en": "Striped Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "条纹鼬（斯霍埃亚种）",
+  "la": "Ictonyx striatus shoae",
+  "parent_en": "Striped Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "条纹鼬（斯霍尔特里德格伊亚种）",
+  "la": "Ictonyx striatus shortridgei",
+  "parent_en": "Striped Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "条纹鼬（指名亚种）",
+  "la": "Ictonyx striatus striatus",
+  "parent_en": "Striped Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "利比亚鼬（指名亚种）",
+  "la": "Poecilictis libyca libyca",
+  "parent_en": "Saharan Striped Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "利比亚鼬（米诺尔亚种）",
+  "la": "Poecilictis libyca minor",
+  "parent_en": "Saharan Striped Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "利比亚鼬（穆尔蒂维塔亚种）",
+  "la": "Poecilictis libyca multivittata",
+  "parent_en": "Saharan Striped Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "利比亚鼬（奥拉利斯亚种）",
+  "la": "Poecilictis libyca oralis",
+  "parent_en": "Saharan Striped Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "利比亚鼬（罗特斯克伊尔迪亚种）",
+  "la": "Poecilictis libyca rothschildi",
+  "parent_en": "Saharan Striped Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白颈鼬（指名亚种）",
+  "la": "Poecilogale albinucha albinucha",
+  "parent_en": "African Striped Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白颈鼬（贝库阿恩埃亚种）",
+  "la": "Poecilogale albinucha bechuanae",
+  "parent_en": "African Striped Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白颈鼬（多格蒂亚种）",
+  "la": "Poecilogale albinucha doggetti",
+  "parent_en": "African Striped Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白颈鼬（莱博姆博亚种）",
+  "la": "Poecilogale albinucha lebombo",
+  "parent_en": "African Striped Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白颈鼬（特拉恩斯夫阿尔恩西斯亚种）",
+  "la": "Poecilogale albinucha transvaalensis",
+  "parent_en": "African Striped Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "小耳鼬（指名亚种）",
+  "la": "Galictis cuja cuja",
+  "parent_en": "Lesser Grison",
+  "rank": "亚种"
+ },
+ {
+  "cn": "小耳鼬（夫拉克斯亚种）",
+  "la": "Galictis cuja furax",
+  "parent_en": "Lesser Grison",
+  "rank": "亚种"
+ },
+ {
+  "cn": "小耳鼬（胡罗纳克斯亚种）",
+  "la": "Galictis cuja huronax",
+  "parent_en": "Lesser Grison",
+  "rank": "亚种"
+ },
+ {
+  "cn": "小耳鼬（卢特奥拉亚种）",
+  "la": "Galictis cuja luteola",
+  "parent_en": "Lesser Grison",
+  "rank": "亚种"
+ },
+ {
+  "cn": "大耳鼬（阿恩迪纳亚种）",
+  "la": "Galictis vittata andina",
+  "parent_en": "Greater Grison",
+  "rank": "亚种"
+ },
+ {
+  "cn": "大耳鼬（布拉西利恩西斯亚种）",
+  "la": "Galictis vittata brasiliensis",
+  "parent_en": "Greater Grison",
+  "rank": "亚种"
+ },
+ {
+  "cn": "大耳鼬（卡纳斯特拉亚种）",
+  "la": "Galictis vittata canastra",
+  "parent_en": "Greater Grison",
+  "rank": "亚种"
+ },
+ {
+  "cn": "大耳鼬（指名亚种）",
+  "la": "Galictis vittata vittata",
+  "parent_en": "Greater Grison",
+  "rank": "亚种"
+ },
+ {
+  "cn": "虎鼬（科斯赫沃尼科维亚种）",
+  "la": "Vormela peregusna koshewnikowi",
+  "parent_en": "Marbled Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "虎鼬（指名亚种）",
+  "la": "Vormela peregusna peregusna",
+  "parent_en": "Marbled Polecat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狐鼬（指名亚种）",
+  "la": "Eira barbara barbara",
+  "parent_en": "Tayra",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狐鼬（比奥洛吉埃亚种）",
+  "la": "Eira barbara biologiae",
+  "parent_en": "Tayra",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狐鼬（伊恩塞尔塔亚种）",
+  "la": "Eira barbara inserta",
+  "parent_en": "Tayra",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狐鼬（马德伊尔恩西斯亚种）",
+  "la": "Eira barbara madeirensis",
+  "parent_en": "Tayra",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狐鼬（佩鲁阿纳亚种）",
+  "la": "Eira barbara peruana",
+  "parent_en": "Tayra",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狐鼬（波利奥塞法拉亚种）",
+  "la": "Eira barbara poliocephala",
+  "parent_en": "Tayra",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狐鼬（塞内克斯亚种）",
+  "la": "Eira barbara senex",
+  "parent_en": "Tayra",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狐鼬（塞尼利斯亚种）",
+  "la": "Eira barbara senilis",
+  "parent_en": "Tayra",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狐鼬（西努恩西斯亚种）",
+  "la": "Eira barbara sinuensis",
+  "parent_en": "Tayra",
+  "rank": "亚种"
+ },
+ {
+  "cn": "南美鼬（指名亚种）",
+  "la": "Lyncodon patagonicus patagonicus",
+  "parent_en": "Patagonian Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "南美鼬（托马西亚种）",
+  "la": "Lyncodon patagonicus thomasi",
+  "parent_en": "Patagonian Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狗獾（指名亚种）",
+  "la": "Meles meles meles",
+  "parent_en": "European Badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "亚洲狗獾",
+  "la": "Meles meles leptorhynchus",
+  "parent_en": "European Badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狗獾（阿塔瓦亚种）",
+  "la": "Meles meles atava",
+  "parent_en": "European Badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狗獾（米莱里亚种）",
+  "la": "Meles meles milleri",
+  "parent_en": "European Badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狗獾（塔克苏斯亚种）",
+  "la": "Meles meles taxus",
+  "parent_en": "European Badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "亚洲獾（阿雷纳里阿亚种）",
+  "la": "Meles leucurus arenaria",
+  "parent_en": "Asian Badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "亚洲獾（指名亚种）",
+  "la": "Meles leucurus leucurus",
+  "parent_en": "Asian Badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "亚洲獾（西比里卡亚种）",
+  "la": "Meles leucurus sibirica",
+  "parent_en": "Asian Badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "亚洲獾（蒂阿恩斯克阿恩恩西斯亚种）",
+  "la": "Meles leucurus tianschanensis",
+  "parent_en": "Asian Badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "北猪獾（指名亚种）",
+  "la": "Arctonyx albogularis albogularis",
+  "parent_en": "Northern Hog Badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "北猪獾（莱乌科拉埃穆斯亚种）",
+  "la": "Arctonyx albogularis leucolaemus",
+  "parent_en": "Northern Hog Badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "鼬獾（费雷奥格里塞阿亚种）",
+  "la": "Melogale moschata ferreogrisea",
+  "parent_en": "Chinese Ferret-badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "鼬獾（哈伊纳恩恩西斯亚种）",
+  "la": "Melogale moschata hainanensis",
+  "parent_en": "Chinese Ferret-badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "鼬獾（米尔西亚种）",
+  "la": "Melogale moschata millsi",
+  "parent_en": "Chinese Ferret-badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "鼬獾（指名亚种）",
+  "la": "Melogale moschata moschata",
+  "parent_en": "Chinese Ferret-badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "鼬獾（索雷拉亚种）",
+  "la": "Melogale moschata sorella",
+  "parent_en": "Chinese Ferret-badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "鼬獾（塔克西拉亚种）",
+  "la": "Melogale moschata taxilla",
+  "parent_en": "Chinese Ferret-badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "缅甸鼬獾（拉奥图姆亚种）",
+  "la": "Melogale personata laotum",
+  "parent_en": "Burmese Ferret-badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "缅甸鼬獾（尼帕尔恩西斯亚种）",
+  "la": "Melogale personata nipalensis",
+  "parent_en": "Burmese Ferret-badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "缅甸鼬獾（指名亚种）",
+  "la": "Melogale personata personata",
+  "parent_en": "Burmese Ferret-badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "缅甸鼬獾（皮埃雷伊亚种）",
+  "la": "Melogale personata pierrei",
+  "parent_en": "Burmese Ferret-badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "缅甸鼬獾（托恩基尼阿亚种）",
+  "la": "Melogale personata tonquinia",
+  "parent_en": "Burmese Ferret-badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "爪哇鼬獾（指名亚种）",
+  "la": "Melogale orientalis orientalis",
+  "parent_en": "Javan Ferret-badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "爪哇鼬獾（苏恩达伊卡亚种）",
+  "la": "Melogale orientalis sundaica",
+  "parent_en": "Javan Ferret-badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "越南鼬獾（指名亚种）",
+  "la": "Melogale cucphuongensis cucphuongensis",
+  "parent_en": "Vietnam Ferret-badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "越南鼬獾（古阿杜恩恩西斯亚种）",
+  "la": "Melogale cucphuongensis guadunensis",
+  "parent_en": "Vietnam Ferret-badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "欧亚水獭（指名亚种）",
+  "la": "Lutra lutra lutra",
+  "parent_en": "Eurasian Otter",
+  "rank": "亚种"
+ },
+ {
+  "cn": "斯里兰卡水獭",
+  "la": "Lutra lutra nair",
+  "parent_en": "Eurasian Otter",
+  "rank": "亚种"
+ },
+ {
+  "cn": "欧亚水獭（阿恩古斯蒂弗罗恩斯亚种）",
+  "la": "Lutra lutra angustifrons",
+  "parent_en": "Eurasian Otter",
+  "rank": "亚种"
+ },
+ {
+  "cn": "欧亚水獭（奥罗布鲁内阿亚种）",
+  "la": "Lutra lutra aurobrunnea",
+  "parent_en": "Eurasian Otter",
+  "rank": "亚种"
+ },
+ {
+  "cn": "欧亚水獭（巴拉恩格亚种）",
+  "la": "Lutra lutra barang",
+  "parent_en": "Eurasian Otter",
+  "rank": "亚种"
+ },
+ {
+  "cn": "欧亚水獭（基恩恩西斯亚种）",
+  "la": "Lutra lutra chinensis",
+  "parent_en": "Eurasian Otter",
+  "rank": "亚种"
+ },
+ {
+  "cn": "欧亚水獭（哈伊纳亚种）",
+  "la": "Lutra lutra hainana",
+  "parent_en": "Eurasian Otter",
+  "rank": "亚种"
+ },
+ {
+  "cn": "欧亚水獭（库塔布亚种）",
+  "la": "Lutra lutra kutab",
+  "parent_en": "Eurasian Otter",
+  "rank": "亚种"
+ },
+ {
+  "cn": "欧亚水獭（梅里迪奥纳利斯亚种）",
+  "la": "Lutra lutra meridionalis",
+  "parent_en": "Eurasian Otter",
+  "rank": "亚种"
+ },
+ {
+  "cn": "欧亚水獭（莫恩蒂科卢斯亚种）",
+  "la": "Lutra lutra monticolus",
+  "parent_en": "Eurasian Otter",
+  "rank": "亚种"
+ },
+ {
+  "cn": "欧亚水獭（塞伊斯塔尼卡亚种）",
+  "la": "Lutra lutra seistanica",
+  "parent_en": "Eurasian Otter",
+  "rank": "亚种"
+ },
+ {
+  "cn": "欧亚水獭（沃希特莱伊亚种）",
+  "la": "Lutra lutra whiteleyi",
+  "parent_en": "Eurasian Otter",
+  "rank": "亚种"
+ },
+ {
+  "cn": "江獭（指名亚种）",
+  "la": "Lutra perspicillata perspicillata",
+  "parent_en": "Smooth-coated Otter",
+  "rank": "亚种"
+ },
+ {
+  "cn": "江獭（西恩迪卡亚种）",
+  "la": "Lutra perspicillata sindica",
+  "parent_en": "Smooth-coated Otter",
+  "rank": "亚种"
+ },
+ {
+  "cn": "南非水獭（指名亚种）",
+  "la": "Lutra capensis capensis",
+  "parent_en": "Cape Otter",
+  "rank": "亚种"
+ },
+ {
+  "cn": "南非水獭（希恩德伊亚种）",
+  "la": "Lutra capensis hindei",
+  "parent_en": "Cape Otter",
+  "rank": "亚种"
+ },
+ {
+  "cn": "南非水獭（梅内莱基亚种）",
+  "la": "Lutra capensis meneleki",
+  "parent_en": "Cape Otter",
+  "rank": "亚种"
+ },
+ {
+  "cn": "刚果水獭（指名亚种）",
+  "la": "Lutra congica congica",
+  "parent_en": "Congo Otter",
+  "rank": "亚种"
+ },
+ {
+  "cn": "刚果水獭（米克罗多恩亚种）",
+  "la": "Lutra congica microdon",
+  "parent_en": "Congo Otter",
+  "rank": "亚种"
+ },
+ {
+  "cn": "刚果水獭（菲利普西亚种）",
+  "la": "Lutra congica philippsi",
+  "parent_en": "Congo Otter",
+  "rank": "亚种"
+ },
+ {
+  "cn": "北美水獭（指名亚种）",
+  "la": "Lontra canadensis canadensis",
+  "parent_en": "North American River Otter",
+  "rank": "亚种"
+ },
+ {
+  "cn": "北美水獭（科迪阿克恩西斯亚种）",
+  "la": "Lontra canadensis kodiacensis",
+  "parent_en": "North American River Otter",
+  "rank": "亚种"
+ },
+ {
+  "cn": "北美水獭（拉塔克西纳亚种）",
+  "la": "Lontra canadensis lataxina",
+  "parent_en": "North American River Otter",
+  "rank": "亚种"
+ },
+ {
+  "cn": "北美水獭（米拉亚种）",
+  "la": "Lontra canadensis mira",
+  "parent_en": "North American River Otter",
+  "rank": "亚种"
+ },
+ {
+  "cn": "北美水獭（帕西菲卡亚种）",
+  "la": "Lontra canadensis pacifica",
+  "parent_en": "North American River Otter",
+  "rank": "亚种"
+ },
+ {
+  "cn": "北美水獭（佩里克尔伊兹奥姆埃亚种）",
+  "la": "Lontra canadensis periclyzomae",
+  "parent_en": "North American River Otter",
+  "rank": "亚种"
+ },
+ {
+  "cn": "北美水獭（索诺拉亚种）",
+  "la": "Lontra canadensis sonora",
+  "parent_en": "North American River Otter",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾水獭（埃努德里斯亚种）",
+  "la": "Lontra longicaudis enudris",
+  "parent_en": "Neotropical Otter",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长尾水獭（指名亚种）",
+  "la": "Lontra longicaudis longicaudis",
+  "parent_en": "Neotropical Otter",
+  "rank": "亚种"
+ },
+ {
+  "cn": "巨獭（指名亚种）",
+  "la": "Pteronura brasiliensis brasiliensis",
+  "parent_en": "Giant Otter",
+  "rank": "亚种"
+ },
+ {
+  "cn": "巨獭（帕拉古阿恩西斯亚种）",
+  "la": "Pteronura brasiliensis paraguaensis",
+  "parent_en": "Giant Otter",
+  "rank": "亚种"
+ },
+ {
+  "cn": "海獭（指名亚种）",
+  "la": "Enhydra lutris lutris",
+  "parent_en": "Sea Otter",
+  "rank": "亚种"
+ },
+ {
+  "cn": "阿拉斯加海獭",
+  "la": "Enhydra lutris kenyoni",
+  "parent_en": "Sea Otter",
+  "rank": "亚种"
+ },
+ {
+  "cn": "加州海獭",
+  "la": "Enhydra lutris nereis",
+  "parent_en": "Sea Otter",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蜜獾（阿布伊斯伊尼卡亚种）",
+  "la": "Mellivora capensis abyssinica",
+  "parent_en": "Honey Badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蜜獾（布埃克内里亚种）",
+  "la": "Mellivora capensis buechneri",
+  "parent_en": "Honey Badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蜜獾（指名亚种）",
+  "la": "Mellivora capensis capensis",
+  "parent_en": "Honey Badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蜜獾（科恩西萨亚种）",
+  "la": "Mellivora capensis concisa",
+  "parent_en": "Honey Badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蜜獾（科托尼亚种）",
+  "la": "Mellivora capensis cottoni",
+  "parent_en": "Honey Badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蜜獾（伊恩迪卡亚种）",
+  "la": "Mellivora capensis indica",
+  "parent_en": "Honey Badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蜜獾（莱乌科诺塔亚种）",
+  "la": "Mellivora capensis leuconota",
+  "parent_en": "Honey Badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蜜獾（马克斯韦利亚种）",
+  "la": "Mellivora capensis maxwelli",
+  "parent_en": "Honey Badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蜜獾（内帕尔恩西斯亚种）",
+  "la": "Mellivora capensis nepalensis",
+  "parent_en": "Honey Badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蜜獾（普米利奥亚种）",
+  "la": "Mellivora capensis pumilio",
+  "parent_en": "Honey Badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蜜獾（西格纳塔亚种）",
+  "la": "Mellivora capensis signata",
+  "parent_en": "Honey Badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蜜獾（维尔索尼亚种）",
+  "la": "Mellivora capensis wilsoni",
+  "parent_en": "Honey Badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲獾（贝尔拉恩迪埃里亚种）",
+  "la": "Taxidea taxus berlandieri",
+  "parent_en": "American Badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲獾（贾克斯奥尼亚种）",
+  "la": "Taxidea taxus jacksoni",
+  "parent_en": "American Badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲獾（杰费尔索恩伊亚种）",
+  "la": "Taxidea taxus jeffersonii",
+  "parent_en": "American Badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲獾（马尔伊尔阿恩迪卡亚种）",
+  "la": "Taxidea taxus marylandica",
+  "parent_en": "American Badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲獾（指名亚种）",
+  "la": "Taxidea taxus taxus",
+  "parent_en": "American Badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "条纹臭鼬（指名亚种）",
+  "la": "Mephitis mephitis mephitis",
+  "parent_en": "Striped Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "加拿大条纹臭鼬",
+  "la": "Mephitis mephitis hudsonica",
+  "parent_en": "Striped Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "墨西哥条纹臭鼬",
+  "la": "Mephitis mephitis nigra",
+  "parent_en": "Striped Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "条纹臭鼬（阿维阿亚种）",
+  "la": "Mephitis mephitis avia",
+  "parent_en": "Striped Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "条纹臭鼬（埃洛恩加塔亚种）",
+  "la": "Mephitis mephitis elongata",
+  "parent_en": "Striped Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "条纹臭鼬（埃斯托尔亚种）",
+  "la": "Mephitis mephitis estor",
+  "parent_en": "Striped Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "条纹臭鼬（霍尔兹恩埃里亚种）",
+  "la": "Mephitis mephitis holzneri",
+  "parent_en": "Striped Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "条纹臭鼬（马乔尔亚种）",
+  "la": "Mephitis mephitis major",
+  "parent_en": "Striped Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "条纹臭鼬（梅索梅拉斯亚种）",
+  "la": "Mephitis mephitis mesomelas",
+  "parent_en": "Striped Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "条纹臭鼬（诺塔亚种）",
+  "la": "Mephitis mephitis notata",
+  "parent_en": "Striped Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "条纹臭鼬（奥西德恩塔利斯亚种）",
+  "la": "Mephitis mephitis occidentalis",
+  "parent_en": "Striped Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "条纹臭鼬（斯皮西格拉达亚种）",
+  "la": "Mephitis mephitis spissigrada",
+  "parent_en": "Striped Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "条纹臭鼬（瓦里阿恩斯亚种）",
+  "la": "Mephitis mephitis varians",
+  "parent_en": "Striped Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "冠臭鼬（埃克西米阿亚种）",
+  "la": "Mephitis macroura eximia",
+  "parent_en": "Hooded Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "冠臭鼬（指名亚种）",
+  "la": "Mephitis macroura macroura",
+  "parent_en": "Hooded Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "冠臭鼬（米莱里亚种）",
+  "la": "Mephitis macroura milleri",
+  "parent_en": "Hooded Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "冠臭鼬（里卡尔德斯奥尼亚种）",
+  "la": "Mephitis macroura richardsoni",
+  "parent_en": "Hooded Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "斑臭鼬（指名亚种）",
+  "la": "Spilogale putorius putorius",
+  "parent_en": "Eastern Spotted Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "斑臭鼬（阿姆巴尔瓦利斯亚种）",
+  "la": "Spilogale putorius ambarvalis",
+  "parent_en": "Eastern Spotted Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "西部斑臭鼬（阿姆菲阿卢斯亚种）",
+  "la": "Spilogale gracilis amphialus",
+  "parent_en": "Western Spotted Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "西部斑臭鼬（指名亚种）",
+  "la": "Spilogale gracilis gracilis",
+  "parent_en": "Western Spotted Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "西部斑臭鼬（拉蒂弗罗恩斯亚种）",
+  "la": "Spilogale gracilis latifrons",
+  "parent_en": "Western Spotted Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "西部斑臭鼬（卢卡萨纳亚种）",
+  "la": "Spilogale gracilis lucasana",
+  "parent_en": "Western Spotted Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "西部斑臭鼬（马尔蒂尔恩西斯亚种）",
+  "la": "Spilogale gracilis martirensis",
+  "parent_en": "Western Spotted Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "西部斑臭鼬（费纳克斯亚种）",
+  "la": "Spilogale gracilis phenax",
+  "parent_en": "Western Spotted Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "侏斑臭鼬（奥斯特拉利斯亚种）",
+  "la": "Spilogale pygmaea australis",
+  "parent_en": "Pygmy Spotted Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "侏斑臭鼬（伊恩特尔梅迪阿亚种）",
+  "la": "Spilogale pygmaea intermedia",
+  "parent_en": "Pygmy Spotted Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "侏斑臭鼬（指名亚种）",
+  "la": "Spilogale pygmaea pygmaea",
+  "parent_en": "Pygmy Spotted Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "南部斑臭鼬（指名亚种）",
+  "la": "Spilogale angustifrons angustifrons",
+  "parent_en": "Southern Spotted Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "南部斑臭鼬（塞莱里斯亚种）",
+  "la": "Spilogale angustifrons celeris",
+  "parent_en": "Southern Spotted Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "南部斑臭鼬（埃拉塔亚种）",
+  "la": "Spilogale angustifrons elata",
+  "parent_en": "Southern Spotted Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "南部斑臭鼬（特罗皮卡利斯亚种）",
+  "la": "Spilogale angustifrons tropicalis",
+  "parent_en": "Southern Spotted Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白背臭鼬（菲吉恩西亚种）",
+  "la": "Conepatus leuconotus figginsi",
+  "parent_en": "White-backed Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白背臭鼬（指名亚种）",
+  "la": "Conepatus leuconotus leuconotus",
+  "parent_en": "White-backed Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白背臭鼬（特尔马莱斯特斯亚种）",
+  "la": "Conepatus leuconotus telmalestes",
+  "parent_en": "White-backed Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "亚马逊臭鼬（科内帕特尔亚种）",
+  "la": "Conepatus semistriatus conepatl",
+  "parent_en": "Striped Hog-nosed Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "亚马逊臭鼬（埃利埃塞里亚种）",
+  "la": "Conepatus semistriatus elieceri",
+  "parent_en": "Striped Hog-nosed Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "亚马逊臭鼬（利纳雷西亚种）",
+  "la": "Conepatus semistriatus linaresi",
+  "parent_en": "Striped Hog-nosed Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "亚马逊臭鼬（奥贾斯特伊亚种）",
+  "la": "Conepatus semistriatus ojastii",
+  "parent_en": "Striped Hog-nosed Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "亚马逊臭鼬（指名亚种）",
+  "la": "Conepatus semistriatus semistriatus",
+  "parent_en": "Striped Hog-nosed Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "亚马逊臭鼬（塔克西努斯亚种）",
+  "la": "Conepatus semistriatus taxinus",
+  "parent_en": "Striped Hog-nosed Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "亚马逊臭鼬（特里库鲁斯亚种）",
+  "la": "Conepatus semistriatus trichurus",
+  "parent_en": "Striped Hog-nosed Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "亚马逊臭鼬（尤卡塔尼库斯亚种）",
+  "la": "Conepatus semistriatus yucatanicus",
+  "parent_en": "Striped Hog-nosed Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "亚马逊臭鼬（佐里诺亚种）",
+  "la": "Conepatus semistriatus zorrino",
+  "parent_en": "Striped Hog-nosed Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "智利臭鼬（布迪尼亚种）",
+  "la": "Conepatus chinga budini",
+  "parent_en": "Molina's Hog-nosed Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "智利臭鼬（卡斯塔内乌斯亚种）",
+  "la": "Conepatus chinga castaneus",
+  "parent_en": "Molina's Hog-nosed Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "智利臭鼬（指名亚种）",
+  "la": "Conepatus chinga chinga",
+  "parent_en": "Molina's Hog-nosed Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "智利臭鼬（吉布索尼亚种）",
+  "la": "Conepatus chinga gibsoni",
+  "parent_en": "Molina's Hog-nosed Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "智利臭鼬（伊恩卡亚种）",
+  "la": "Conepatus chinga inca",
+  "parent_en": "Molina's Hog-nosed Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "智利臭鼬（梅恩多苏斯亚种）",
+  "la": "Conepatus chinga mendosus",
+  "parent_en": "Molina's Hog-nosed Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "智利臭鼬（普罗特乌斯亚种）",
+  "la": "Conepatus chinga proteus",
+  "parent_en": "Molina's Hog-nosed Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "智利臭鼬（雷克斯亚种）",
+  "la": "Conepatus chinga rex",
+  "parent_en": "Molina's Hog-nosed Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "智利臭鼬（苏福卡恩斯亚种）",
+  "la": "Conepatus chinga suffocans",
+  "parent_en": "Molina's Hog-nosed Skunk",
+  "rank": "亚种"
+ },
+ {
+  "cn": "马来臭獾（指名亚种）",
+  "la": "Mydaus javanensis javanensis",
+  "parent_en": "Sunda Stink Badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "马来臭獾（卢西费尔亚种）",
+  "la": "Mydaus javanensis lucifer",
+  "parent_en": "Sunda Stink Badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "马来臭獾（奥卢拉亚种）",
+  "la": "Mydaus javanensis ollula",
+  "parent_en": "Sunda Stink Badger",
+  "rank": "亚种"
+ },
+ {
+  "cn": "浣熊（指名亚种）",
+  "la": "Procyon lotor lotor",
+  "parent_en": "Raccoon",
+  "rank": "亚种"
+ },
+ {
+  "cn": "佛罗里达浣熊",
+  "la": "Procyon lotor elucus",
+  "parent_en": "Raccoon",
+  "rank": "亚种"
+ },
+ {
+  "cn": "墨西哥浣熊",
+  "la": "Procyon lotor hernandezii",
+  "parent_en": "Raccoon",
+  "rank": "亚种"
+ },
+ {
+  "cn": "浣熊（奥斯皮卡图斯亚种）",
+  "la": "Procyon lotor auspicatus",
+  "parent_en": "Raccoon",
+  "rank": "亚种"
+ },
+ {
+  "cn": "浣熊（埃克斯塞尔苏斯亚种）",
+  "la": "Procyon lotor excelsus",
+  "parent_en": "Raccoon",
+  "rank": "亚种"
+ },
+ {
+  "cn": "浣熊（夫斯西佩斯亚种）",
+  "la": "Procyon lotor fuscipes",
+  "parent_en": "Raccoon",
+  "rank": "亚种"
+ },
+ {
+  "cn": "浣熊（格洛韦拉莱尼亚种）",
+  "la": "Procyon lotor gloveralleni",
+  "parent_en": "Raccoon",
+  "rank": "亚种"
+ },
+ {
+  "cn": "浣熊（格里内利亚种）",
+  "la": "Procyon lotor grinnelli",
+  "parent_en": "Raccoon",
+  "rank": "亚种"
+ },
+ {
+  "cn": "浣熊（希尔图斯亚种）",
+  "la": "Procyon lotor hirtus",
+  "parent_en": "Raccoon",
+  "rank": "亚种"
+ },
+ {
+  "cn": "浣熊（伊恩卡乌图斯亚种）",
+  "la": "Procyon lotor incautus",
+  "parent_en": "Raccoon",
+  "rank": "亚种"
+ },
+ {
+  "cn": "浣熊（伊内斯佩拉图斯亚种）",
+  "la": "Procyon lotor inesperatus",
+  "parent_en": "Raccoon",
+  "rank": "亚种"
+ },
+ {
+  "cn": "浣熊（伊恩苏拉里斯亚种）",
+  "la": "Procyon lotor insularis",
+  "parent_en": "Raccoon",
+  "rank": "亚种"
+ },
+ {
+  "cn": "浣熊（利托雷乌斯亚种）",
+  "la": "Procyon lotor litoreus",
+  "parent_en": "Raccoon",
+  "rank": "亚种"
+ },
+ {
+  "cn": "浣熊（马里努斯亚种）",
+  "la": "Procyon lotor marinus",
+  "parent_en": "Raccoon",
+  "rank": "亚种"
+ },
+ {
+  "cn": "浣熊（马伊纳尔迪亚种）",
+  "la": "Procyon lotor maynardi",
+  "parent_en": "Raccoon",
+  "rank": "亚种"
+ },
+ {
+  "cn": "浣熊（梅加洛多乌斯亚种）",
+  "la": "Procyon lotor megalodous",
+  "parent_en": "Raccoon",
+  "rank": "亚种"
+ },
+ {
+  "cn": "浣熊（帕西菲库斯亚种）",
+  "la": "Procyon lotor pacificus",
+  "parent_en": "Raccoon",
+  "rank": "亚种"
+ },
+ {
+  "cn": "浣熊（帕利杜斯亚种）",
+  "la": "Procyon lotor pallidus",
+  "parent_en": "Raccoon",
+  "rank": "亚种"
+ },
+ {
+  "cn": "浣熊（普索拉亚种）",
+  "la": "Procyon lotor psora",
+  "parent_en": "Raccoon",
+  "rank": "亚种"
+ },
+ {
+  "cn": "浣熊（普米卢斯亚种）",
+  "la": "Procyon lotor pumilus",
+  "parent_en": "Raccoon",
+  "rank": "亚种"
+ },
+ {
+  "cn": "浣熊（西穆斯亚种）",
+  "la": "Procyon lotor simus",
+  "parent_en": "Raccoon",
+  "rank": "亚种"
+ },
+ {
+  "cn": "浣熊（瓦恩科乌韦尔恩西斯亚种）",
+  "la": "Procyon lotor vancouverensis",
+  "parent_en": "Raccoon",
+  "rank": "亚种"
+ },
+ {
+  "cn": "食蟹浣熊（埃卡托里阿利斯亚种）",
+  "la": "Procyon cancrivorus aequatorialis",
+  "parent_en": "Crab-eating Raccoon",
+  "rank": "亚种"
+ },
+ {
+  "cn": "食蟹浣熊（指名亚种）",
+  "la": "Procyon cancrivorus cancrivorus",
+  "parent_en": "Crab-eating Raccoon",
+  "rank": "亚种"
+ },
+ {
+  "cn": "食蟹浣熊（尼格里佩斯亚种）",
+  "la": "Procyon cancrivorus nigripes",
+  "parent_en": "Crab-eating Raccoon",
+  "rank": "亚种"
+ },
+ {
+  "cn": "食蟹浣熊（帕纳姆恩西斯亚种）",
+  "la": "Procyon cancrivorus panamensis",
+  "parent_en": "Crab-eating Raccoon",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长鼻浣熊（指名亚种）",
+  "la": "Nasua nasua nasua",
+  "parent_en": "South American Coati",
+  "rank": "亚种"
+ },
+ {
+  "cn": "玻利维亚长鼻浣熊",
+  "la": "Nasua nasua boliviensis",
+  "parent_en": "South American Coati",
+  "rank": "亚种"
+ },
+ {
+  "cn": "巴拉圭长鼻浣熊",
+  "la": "Nasua nasua paraguayae",
+  "parent_en": "South American Coati",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长鼻浣熊（阿里卡纳亚种）",
+  "la": "Nasua nasua aricana",
+  "parent_en": "South American Coati",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长鼻浣熊（卡恩达塞亚种）",
+  "la": "Nasua nasua candace",
+  "parent_en": "South American Coati",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长鼻浣熊（西内拉斯塞恩斯亚种）",
+  "la": "Nasua nasua cinerascens",
+  "parent_en": "South American Coati",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长鼻浣熊（多尔萨利斯亚种）",
+  "la": "Nasua nasua dorsalis",
+  "parent_en": "South American Coati",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长鼻浣熊（马恩伊乌姆亚种）",
+  "la": "Nasua nasua manium",
+  "parent_en": "South American Coati",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长鼻浣熊（莫恩塔纳亚种）",
+  "la": "Nasua nasua montana",
+  "parent_en": "South American Coati",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长鼻浣熊（基库阿亚种）",
+  "la": "Nasua nasua quichua",
+  "parent_en": "South American Coati",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长鼻浣熊（索利塔里斯亚种）",
+  "la": "Nasua nasua solitaris",
+  "parent_en": "South American Coati",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长鼻浣熊（斯帕迪塞阿亚种）",
+  "la": "Nasua nasua spadicea",
+  "parent_en": "South American Coati",
+  "rank": "亚种"
+ },
+ {
+  "cn": "长鼻浣熊（维塔亚种）",
+  "la": "Nasua nasua vittata",
+  "parent_en": "South American Coati",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白鼻浣熊（莫拉里斯亚种）",
+  "la": "Nasua narica molaris",
+  "parent_en": "White-nosed Coati",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白鼻浣熊（指名亚种）",
+  "la": "Nasua narica narica",
+  "parent_en": "White-nosed Coati",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白鼻浣熊（内尔索尼亚种）",
+  "la": "Nasua narica nelsoni",
+  "parent_en": "White-nosed Coati",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白鼻浣熊（尤卡塔尼卡亚种）",
+  "la": "Nasua narica yucatanica",
+  "parent_en": "White-nosed Coati",
+  "rank": "亚种"
+ },
+ {
+  "cn": "奥凌戈（赫尔斯赫克奥维特齐亚种）",
+  "la": "Bassaricyon neblina hershkovitzi",
+  "parent_en": "Olinguito",
+  "rank": "亚种"
+ },
+ {
+  "cn": "奥凌戈（指名亚种）",
+  "la": "Bassaricyon neblina neblina",
+  "parent_en": "Olinguito",
+  "rank": "亚种"
+ },
+ {
+  "cn": "奥凌戈（奥斯博尔尼亚种）",
+  "la": "Bassaricyon neblina osborni",
+  "parent_en": "Olinguito",
+  "rank": "亚种"
+ },
+ {
+  "cn": "奥凌戈（鲁贝尔亚种）",
+  "la": "Bassaricyon neblina ruber",
+  "parent_en": "Olinguito",
+  "rank": "亚种"
+ },
+ {
+  "cn": "安第斯犬浣熊（指名亚种）",
+  "la": "Bassaricyon medius medius",
+  "parent_en": "Andean Olingo",
+  "rank": "亚种"
+ },
+ {
+  "cn": "安第斯犬浣熊（奥里诺穆斯亚种）",
+  "la": "Bassaricyon medius orinomus",
+  "parent_en": "Andean Olingo",
+  "rank": "亚种"
+ },
+ {
+  "cn": "巴拿马犬浣熊（指名亚种）",
+  "la": "Bassaricyon alleni alleni",
+  "parent_en": "Allen's Olingo",
+  "rank": "亚种"
+ },
+ {
+  "cn": "巴拿马犬浣熊（贝达尔迪亚种）",
+  "la": "Bassaricyon alleni beddardi",
+  "parent_en": "Allen's Olingo",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蓬尾浣熊（阿里佐恩恩西斯亚种）",
+  "la": "Bassariscus astutus arizonensis",
+  "parent_en": "Ring-tailed Cat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蓬尾浣熊（指名亚种）",
+  "la": "Bassariscus astutus astutus",
+  "parent_en": "Ring-tailed Cat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蓬尾浣熊（博莱伊亚种）",
+  "la": "Bassariscus astutus bolei",
+  "parent_en": "Ring-tailed Cat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蓬尾浣熊（科恩西图斯亚种）",
+  "la": "Bassariscus astutus consitus",
+  "parent_en": "Ring-tailed Cat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蓬尾浣熊（弗拉武斯亚种）",
+  "la": "Bassariscus astutus flavus",
+  "parent_en": "Ring-tailed Cat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蓬尾浣熊（伊恩苏利科拉亚种）",
+  "la": "Bassariscus astutus insulicola",
+  "parent_en": "Ring-tailed Cat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蓬尾浣熊（马克多乌加利亚种）",
+  "la": "Bassariscus astutus macdougalli",
+  "parent_en": "Ring-tailed Cat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蓬尾浣熊（内瓦德恩西斯亚种）",
+  "la": "Bassariscus astutus nevadensis",
+  "parent_en": "Ring-tailed Cat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蓬尾浣熊（奥克塔武斯亚种）",
+  "la": "Bassariscus astutus octavus",
+  "parent_en": "Ring-tailed Cat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蓬尾浣熊（帕尔马里乌斯亚种）",
+  "la": "Bassariscus astutus palmarius",
+  "parent_en": "Ring-tailed Cat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蓬尾浣熊（拉普托尔亚种）",
+  "la": "Bassariscus astutus raptor",
+  "parent_en": "Ring-tailed Cat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蓬尾浣熊（萨克西科拉亚种）",
+  "la": "Bassariscus astutus saxicola",
+  "parent_en": "Ring-tailed Cat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蓬尾浣熊（维莱蒂亚种）",
+  "la": "Bassariscus astutus willetti",
+  "parent_en": "Ring-tailed Cat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蓬尾浣熊（尤马恩恩西斯亚种）",
+  "la": "Bassariscus astutus yumanensis",
+  "parent_en": "Ring-tailed Cat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "中美洲环尾浣熊（拉特拉恩斯亚种）",
+  "la": "Bassariscus sumichrasti latrans",
+  "parent_en": "Cacomistle",
+  "rank": "亚种"
+ },
+ {
+  "cn": "中美洲环尾浣熊（诺蒂努斯亚种）",
+  "la": "Bassariscus sumichrasti notinus",
+  "parent_en": "Cacomistle",
+  "rank": "亚种"
+ },
+ {
+  "cn": "中美洲环尾浣熊（奥阿克萨克恩西斯亚种）",
+  "la": "Bassariscus sumichrasti oaxacensis",
+  "parent_en": "Cacomistle",
+  "rank": "亚种"
+ },
+ {
+  "cn": "中美洲环尾浣熊（指名亚种）",
+  "la": "Bassariscus sumichrasti sumichrasti",
+  "parent_en": "Cacomistle",
+  "rank": "亚种"
+ },
+ {
+  "cn": "中美洲环尾浣熊（瓦里阿比利斯亚种）",
+  "la": "Bassariscus sumichrasti variabilis",
+  "parent_en": "Cacomistle",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蜜熊（指名亚种）",
+  "la": "Potos flavus flavus",
+  "parent_en": "Kinkajou",
+  "rank": "亚种"
+ },
+ {
+  "cn": "中美蜜熊",
+  "la": "Potos flavus chiriquensis",
+  "parent_en": "Kinkajou",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蜜熊（卡帕德恩西斯亚种）",
+  "la": "Potos flavus chapadensis",
+  "parent_en": "Kinkajou",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蜜熊（梅加洛图斯亚种）",
+  "la": "Potos flavus megalotus",
+  "parent_en": "Kinkajou",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蜜熊（梅里德恩西斯亚种）",
+  "la": "Potos flavus meridensis",
+  "parent_en": "Kinkajou",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蜜熊（莫德斯图斯亚种）",
+  "la": "Potos flavus modestus",
+  "parent_en": "Kinkajou",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蜜熊（诺克图尔努斯亚种）",
+  "la": "Potos flavus nocturnus",
+  "parent_en": "Kinkajou",
+  "rank": "亚种"
+ },
+ {
+  "cn": "蜜熊（普雷赫恩西利斯亚种）",
+  "la": "Potos flavus prehensilis",
+  "parent_en": "Kinkajou",
+  "rank": "亚种"
+ },
+ {
+  "cn": "小熊猫（指名亚种）",
+  "la": "Ailurus fulgens fulgens",
+  "parent_en": "Red Panda",
+  "rank": "亚种"
+ },
+ {
+  "cn": "西部北海狮",
+  "la": "Eumetopias jubatus jubatus",
+  "parent_en": "Steller Sea Lion",
+  "rank": "亚种"
+ },
+ {
+  "cn": "东部北海狮",
+  "la": "Eumetopias jubatus monteriensis",
+  "parent_en": "Steller Sea Lion",
+  "rank": "亚种"
+ },
+ {
+  "cn": "海狗（指名亚种）",
+  "la": "Callorhinus ursinus ursinus",
+  "parent_en": "Northern Fur Seal",
+  "rank": "亚种"
+ },
+ {
+  "cn": "阿拉斯加海狗",
+  "la": "Callorhinus ursinus alascanus",
+  "parent_en": "Northern Fur Seal",
+  "rank": "亚种"
+ },
+ {
+  "cn": "南非海狗（多里费鲁斯亚种）",
+  "la": "Arctocephalus pusillus doriferus",
+  "parent_en": "Cape Fur Seal",
+  "rank": "亚种"
+ },
+ {
+  "cn": "南非海狗（指名亚种）",
+  "la": "Arctocephalus pusillus pusillus",
+  "parent_en": "Cape Fur Seal",
+  "rank": "亚种"
+ },
+ {
+  "cn": "太平洋海象",
+  "la": "Odobenus rosmarus divergens",
+  "parent_en": "Walrus",
+  "rank": "亚种"
+ },
+ {
+  "cn": "大西洋海象",
+  "la": "Odobenus rosmarus rosmarus",
+  "parent_en": "Walrus",
+  "rank": "亚种"
+ },
+ {
+  "cn": "港海豹（梅洛恩埃亚种）",
+  "la": "Phoca vitulina mellonae",
+  "parent_en": "Harbour Seal",
+  "rank": "亚种"
+ },
+ {
+  "cn": "港海豹（里卡尔德伊亚种）",
+  "la": "Phoca vitulina richardii",
+  "parent_en": "Harbour Seal",
+  "rank": "亚种"
+ },
+ {
+  "cn": "港海豹（指名亚种）",
+  "la": "Phoca vitulina vitulina",
+  "parent_en": "Harbour Seal",
+  "rank": "亚种"
+ },
+ {
+  "cn": "环斑海豹（指名亚种）",
+  "la": "Pusa hispida hispida",
+  "parent_en": "Ringed Seal",
+  "rank": "亚种"
+ },
+ {
+  "cn": "波的尼亚环斑海豹",
+  "la": "Pusa hispida botnica",
+  "parent_en": "Ringed Seal",
+  "rank": "亚种"
+ },
+ {
+  "cn": "拉多加环斑海豹",
+  "la": "Pusa hispida ladogensis",
+  "parent_en": "Ringed Seal",
+  "rank": "亚种"
+ },
+ {
+  "cn": "鄂霍次克环斑海豹",
+  "la": "Pusa hispida ochotensis",
+  "parent_en": "Ringed Seal",
+  "rank": "亚种"
+ },
+ {
+  "cn": "髯海豹（指名亚种）",
+  "la": "Erignathus barbatus barbatus",
+  "parent_en": "Bearded Seal",
+  "rank": "亚种"
+ },
+ {
+  "cn": "髯海豹（纳乌蒂库斯亚种）",
+  "la": "Erignathus barbatus nauticus",
+  "parent_en": "Bearded Seal",
+  "rank": "亚种"
+ },
+ {
+  "cn": "灰海豹（阿特拉恩蒂库斯亚种）",
+  "la": "Halichoerus grypus atlanticus",
+  "parent_en": "Grey Seal",
+  "rank": "亚种"
+ },
+ {
+  "cn": "灰海豹（指名亚种）",
+  "la": "Halichoerus grypus grypus",
+  "parent_en": "Grey Seal",
+  "rank": "亚种"
+ }
+]

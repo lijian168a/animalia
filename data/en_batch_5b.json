@@ -1,0 +1,350 @@
+[
+ {
+  "cn": "灰狐（尼格里罗斯特里斯亚种）",
+  "la": "Urocyon cinereoargenteus nigrirostris",
+  "parent_en": "Gray Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "灰狐（奥克伊特奥斯亚种）",
+  "la": "Urocyon cinereoargenteus ocythous",
+  "parent_en": "Gray Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "灰狐（奥里诺穆斯亚种）",
+  "la": "Urocyon cinereoargenteus orinomus",
+  "parent_en": "Gray Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "灰狐（佩尼恩苏拉里斯亚种）",
+  "la": "Urocyon cinereoargenteus peninsularis",
+  "parent_en": "Gray Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "灰狐（斯科特伊亚种）",
+  "la": "Urocyon cinereoargenteus scottii",
+  "parent_en": "Gray Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "灰狐（托沃恩斯埃恩迪亚种）",
+  "la": "Urocyon cinereoargenteus townsendi",
+  "parent_en": "Gray Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "灰狐（韦内祖埃尔埃亚种）",
+  "la": "Urocyon cinereoargenteus venezuelae",
+  "parent_en": "Gray Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "岛屿灰狐（指名亚种）",
+  "la": "Urocyon littoralis littoralis",
+  "parent_en": "Island Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "圣尼古拉斯岛屿灰狐",
+  "la": "Urocyon littoralis dickeyi",
+  "parent_en": "Island Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "岛屿灰狐（卡塔利恩埃亚种）",
+  "la": "Urocyon littoralis catalinae",
+  "parent_en": "Island Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "岛屿灰狐（克莱梅恩特埃亚种）",
+  "la": "Urocyon littoralis clementae",
+  "parent_en": "Island Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "岛屿灰狐（萨恩塔克鲁兹埃亚种）",
+  "la": "Urocyon littoralis santacruzae",
+  "parent_en": "Island Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "岛屿灰狐（萨恩塔罗斯埃亚种）",
+  "la": "Urocyon littoralis santarosae",
+  "parent_en": "Island Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "大耳狐（指名亚种）",
+  "la": "Otocyon megalotis megalotis",
+  "parent_en": "Bat-eared Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "东非大耳狐",
+  "la": "Otocyon megalotis virgatus",
+  "parent_en": "Bat-eared Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "埃塞俄比亚大耳狐",
+  "la": "Otocyon megalotis canescens",
+  "parent_en": "Bat-eared Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "貉（指名亚种）",
+  "la": "Nyctereutes procyonoides procyonoides",
+  "parent_en": "Raccoon Dog",
+  "rank": "亚种"
+ },
+ {
+  "cn": "东北貉",
+  "la": "Nyctereutes procyonoides ussuriensis",
+  "parent_en": "Raccoon Dog",
+  "rank": "亚种"
+ },
+ {
+  "cn": "韩国貉",
+  "la": "Nyctereutes procyonoides koreensis",
+  "parent_en": "Raccoon Dog",
+  "rank": "亚种"
+ },
+ {
+  "cn": "西南貉",
+  "la": "Nyctereutes procyonoides orestes",
+  "parent_en": "Raccoon Dog",
+  "rank": "亚种"
+ },
+ {
+  "cn": "日本貉（阿尔布斯亚种）",
+  "la": "Nyctereutes viverrinus albus",
+  "parent_en": "Japanese Raccoon Dog",
+  "rank": "亚种"
+ },
+ {
+  "cn": "日本貉（指名亚种）",
+  "la": "Nyctereutes viverrinus viverrinus",
+  "parent_en": "Japanese Raccoon Dog",
+  "rank": "亚种"
+ },
+ {
+  "cn": "食蟹狐（指名亚种）",
+  "la": "Cerdocyon thous thous",
+  "parent_en": "Crab-eating Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "南美食蟹狐",
+  "la": "Cerdocyon thous azarae",
+  "parent_en": "Crab-eating Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "食蟹狐（阿基卢斯亚种）",
+  "la": "Cerdocyon thous aquilus",
+  "parent_en": "Crab-eating Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "食蟹狐（埃恩特雷里阿努斯亚种）",
+  "la": "Cerdocyon thous entrerianus",
+  "parent_en": "Crab-eating Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "食蟹狐（格尔马努斯亚种）",
+  "la": "Cerdocyon thous germanus",
+  "parent_en": "Crab-eating Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "丛林犬（帕纳姆恩西斯亚种）",
+  "la": "Speothos venaticus panamensis",
+  "parent_en": "Bush Dog",
+  "rank": "亚种"
+ },
+ {
+  "cn": "丛林犬（指名亚种）",
+  "la": "Speothos venaticus venaticus",
+  "parent_en": "Bush Dog",
+  "rank": "亚种"
+ },
+ {
+  "cn": "丛林犬（维恩格伊亚种）",
+  "la": "Speothos venaticus wingei",
+  "parent_en": "Bush Dog",
+  "rank": "亚种"
+ },
+ {
+  "cn": "山狐（阿恩迪纳亚种）",
+  "la": "Lycalopex culpaeus andina",
+  "parent_en": "Culpeo",
+  "rank": "亚种"
+ },
+ {
+  "cn": "山狐（指名亚种）",
+  "la": "Lycalopex culpaeus culpaeus",
+  "parent_en": "Culpeo",
+  "rank": "亚种"
+ },
+ {
+  "cn": "山狐（雷伊斯伊亚种）",
+  "la": "Lycalopex culpaeus reissii",
+  "parent_en": "Culpeo",
+  "rank": "亚种"
+ },
+ {
+  "cn": "南美灰狐（指名亚种）",
+  "la": "Lycalopex grisea grisea",
+  "parent_en": "South American Gray Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "阿根廷南美灰狐",
+  "la": "Lycalopex grisea domeykoanus",
+  "parent_en": "South American Gray Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "潘帕斯狐（指名亚种）",
+  "la": "Lycalopex gymnocerca gymnocerca",
+  "parent_en": "Pampas Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "巴拉圭潘帕斯狐",
+  "la": "Lycalopex gymnocerca antiquus",
+  "parent_en": "Pampas Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "潘帕斯狐（阿扎里卡亚种）",
+  "la": "Lycalopex gymnocerca azarica",
+  "parent_en": "Pampas Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "潘帕斯狐（多梅伊科阿纳亚种）",
+  "la": "Lycalopex gymnocerca domeykoana",
+  "parent_en": "Pampas Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "潘帕斯狐（格拉西利斯亚种）",
+  "la": "Lycalopex gymnocerca gracilis",
+  "parent_en": "Pampas Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "潘帕斯狐（洛尔迪亚种）",
+  "la": "Lycalopex gymnocerca lordi",
+  "parent_en": "Pampas Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "潘帕斯狐（马乌利尼卡亚种）",
+  "la": "Lycalopex gymnocerca maullinica",
+  "parent_en": "Pampas Fox",
+  "rank": "亚种"
+ },
+ {
+  "cn": "鬃狼（指名亚种）",
+  "la": "Chrysocyon brachyurus brachyurus",
+  "parent_en": "Maned Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "南鬃狼",
+  "la": "Chrysocyon brachyurus jubatus",
+  "parent_en": "Maned Wolf",
+  "rank": "亚种"
+ },
+ {
+  "cn": "黄昏犬",
+  "la": "Hesperocyon gregarius",
+  "parent_en": "",
+  "rank": "种"
+ },
+ {
+  "cn": "威尔逊原黄昏犬",
+  "la": "Prohesperocyon wilsoni",
+  "parent_en": "",
+  "rank": "种"
+ },
+ {
+  "cn": "冠中犬",
+  "la": "Mesocyon coryphaeus",
+  "parent_en": "",
+  "rank": "种"
+ },
+ {
+  "cn": "厚齿强犬",
+  "la": "Enhydrocyon crassidens",
+  "parent_en": "",
+  "rank": "种"
+ },
+ {
+  "cn": "弗里克奥斯本犬",
+  "la": "Osbornodon fricki",
+  "parent_en": "",
+  "rank": "种"
+ },
+ {
+  "cn": "约瑟夫副强犬",
+  "la": "Paraenhydrocyon josephi",
+  "parent_en": "",
+  "rank": "种"
+ },
+ {
+  "cn": "海滨噬骨犬",
+  "la": "Borophagus littoralis",
+  "parent_en": "",
+  "rank": "种"
+ },
+ {
+  "cn": "上犬",
+  "la": "Epicyon haydeni",
+  "parent_en": "",
+  "rank": "种"
+ },
+ {
+  "cn": "凶上犬",
+  "la": "Epicyon saevus",
+  "parent_en": "",
+  "rank": "种"
+ },
+ {
+  "cn": "凶猛猫犬",
+  "la": "Aelurodon ferox",
+  "parent_en": "",
+  "rank": "种"
+ },
+ {
+  "cn": "獾形猫犬",
+  "la": "Aelurodon taxoides",
+  "parent_en": "",
+  "rank": "种"
+ },
+ {
+  "cn": "短吻汤氏犬",
+  "la": "Tomarctus brevirostris",
+  "parent_en": "",
+  "rank": "种"
+ },
+ {
+  "cn": "细齿始犬",
+  "la": "Archaeocyon leptodus",
+  "parent_en": "",
+  "rank": "种"
+ },
+ {
+  "cn": "四川大熊猫",
+  "la": "Ailuropoda melanoleuca melanoleuca",
+  "parent_en": "Giant Panda",
+  "rank": "亚种"
+ }
+]

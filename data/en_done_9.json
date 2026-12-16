@@ -1,0 +1,462 @@
+[
+ {
+  "cn": "北猪獾（指名亚种）",
+  "en": "Northern Hog Badger (nominate subspecies)"
+ },
+ {
+  "cn": "北猪獾（莱乌科拉埃穆斯亚种）",
+  "en": "Northern Hog Badger (subspecies leucolaemus)"
+ },
+ {
+  "cn": "鼬獾（费雷奥格里塞阿亚种）",
+  "en": "Chinese Ferret-badger (subspecies ferreogrisea)"
+ },
+ {
+  "cn": "鼬獾（哈伊纳恩恩西斯亚种）",
+  "en": "Chinese Ferret-badger (subspecies hainanensis)"
+ },
+ {
+  "cn": "鼬獾（米尔西亚种）",
+  "en": "Chinese Ferret-badger (subspecies millsi)"
+ },
+ {
+  "cn": "鼬獾（指名亚种）",
+  "en": "Chinese Ferret-badger (nominate subspecies)"
+ },
+ {
+  "cn": "鼬獾（索雷拉亚种）",
+  "en": "Chinese Ferret-badger (subspecies sorella)"
+ },
+ {
+  "cn": "鼬獾（塔克西拉亚种）",
+  "en": "Chinese Ferret-badger (subspecies taxilla)"
+ },
+ {
+  "cn": "缅甸鼬獾（拉奥图姆亚种）",
+  "en": "Burmese Ferret-badger (subspecies laotum)"
+ },
+ {
+  "cn": "缅甸鼬獾（尼帕尔恩西斯亚种）",
+  "en": "Burmese Ferret-badger (subspecies nipalensis)"
+ },
+ {
+  "cn": "缅甸鼬獾（指名亚种）",
+  "en": "Burmese Ferret-badger (nominate subspecies)"
+ },
+ {
+  "cn": "缅甸鼬獾（皮埃雷伊亚种）",
+  "en": "Burmese Ferret-badger (subspecies pierrei)"
+ },
+ {
+  "cn": "缅甸鼬獾（托恩基尼阿亚种）",
+  "en": "Burmese Ferret-badger (subspecies tonquinia)"
+ },
+ {
+  "cn": "爪哇鼬獾（指名亚种）",
+  "en": "Javan Ferret-badger (nominate subspecies)"
+ },
+ {
+  "cn": "爪哇鼬獾（苏恩达伊卡亚种）",
+  "en": "Javan Ferret-badger (subspecies sundaica)"
+ },
+ {
+  "cn": "越南鼬獾（指名亚种）",
+  "en": "Vietnam Ferret-badger (nominate subspecies)"
+ },
+ {
+  "cn": "越南鼬獾（古阿杜恩恩西斯亚种）",
+  "en": "Vietnam Ferret-badger (subspecies guadunensis)"
+ },
+ {
+  "cn": "欧亚水獭（指名亚种）",
+  "en": "Eurasian Otter (nominate subspecies)"
+ },
+ {
+  "cn": "斯里兰卡水獭",
+  "en": "Sri Lankan Eurasian Otter"
+ },
+ {
+  "cn": "欧亚水獭（阿恩古斯蒂弗罗恩斯亚种）",
+  "en": "Eurasian Otter (subspecies angustifrons)"
+ },
+ {
+  "cn": "欧亚水獭（奥罗布鲁内阿亚种）",
+  "en": "Eurasian Otter (subspecies aurobrunnea)"
+ },
+ {
+  "cn": "欧亚水獭（巴拉恩格亚种）",
+  "en": "Eurasian Otter (subspecies barang)"
+ },
+ {
+  "cn": "欧亚水獭（基恩恩西斯亚种）",
+  "en": "Eurasian Otter (subspecies chinensis)"
+ },
+ {
+  "cn": "欧亚水獭（哈伊纳亚种）",
+  "en": "Eurasian Otter (subspecies hainana)"
+ },
+ {
+  "cn": "欧亚水獭（库塔布亚种）",
+  "en": "Eurasian Otter (subspecies kutab)"
+ },
+ {
+  "cn": "欧亚水獭（梅里迪奥纳利斯亚种）",
+  "en": "Eurasian Otter (subspecies meridionalis)"
+ },
+ {
+  "cn": "欧亚水獭（莫恩蒂科卢斯亚种）",
+  "en": "Eurasian Otter (subspecies monticolus)"
+ },
+ {
+  "cn": "欧亚水獭（塞伊斯塔尼卡亚种）",
+  "en": "Eurasian Otter (subspecies seistanica)"
+ },
+ {
+  "cn": "欧亚水獭（沃希特莱伊亚种）",
+  "en": "Eurasian Otter (subspecies whiteleyi)"
+ },
+ {
+  "cn": "江獭（指名亚种）",
+  "en": "Smooth-coated Otter (nominate subspecies)"
+ },
+ {
+  "cn": "江獭（西恩迪卡亚种）",
+  "en": "Smooth-coated Otter (subspecies sindica)"
+ },
+ {
+  "cn": "南非水獭（指名亚种）",
+  "en": "Cape Otter (nominate subspecies)"
+ },
+ {
+  "cn": "南非水獭（希恩德伊亚种）",
+  "en": "Cape Otter (subspecies hindei)"
+ },
+ {
+  "cn": "南非水獭（梅内莱基亚种）",
+  "en": "Cape Otter (subspecies meneleki)"
+ },
+ {
+  "cn": "刚果水獭（指名亚种）",
+  "en": "Congo Otter (nominate subspecies)"
+ },
+ {
+  "cn": "刚果水獭（米克罗多恩亚种）",
+  "en": "Congo Otter (subspecies microdon)"
+ },
+ {
+  "cn": "刚果水獭（菲利普西亚种）",
+  "en": "Congo Otter (subspecies philippsi)"
+ },
+ {
+  "cn": "北美水獭（指名亚种）",
+  "en": "North American River Otter (nominate subspecies)"
+ },
+ {
+  "cn": "北美水獭（科迪阿克恩西斯亚种）",
+  "en": "North American River Otter (subspecies kodiacensis)"
+ },
+ {
+  "cn": "北美水獭（拉塔克西纳亚种）",
+  "en": "North American River Otter (subspecies lataxina)"
+ },
+ {
+  "cn": "北美水獭（米拉亚种）",
+  "en": "North American River Otter (subspecies mira)"
+ },
+ {
+  "cn": "北美水獭（帕西菲卡亚种）",
+  "en": "North American River Otter (subspecies pacifica)"
+ },
+ {
+  "cn": "北美水獭（佩里克尔伊兹奥姆埃亚种）",
+  "en": "North American River Otter (subspecies periclyzomae)"
+ },
+ {
+  "cn": "北美水獭（索诺拉亚种）",
+  "en": "North American River Otter (subspecies sonora)"
+ },
+ {
+  "cn": "长尾水獭（埃努德里斯亚种）",
+  "en": "Neotropical Otter (subspecies enudris)"
+ },
+ {
+  "cn": "长尾水獭（指名亚种）",
+  "en": "Neotropical Otter (nominate subspecies)"
+ },
+ {
+  "cn": "巨獭（指名亚种）",
+  "en": "Giant Otter (nominate subspecies)"
+ },
+ {
+  "cn": "巨獭（帕拉古阿恩西斯亚种）",
+  "en": "Giant Otter (subspecies paraguaensis)"
+ },
+ {
+  "cn": "海獭（指名亚种）",
+  "en": "Sea Otter (nominate subspecies)"
+ },
+ {
+  "cn": "阿拉斯加海獭",
+  "en": "Alaskan Sea Otter"
+ },
+ {
+  "cn": "加州海獭",
+  "en": "Californian Sea Otter"
+ },
+ {
+  "cn": "蜜獾（阿布伊斯伊尼卡亚种）",
+  "en": "Honey Badger (subspecies abyssinica)"
+ },
+ {
+  "cn": "蜜獾（布埃克内里亚种）",
+  "en": "Honey Badger (subspecies buechneri)"
+ },
+ {
+  "cn": "蜜獾（指名亚种）",
+  "en": "Honey Badger (nominate subspecies)"
+ },
+ {
+  "cn": "蜜獾（科恩西萨亚种）",
+  "en": "Honey Badger (subspecies concisa)"
+ },
+ {
+  "cn": "蜜獾（科托尼亚种）",
+  "en": "Honey Badger (subspecies cottoni)"
+ },
+ {
+  "cn": "蜜獾（伊恩迪卡亚种）",
+  "en": "Honey Badger (subspecies indica)"
+ },
+ {
+  "cn": "蜜獾（莱乌科诺塔亚种）",
+  "en": "Honey Badger (subspecies leuconota)"
+ },
+ {
+  "cn": "蜜獾（马克斯韦利亚种）",
+  "en": "Honey Badger (subspecies maxwelli)"
+ },
+ {
+  "cn": "蜜獾（内帕尔恩西斯亚种）",
+  "en": "Honey Badger (subspecies nepalensis)"
+ },
+ {
+  "cn": "蜜獾（普米利奥亚种）",
+  "en": "Honey Badger (subspecies pumilio)"
+ },
+ {
+  "cn": "蜜獾（西格纳塔亚种）",
+  "en": "Honey Badger (subspecies signata)"
+ },
+ {
+  "cn": "蜜獾（维尔索尼亚种）",
+  "en": "Honey Badger (subspecies wilsoni)"
+ },
+ {
+  "cn": "美洲獾（贝尔拉恩迪埃里亚种）",
+  "en": "American Badger (subspecies berlandieri)"
+ },
+ {
+  "cn": "美洲獾（贾克斯奥尼亚种）",
+  "en": "American Badger (subspecies jacksoni)"
+ },
+ {
+  "cn": "美洲獾（杰费尔索恩伊亚种）",
+  "en": "American Badger (subspecies jeffersonii)"
+ },
+ {
+  "cn": "美洲獾（马尔伊尔阿恩迪卡亚种）",
+  "en": "American Badger (subspecies marylandica)"
+ },
+ {
+  "cn": "美洲獾（指名亚种）",
+  "en": "American Badger (nominate subspecies)"
+ },
+ {
+  "cn": "条纹臭鼬（指名亚种）",
+  "en": "Striped Skunk (nominate subspecies)"
+ },
+ {
+  "cn": "加拿大条纹臭鼬",
+  "en": "Canadian Striped Skunk"
+ },
+ {
+  "cn": "墨西哥条纹臭鼬",
+  "en": "Mexican Striped Skunk"
+ },
+ {
+  "cn": "条纹臭鼬（阿维阿亚种）",
+  "en": "Striped Skunk (subspecies avia)"
+ },
+ {
+  "cn": "条纹臭鼬（埃洛恩加塔亚种）",
+  "en": "Striped Skunk (subspecies elongata)"
+ },
+ {
+  "cn": "条纹臭鼬（埃斯托尔亚种）",
+  "en": "Striped Skunk (subspecies estor)"
+ },
+ {
+  "cn": "条纹臭鼬（霍尔兹恩埃里亚种）",
+  "en": "Striped Skunk (subspecies holzneri)"
+ },
+ {
+  "cn": "条纹臭鼬（马乔尔亚种）",
+  "en": "Striped Skunk (subspecies major)"
+ },
+ {
+  "cn": "条纹臭鼬（梅索梅拉斯亚种）",
+  "en": "Striped Skunk (subspecies mesomelas)"
+ },
+ {
+  "cn": "条纹臭鼬（诺塔亚种）",
+  "en": "Striped Skunk (subspecies notata)"
+ },
+ {
+  "cn": "条纹臭鼬（奥西德恩塔利斯亚种）",
+  "en": "Striped Skunk (subspecies occidentalis)"
+ },
+ {
+  "cn": "条纹臭鼬（斯皮西格拉达亚种）",
+  "en": "Striped Skunk (subspecies spissigrada)"
+ },
+ {
+  "cn": "条纹臭鼬（瓦里阿恩斯亚种）",
+  "en": "Striped Skunk (subspecies varians)"
+ },
+ {
+  "cn": "冠臭鼬（埃克西米阿亚种）",
+  "en": "Hooded Skunk (subspecies eximia)"
+ },
+ {
+  "cn": "冠臭鼬（指名亚种）",
+  "en": "Hooded Skunk (nominate subspecies)"
+ },
+ {
+  "cn": "冠臭鼬（米莱里亚种）",
+  "en": "Hooded Skunk (subspecies milleri)"
+ },
+ {
+  "cn": "冠臭鼬（里卡尔德斯奥尼亚种）",
+  "en": "Hooded Skunk (subspecies richardsoni)"
+ },
+ {
+  "cn": "斑臭鼬（指名亚种）",
+  "en": "Eastern Spotted Skunk (nominate subspecies)"
+ },
+ {
+  "cn": "斑臭鼬（阿姆巴尔瓦利斯亚种）",
+  "en": "Eastern Spotted Skunk (subspecies ambarvalis)"
+ },
+ {
+  "cn": "西部斑臭鼬（阿姆菲阿卢斯亚种）",
+  "en": "Western Spotted Skunk (subspecies amphialus)"
+ },
+ {
+  "cn": "西部斑臭鼬（指名亚种）",
+  "en": "Western Spotted Skunk (nominate subspecies)"
+ },
+ {
+  "cn": "西部斑臭鼬（拉蒂弗罗恩斯亚种）",
+  "en": "Western Spotted Skunk (subspecies latifrons)"
+ },
+ {
+  "cn": "西部斑臭鼬（卢卡萨纳亚种）",
+  "en": "Western Spotted Skunk (subspecies lucasana)"
+ },
+ {
+  "cn": "西部斑臭鼬（马尔蒂尔恩西斯亚种）",
+  "en": "Western Spotted Skunk (subspecies martirensis)"
+ },
+ {
+  "cn": "西部斑臭鼬（费纳克斯亚种）",
+  "en": "Western Spotted Skunk (subspecies phenax)"
+ },
+ {
+  "cn": "侏斑臭鼬（奥斯特拉利斯亚种）",
+  "en": "Pygmy Spotted Skunk (subspecies australis)"
+ },
+ {
+  "cn": "侏斑臭鼬（伊恩特尔梅迪阿亚种）",
+  "en": "Pygmy Spotted Skunk (subspecies intermedia)"
+ },
+ {
+  "cn": "侏斑臭鼬（指名亚种）",
+  "en": "Pygmy Spotted Skunk (nominate subspecies)"
+ },
+ {
+  "cn": "南部斑臭鼬（指名亚种）",
+  "en": "Southern Spotted Skunk (nominate subspecies)"
+ },
+ {
+  "cn": "南部斑臭鼬（塞莱里斯亚种）",
+  "en": "Southern Spotted Skunk (subspecies celeris)"
+ },
+ {
+  "cn": "南部斑臭鼬（埃拉塔亚种）",
+  "en": "Southern Spotted Skunk (subspecies elata)"
+ },
+ {
+  "cn": "南部斑臭鼬（特罗皮卡利斯亚种）",
+  "en": "Southern Spotted Skunk (subspecies tropicalis)"
+ },
+ {
+  "cn": "白背臭鼬（菲吉恩西亚种）",
+  "en": "White-backed Skunk (subspecies figginsi)"
+ },
+ {
+  "cn": "白背臭鼬（指名亚种）",
+  "en": "White-backed Skunk (nominate subspecies)"
+ },
+ {
+  "cn": "白背臭鼬（特尔马莱斯特斯亚种）",
+  "en": "White-backed Skunk (subspecies telmalestes)"
+ },
+ {
+  "cn": "亚马逊臭鼬（科内帕特尔亚种）",
+  "en": "Striped Hog-nosed Skunk (subspecies conepatl)"
+ },
+ {
+  "cn": "亚马逊臭鼬（埃利埃塞里亚种）",
+  "en": "Striped Hog-nosed Skunk (subspecies elieceri)"
+ },
+ {
+  "cn": "亚马逊臭鼬（利纳雷西亚种）",
+  "en": "Striped Hog-nosed Skunk (subspecies linaresi)"
+ },
+ {
+  "cn": "亚马逊臭鼬（奥贾斯特伊亚种）",
+  "en": "Striped Hog-nosed Skunk (subspecies ojastii)"
+ },
+ {
+  "cn": "亚马逊臭鼬（指名亚种）",
+  "en": "Striped Hog-nosed Skunk (nominate subspecies)"
+ },
+ {
+  "cn": "亚马逊臭鼬（塔克西努斯亚种）",
+  "en": "Striped Hog-nosed Skunk (subspecies taxinus)"
+ },
+ {
+  "cn": "亚马逊臭鼬（特里库鲁斯亚种）",
+  "en": "Striped Hog-nosed Skunk (subspecies trichurus)"
+ },
+ {
+  "cn": "亚马逊臭鼬（尤卡塔尼库斯亚种）",
+  "en": "Striped Hog-nosed Skunk (subspecies yucatanicus)"
+ },
+ {
+  "cn": "亚马逊臭鼬（佐里诺亚种）",
+  "en": "Striped Hog-nosed Skunk (subspecies zorrino)"
+ },
+ {
+  "cn": "智利臭鼬（布迪尼亚种）",
+  "en": "Molina's Hog-nosed Skunk (subspecies budini)"
+ },
+ {
+  "cn": "智利臭鼬（卡斯塔内乌斯亚种）",
+  "en": "Molina's Hog-nosed Skunk (subspecies castaneus)"
+ },
+ {
+  "cn": "智利臭鼬（指名亚种）",
+  "en": "Molina's Hog-nosed Skunk (nominate subspecies)"
+ }
+]

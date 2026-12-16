@@ -1,0 +1,266 @@
+{
+ "狮": {
+  "ancestor_cn": "化石狮",
+  "ancestor_en": "Fossil Lion",
+  "ancestor_la": "Panthera fossilis",
+  "level": "种",
+  "source": "Turner & Antón 1997",
+  "confidence": "主流假说"
+ },
+ "虎": {
+  "ancestor_cn": "龙担虎",
+  "ancestor_en": "Longdan Tiger",
+  "ancestor_la": "Panthera zdanskyi",
+  "level": "种",
+  "source": "Mazák et al. 2011",
+  "confidence": "主流假说"
+ },
+ "豹": {
+  "ancestor_cn": "早期豹属",
+  "ancestor_en": "Early Panthera",
+  "ancestor_la": "Panthera sp.",
+  "level": "属",
+  "source": "Werdelin & Sanders 2010",
+  "confidence": "存疑"
+ },
+ "雪豹": {
+  "ancestor_cn": "早期豹属",
+  "ancestor_en": "Early Panthera",
+  "ancestor_la": "Panthera sp.",
+  "level": "属",
+  "source": "Werdelin & Sanders 2010",
+  "confidence": "存疑"
+ },
+ "美洲豹": {
+  "ancestor_cn": "冈巴佐格豹",
+  "ancestor_en": "Gombaszög Panther",
+  "ancestor_la": "Panthera gombaszogensis",
+  "level": "种",
+  "source": "Hemmer 1979",
+  "confidence": "主流假说"
+ },
+ "家猫": {
+  "ancestor_cn": "非洲野猫",
+  "ancestor_en": "African Wildcat",
+  "ancestor_la": "Felis lybica",
+  "level": "种",
+  "source": "Driscoll et al. 2007",
+  "confidence": "明确"
+ },
+ "狼": {
+  "ancestor_cn": "莫斯巴赫狼",
+  "ancestor_en": "Mosbach Wolf",
+  "ancestor_la": "Canis mosbachensis",
+  "level": "种",
+  "source": "Wang & Tedford 2008",
+  "confidence": "主流假说"
+ },
+ "郊狼": {
+  "ancestor_cn": "兔食犬",
+  "ancestor_en": "Lepophagus Canis",
+  "ancestor_la": "Canis lepophagus",
+  "level": "种",
+  "source": "Wang & Tedford 2008",
+  "confidence": "主流假说"
+ },
+ "赤狐": {
+  "ancestor_cn": "早期狐属",
+  "ancestor_en": "Early Vulpes",
+  "ancestor_la": "Vulpes sp.",
+  "level": "属",
+  "source": "Werdelin & Sanders 2010",
+  "confidence": "存疑"
+ },
+ "非洲野犬": {
+  "ancestor_cn": "早期非洲野犬属",
+  "ancestor_en": "Early Lycaon",
+  "ancestor_la": "Lycaon sp.",
+  "level": "属",
+  "source": "Werdelin & Sanders 2010",
+  "confidence": "存疑"
+ },
+ "棕熊": {
+  "ancestor_cn": "埃楚斯堪熊",
+  "ancestor_en": "Etruscan Bear",
+  "ancestor_la": "Ursus etruscus",
+  "level": "种",
+  "source": "Kurtén 1968",
+  "confidence": "主流假说"
+ },
+ "北极熊": {
+  "ancestor_cn": "棕熊",
+  "ancestor_en": "Brown Bear",
+  "ancestor_la": "Ursus arctos",
+  "level": "种",
+  "source": "Krause et al. 2008",
+  "confidence": "明确"
+ },
+ "大熊猫": {
+  "ancestor_cn": "小种大熊猫",
+  "ancestor_en": "Pygmy Giant Panda",
+  "ancestor_la": "Ailuropoda microta",
+  "level": "种",
+  "source": "Jin et al. 2007",
+  "confidence": "主流假说"
+ },
+ "海獭": {
+  "ancestor_cn": "早期海獭属",
+  "ancestor_en": "Early Enhydra",
+  "ancestor_la": "Enhydra sp.",
+  "level": "属",
+  "source": "Berta et al. 2015",
+  "confidence": "存疑"
+ },
+ "海象": {
+  "ancestor_cn": "早期海象类",
+  "ancestor_en": "Early Walrus",
+  "ancestor_la": "Ontocetus sp.",
+  "level": "属",
+  "source": "Deméré et al. 2003",
+  "confidence": "存疑"
+ },
+ "亚洲象": {
+  "ancestor_cn": "古亚洲象",
+  "ancestor_en": "Ancient Asian Elephant",
+  "ancestor_la": "Elephas hysudricus",
+  "level": "种",
+  "source": "Shoshani & Tassy 1996",
+  "confidence": "主流假说"
+ },
+ "非洲草原象": {
+  "ancestor_cn": "阿达乌罗拉象",
+  "ancestor_en": "Adaurora Elephant",
+  "ancestor_la": "Loxodonta adaurora",
+  "level": "种",
+  "source": "Shoshani & Tassy 1996",
+  "confidence": "主流假说"
+ },
+ "洞狮": {
+  "ancestor_cn": "化石狮",
+  "ancestor_en": "Fossil Lion",
+  "ancestor_la": "Panthera fossilis",
+  "level": "种",
+  "source": "Turner & Antón 1997",
+  "confidence": "主流假说"
+ },
+ "恐狼": {
+  "ancestor_cn": "早期恐狼类",
+  "ancestor_en": "Early Aenocyon",
+  "ancestor_la": "Aenocyon sp.",
+  "level": "属",
+  "source": "Wang & Tedford 2008",
+  "confidence": "存疑"
+ },
+ "美洲黑熊": {
+  "ancestor_cn": "阿布斯楚斯熊",
+  "ancestor_en": "Abstrusus Bear",
+  "ancestor_la": "Ursus abstrusus",
+  "level": "种",
+  "source": "Kurtén 1968",
+  "confidence": "主流假说"
+ },
+ "猎豹": {
+  "ancestor_cn": "帕丁猎豹",
+  "ancestor_en": "Pardinensis Cheetah",
+  "ancestor_la": "Acinonyx pardinensis",
+  "level": "种",
+  "source": "Turner & Antón 1997",
+  "confidence": "主流假说"
+ },
+ "欧亚猞猁": {
+  "ancestor_cn": "伊西多尔猞猁",
+  "ancestor_en": "Issiodorensis Lynx",
+  "ancestor_la": "Lynx issiodorensis",
+  "level": "种",
+  "source": "Kurtén 1968",
+  "confidence": "主流假说"
+ },
+ "加拿大猞猁": {
+  "ancestor_cn": "欧亚猞猁",
+  "ancestor_en": "Eurasian Lynx",
+  "ancestor_la": "Lynx lynx",
+  "level": "种",
+  "source": "Werdelin & Sanders 2010",
+  "confidence": "主流假说"
+ },
+ "美洲狮": {
+  "ancestor_cn": "帕多伊德美洲狮",
+  "ancestor_en": "Pardoides Puma",
+  "ancestor_la": "Puma pardoides",
+  "level": "种",
+  "source": "Werdelin & Sanders 2010",
+  "confidence": "主流假说"
+ },
+ "真猛犸象": {
+  "ancestor_cn": "草原猛犸象",
+  "ancestor_en": "Steppe Mammoth",
+  "ancestor_la": "Mammuthus trogontherii",
+  "level": "种",
+  "source": "Lister & Sher 2001",
+  "confidence": "明确"
+ },
+ "哥伦比亚猛犸象": {
+  "ancestor_cn": "草原猛犸象",
+  "ancestor_en": "Steppe Mammoth",
+  "ancestor_la": "Mammuthus trogontherii",
+  "level": "种",
+  "source": "Lister & Sher 2001",
+  "confidence": "主流假说"
+ },
+ "非洲森林象": {
+  "ancestor_cn": "阿达乌罗拉象",
+  "ancestor_en": "Adaurora Elephant",
+  "ancestor_la": "Loxodonta adaurora",
+  "level": "种",
+  "source": "Shoshani & Tassy 1996",
+  "confidence": "主流假说"
+ },
+ "亚洲黑熊": {
+  "ancestor_cn": "埃楚斯堪熊",
+  "ancestor_en": "Etruscan Bear",
+  "ancestor_la": "Ursus etruscus",
+  "level": "种",
+  "source": "Kurtén 1968",
+  "confidence": "存疑"
+ },
+ "豺": {
+  "ancestor_cn": "狼形异豺",
+  "ancestor_en": "Lycaonoides Xenocyon",
+  "ancestor_la": "Xenocyon lycaonoides",
+  "level": "种",
+  "source": "Wang & Tedford 2008",
+  "confidence": "主流假说"
+ },
+ "貉": {
+  "ancestor_cn": "中国貉",
+  "ancestor_en": "Chinese Raccoon Dog",
+  "ancestor_la": "Nyctereutes sinensis",
+  "level": "种",
+  "source": "Wang & Tedford 2008",
+  "confidence": "存疑"
+ },
+ "斑海豹": {
+  "ancestor_cn": "早期海豹属",
+  "ancestor_en": "Early Phoca",
+  "ancestor_la": "Phoca sp.",
+  "level": "属",
+  "source": "Berta et al. 2015",
+  "confidence": "存疑"
+ },
+ "环斑海豹": {
+  "ancestor_cn": "早期环斑海豹属",
+  "ancestor_en": "Early Pusa",
+  "ancestor_la": "Pusa sp.",
+  "level": "属",
+  "source": "Berta et al. 2015",
+  "confidence": "存疑"
+ },
+ "非洲野猫": {
+  "ancestor_cn": "野猫",
+  "ancestor_en": "Wildcat",
+  "ancestor_la": "Felis silvestris",
+  "level": "种",
+  "source": "Driscoll et al. 2007",
+  "confidence": "存疑"
+ }
+}

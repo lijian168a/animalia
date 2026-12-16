@@ -1,0 +1,28 @@
+# 擂台与项目介绍模块已下线归档（2026-12-15）
+/battle /archive/arena 302
+/battle/ /archive/arena 302
+/battle/* /archive/arena 302
+/case /archive/arena 302
+/case/ /archive/arena 302
+/case/* /archive/arena 302
+/c-basics / 302
+/c-basics/ / 302
+/c-basics/* / 302
+
+/story/ / 301
+/story/* / 301
+/assets/img/story-* / 301
+/assets/audio/story-* / 301
+
+/battle/duel /battle/ 301
+/battle/duel.html /battle/ 301
+/battle/multi /battle/select 301
+/battle/multi.html /battle/select 301
+
+/battle/select /battle/team 301
+/battle/select.html /battle/team 301
+/battle/commander /battle/arena 301
+/battle/commander.html /battle/arena 301
+
+/battle/dog-trial-boss /battle/dog-trial 301
+/battle/dog-trial-boss.html /battle/dog-trial 301

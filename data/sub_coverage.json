@@ -1,0 +1,2610 @@
+[
+ {
+  "cn": "狮",
+  "la": "Panthera leo",
+  "total_subs": 2,
+  "complete": true,
+  "reason": "全部亚种 >=30 条",
+  "subs_ok": 2,
+  "gbif_subs": 8
+ },
+ {
+  "cn": "虎",
+  "la": "Panthera tigris",
+  "total_subs": 6,
+  "complete": false,
+  "reason": "GBIF 缺亚种 1 个",
+  "subs_ok": 0,
+  "gbif_subs": 8,
+  "missing_sample": [
+   "马来虎"
+  ]
+ },
+ {
+  "cn": "美洲豹",
+  "la": "Panthera onca",
+  "total_subs": 4,
+  "complete": false,
+  "reason": "有 1 个亚种记录 <30",
+  "subs_ok": 3,
+  "gbif_subs": 9,
+  "low_sample": [
+   [
+    "巴拉圭美洲豹",
+    4
+   ]
+  ]
+ },
+ {
+  "cn": "豹",
+  "la": "Panthera pardus",
+  "total_subs": 8,
+  "complete": false,
+  "reason": "GBIF 缺亚种 1 个",
+  "subs_ok": 0,
+  "gbif_subs": 9,
+  "missing_sample": [
+   "波斯豹"
+  ]
+ },
+ {
+  "cn": "雪豹",
+  "la": "Panthera uncia",
+  "total_subs": 2,
+  "complete": false,
+  "reason": "GBIF 无亚种子分类",
+  "subs_ok": 0,
+  "gbif_subs": 0
+ },
+ {
+  "cn": "云豹",
+  "la": "Neofelis nebulosa",
+  "total_subs": 2,
+  "complete": false,
+  "reason": "有 2 个亚种记录 <30",
+  "subs_ok": 0,
+  "gbif_subs": 3,
+  "low_sample": [
+   [
+    "云豹（指名亚种）",
+    7
+   ],
+   [
+    "台湾云豹",
+    1
+   ]
+  ]
+ },
+ {
+  "cn": "巽他云豹",
+  "la": "Neofelis diardi",
+  "total_subs": 2,
+  "complete": false,
+  "reason": "有 2 个亚种记录 <30",
+  "subs_ok": 0,
+  "gbif_subs": 2,
+  "low_sample": [
+   [
+    "巽他云豹（指名亚种）",
+    0
+   ],
+   [
+    "婆罗洲巽他云豹",
+    3
+   ]
+  ]
+ },
+ {
+  "cn": "云猫",
+  "la": "Pardofelis marmorata",
+  "total_subs": 2,
+  "complete": false,
+  "reason": "有 2 个亚种记录 <30",
+  "subs_ok": 0,
+  "gbif_subs": 2,
+  "low_sample": [
+   [
+    "云猫（指名亚种）",
+    4
+   ],
+   [
+    "大陆云猫",
+    1
+   ]
+  ]
+ },
+ {
+  "cn": "亚洲金猫",
+  "la": "Catopuma temminckii",
+  "total_subs": 2,
+  "complete": false,
+  "reason": "GBIF 缺亚种 1 个",
+  "subs_ok": 0,
+  "gbif_subs": 3,
+  "missing_sample": [
+   "苏门答腊金猫"
+  ]
+ },
+ {
+  "cn": "狞猫",
+  "la": "Caracal caracal",
+  "total_subs": 3,
+  "complete": false,
+  "reason": "有 2 个亚种记录 <30",
+  "subs_ok": 1,
+  "gbif_subs": 8,
+  "low_sample": [
+   [
+    "亚洲狞猫",
+    5
+   ],
+   [
+    "西非狞猫",
+    1
+   ]
+  ]
+ },
+ {
+  "cn": "薮猫",
+  "la": "Leptailurus serval",
+  "total_subs": 3,
+  "complete": false,
+  "reason": "有 1 个亚种记录 <30",
+  "subs_ok": 2,
+  "gbif_subs": 18,
+  "low_sample": [
+   [
+    "西非薮猫",
+    1
+   ]
+  ]
+ },
+ {
+  "cn": "欧亚猞猁",
+  "la": "Lynx lynx",
+  "total_subs": 6,
+  "complete": false,
+  "reason": "GBIF 缺亚种 2 个",
+  "subs_ok": 0,
+  "gbif_subs": 8,
+  "missing_sample": [
+   "西伯利亚猞猁",
+   "高加索猞猁"
+  ]
+ },
+ {
+  "cn": "猎豹",
+  "la": "Acinonyx jubatus",
+  "total_subs": 4,
+  "complete": false,
+  "reason": "有 1 个亚种记录 <30",
+  "subs_ok": 3,
+  "gbif_subs": 5,
+  "low_sample": [
+   [
+    "西北非猎豹",
+    13
+   ]
+  ]
+ },
+ {
+  "cn": "美洲狮",
+  "la": "Puma concolor",
+  "total_subs": 6,
+  "complete": false,
+  "reason": "有 3 个亚种记录 <30",
+  "subs_ok": 3,
+  "gbif_subs": 6,
+  "low_sample": [
+   [
+    "中美洲美洲狮",
+    22
+   ],
+   [
+    "南美西部美洲狮",
+    23
+   ],
+   [
+    "南美东部美洲狮",
+    6
+   ]
+  ]
+ },
+ {
+  "cn": "细腰猫",
+  "la": "Herpailurus yagouaroundi",
+  "total_subs": 8,
+  "complete": false,
+  "reason": "GBIF 无亚种子分类",
+  "subs_ok": 0,
+  "gbif_subs": 0
+ },
+ {
+  "cn": "豹猫",
+  "la": "Prionailurus bengalensis",
+  "total_subs": 4,
+  "complete": false,
+  "reason": "有 2 个亚种记录 <30",
+  "subs_ok": 2,
+  "gbif_subs": 11,
+  "low_sample": [
+   [
+    "台湾豹猫",
+    4
+   ],
+   [
+    "菲律宾豹猫",
+    0
+   ]
+  ]
+ },
+ {
+  "cn": "渔猫",
+  "la": "Prionailurus viverrinus",
+  "total_subs": 2,
+  "complete": false,
+  "reason": "GBIF 无亚种子分类",
+  "subs_ok": 0,
+  "gbif_subs": 0
+ },
+ {
+  "cn": "扁头猫",
+  "la": "Prionailurus planiceps",
+  "total_subs": 2,
+  "complete": false,
+  "reason": "GBIF 无亚种子分类",
+  "subs_ok": 0,
+  "gbif_subs": 0
+ },
+ {
+  "cn": "锈斑猫",
+  "la": "Prionailurus rubiginosus",
+  "total_subs": 2,
+  "complete": false,
+  "reason": "有 2 个亚种记录 <30",
+  "subs_ok": 0,
+  "gbif_subs": 2,
+  "low_sample": [
+   [
+    "锈斑猫（指名亚种）",
+    8
+   ],
+   [
+    "斯里兰卡锈斑猫",
+    10
+   ]
+  ]
+ },
+ {
+  "cn": "兔狲",
+  "la": "Otocolobus manul",
+  "total_subs": 3,
+  "complete": false,
+  "reason": "GBIF 无亚种子分类",
+  "subs_ok": 0,
+  "gbif_subs": 0
+ },
+ {
+  "cn": "非洲野猫",
+  "la": "Felis lybica",
+  "total_subs": 3,
+  "complete": false,
+  "reason": "GBIF 无亚种子分类",
+  "subs_ok": 0,
+  "gbif_subs": 0
+ },
+ {
+  "cn": "沙猫",
+  "la": "Felis margarita",
+  "total_subs": 6,
+  "complete": false,
+  "reason": "有 5 个亚种记录 <30",
+  "subs_ok": 1,
+  "gbif_subs": 6,
+  "low_sample": [
+   [
+    "沙猫（指名亚种）",
+    3
+   ],
+   [
+    "尼日尔沙猫",
+    1
+   ],
+   [
+    "阿拉伯沙猫",
+    4
+   ]
+  ]
+ },
+ {
+  "cn": "黑足猫",
+  "la": "Felis nigripes",
+  "total_subs": 2,
+  "complete": false,
+  "reason": "有 2 个亚种记录 <30",
+  "subs_ok": 0,
+  "gbif_subs": 2,
+  "low_sample": [
+   [
+    "黑足猫（指名亚种）",
+    9
+   ],
+   [
+    "卡拉哈里黑足猫",
+    1
+   ]
+  ]
+ },
+ {
+  "cn": "丛林猫",
+  "la": "Felis chaus",
+  "total_subs": 3,
+  "complete": false,
+  "reason": "有 2 个亚种记录 <30",
+  "subs_ok": 1,
+  "gbif_subs": 10,
+  "low_sample": [
+   [
+    "丛林猫（指名亚种）",
+    7
+   ],
+   [
+    "东南亚丛林猫",
+    3
+   ]
+  ]
+ },
+ {
+  "cn": "大灵猫",
+  "la": "Viverra zibetha",
+  "total_subs": 5,
+  "complete": false,
+  "reason": "GBIF 缺亚种 1 个",
+  "subs_ok": 0,
+  "gbif_subs": 5,
+  "missing_sample": [
+   "大灵猫（普鲁伊诺萨亚种）"
+  ]
+ },
+ {
+  "cn": "马来灵猫",
+  "la": "Viverra tangalunga",
+  "total_subs": 2,
+  "complete": false,
+  "reason": "GBIF 缺亚种 1 个",
+  "subs_ok": 0,
+  "gbif_subs": 2,
+  "missing_sample": [
+   "马来灵猫（拉恩卡夫恩西斯亚种）"
+  ]
+ },
+ {
+  "cn": "小灵猫",
+  "la": "Viverricula indica",
+  "total_subs": 14,
+  "complete": false,
+  "reason": "GBIF 缺亚种 2 个",
+  "subs_ok": 0,
+  "gbif_subs": 13,
+  "missing_sample": [
+   "小灵猫（贝恩加尔恩西斯亚种）",
+   "小灵猫（拉塞亚种）"
+  ]
+ },
+ {
+  "cn": "非洲灵猫",
+  "la": "Civettictis civetta",
+  "total_subs": 6,
+  "complete": false,
+  "reason": "有 3 个亚种记录 <30",
+  "subs_ok": 3,
+  "gbif_subs": 6,
+  "low_sample": [
+   [
+    "南非非洲灵猫",
+    26
+   ],
+   [
+    "非洲灵猫（帕乌利亚种）",
+    1
+   ],
+   [
+    "非洲灵猫（沃尔克姆阿尼亚种）",
+    0
+   ]
+  ]
+ },
+ {
+  "cn": "非洲獛",
+  "la": "Genetta genetta",
+  "total_subs": 5,
+  "complete": false,
+  "reason": "GBIF 缺亚种 2 个",
+  "subs_ok": 0,
+  "gbif_subs": 7,
+  "missing_sample": [
+   "非洲獛（多恩加拉纳亚种）",
+   "非洲獛（普尔克拉亚种）"
+  ]
+ },
+ {
+  "cn": "大斑獛",
+  "la": "Genetta tigrina",
+  "total_subs": 2,
+  "complete": false,
+  "reason": "有 2 个亚种记录 <30",
+  "subs_ok": 0,
+  "gbif_subs": 3,
+  "low_sample": [
+   [
+    "大斑獛（梅蒂亚种）",
+    0
+   ],
+   [
+    "大斑獛（指名亚种）",
+    13
+   ]
+  ]
+ },
+ {
+  "cn": "舍氏獛",
+  "la": "Genetta servalina",
+  "total_subs": 5,
+  "complete": false,
+  "reason": "有 5 个亚种记录 <30",
+  "subs_ok": 0,
+  "gbif_subs": 5,
+  "low_sample": [
+   [
+    "舍氏獛（阿尔凯里亚种）",
+    3
+   ],
+   [
+    "舍氏獛（贝托尼亚种）",
+    12
+   ],
+   [
+    "舍氏獛（洛韦伊亚种）",
+    5
+   ]
+  ]
+ },
+ {
+  "cn": "中非林灵猫",
+  "la": "Poiana richardsonii",
+  "total_subs": 2,
+  "complete": false,
+  "reason": "有 2 个亚种记录 <30",
+  "subs_ok": 0,
+  "gbif_subs": 2,
+  "low_sample": [
+   [
+    "中非林灵猫（奥克拉塞阿亚种）",
+    8
+   ],
+   [
+    "中非林灵猫（指名亚种）",
+    7
+   ]
+  ]
+ },
+ {
+  "cn": "椰子猫",
+  "la": "Paradoxurus hermaphroditus",
+  "total_subs": 11,
+  "complete": false,
+  "reason": "GBIF 缺亚种 2 个",
+  "subs_ok": 0,
+  "gbif_subs": 30,
+  "missing_sample": [
+   "椰子猫（拉内乌斯亚种）",
+   "椰子猫（尼克蒂塔恩斯亚种）"
+  ]
+ },
+ {
+  "cn": "褐棕榈猫",
+  "la": "Paradoxurus jerdoni",
+  "total_subs": 2,
+  "complete": false,
+  "reason": "有 2 个亚种记录 <30",
+  "subs_ok": 0,
+  "gbif_subs": 2,
+  "low_sample": [
+   [
+    "褐棕榈猫（卡尼斯库斯亚种）",
+    5
+   ],
+   [
+    "褐棕榈猫（指名亚种）",
+    3
+   ]
+  ]
+ },
+ {
+  "cn": "苏门答腊椰子猫",
+  "la": "Paradoxurus musanga",
+  "total_subs": 22,
+  "complete": false,
+  "reason": "GBIF 无亚种子分类",
+  "subs_ok": 0,
+  "gbif_subs": 0
+ },
+ {
+  "cn": "菲律宾椰子猫",
+  "la": "Paradoxurus philippinensis",
+  "total_subs": 2,
+  "complete": false,
+  "reason": "GBIF 无亚种子分类",
+  "subs_ok": 0,
+  "gbif_subs": 0
+ },
+ {
+  "cn": "果子狸",
+  "la": "Paguma larvata",
+  "total_subs": 16,
+  "complete": false,
+  "reason": "有 12 个亚种记录 <30",
+  "subs_ok": 4,
+  "gbif_subs": 16,
+  "low_sample": [
+   [
+    "果子狸（基恩格恩西斯亚种）",
+    0
+   ],
+   [
+    "果子狸（格拉伊亚种）",
+    13
+   ],
+   [
+    "果子狸（哈伊纳亚种）",
+    9
+   ]
+  ]
+ },
+ {
+  "cn": "熊狸",
+  "la": "Arctictis binturong",
+  "total_subs": 6,
+  "complete": false,
+  "reason": "GBIF 缺亚种 1 个",
+  "subs_ok": 0,
+  "gbif_subs": 6,
+  "missing_sample": [
+   "熊狸（佩尼西拉塔亚种）"
+  ]
+ },
+ {
+  "cn": "小齿狸",
+  "la": "Arctogalidia trivirgata",
+  "total_subs": 14,
+  "complete": false,
+  "reason": "GBIF 缺亚种 1 个",
+  "subs_ok": 0,
+  "gbif_subs": 14,
+  "missing_sample": [
+   "小齿狸（斯蒂格马蒂卡亚种）"
+  ]
+ },
+ {
+  "cn": "缟灵猫",
+  "la": "Hemigalus derbyanus",
+  "total_subs": 4,
+  "complete": false,
+  "reason": "有 3 个亚种记录 <30",
+  "subs_ok": 1,
+  "gbif_subs": 4,
+  "low_sample": [
+   [
+    "缟灵猫（指名亚种）",
+    2
+   ],
+   [
+    "缟灵猫（米诺尔亚种）",
+    6
+   ],
+   [
+    "缟灵猫（西波拉亚种）",
+    1
+   ]
+  ]
+ },
+ {
+  "cn": "狐獴",
+  "la": "Suricata suricatta",
+  "total_subs": 3,
+  "complete": false,
+  "reason": "有 2 个亚种记录 <30",
+  "subs_ok": 1,
+  "gbif_subs": 3,
+  "low_sample": [
+   [
+    "安哥拉狐獴",
+    0
+   ],
+   [
+    "狐獴（马尔乔里埃亚种）",
+    0
+   ]
+  ]
+ },
+ {
+  "cn": "印度獴",
+  "la": "Urva edwardsii",
+  "total_subs": 5,
+  "complete": false,
+  "reason": "GBIF 无亚种子分类",
+  "subs_ok": 0,
+  "gbif_subs": 0
+ },
+ {
+  "cn": "红颊獴",
+  "la": "Urva auropunctata",
+  "total_subs": 4,
+  "complete": false,
+  "reason": "GBIF 无亚种子分类",
+  "subs_ok": 0,
+  "gbif_subs": 0
+ },
+ {
+  "cn": "蟹獴",
+  "la": "Urva urva",
+  "total_subs": 4,
+  "complete": false,
+  "reason": "GBIF 无亚种子分类",
+  "subs_ok": 0,
+  "gbif_subs": 0
+ },
+ {
+  "cn": "赤獴",
+  "la": "Urva smithii",
+  "total_subs": 3,
+  "complete": false,
+  "reason": "GBIF 无亚种子分类",
+  "subs_ok": 0,
+  "gbif_subs": 0
+ },
+ {
+  "cn": "狼獴",
+  "la": "Urva semitorquata",
+  "total_subs": 4,
+  "complete": false,
+  "reason": "GBIF 无亚种子分类",
+  "subs_ok": 0,
+  "gbif_subs": 0
+ },
+ {
+  "cn": "短尾獴",
+  "la": "Urva brachyurus",
+  "total_subs": 4,
+  "complete": false,
+  "reason": "GBIF 无亚种子分类",
+  "subs_ok": 0,
+  "gbif_subs": 0
+ },
+ {
+  "cn": "褐獴",
+  "la": "Urva fusca",
+  "total_subs": 5,
+  "complete": false,
+  "reason": "GBIF 无亚种子分类",
+  "subs_ok": 0,
+  "gbif_subs": 0
+ },
+ {
+  "cn": "条纹颈獴",
+  "la": "Urva vitticollis",
+  "total_subs": 2,
+  "complete": false,
+  "reason": "GBIF 无亚种子分类",
+  "subs_ok": 0,
+  "gbif_subs": 0
+ },
+ {
+  "cn": "爪哇獴",
+  "la": "Urva javanica",
+  "total_subs": 9,
+  "complete": false,
+  "reason": "GBIF 无亚种子分类",
+  "subs_ok": 0,
+  "gbif_subs": 0
+ },
+ {
+  "cn": "白尾獴",
+  "la": "Ichneumia albicauda",
+  "total_subs": 7,
+  "complete": false,
+  "reason": "GBIF 缺亚种 1 个",
+  "subs_ok": 0,
+  "gbif_subs": 7,
+  "missing_sample": [
+   "白尾獴（伊贝阿纳亚种）"
+  ]
+ },
+ {
+  "cn": "埃及獴",
+  "la": "Herpestes ichneumon",
+  "total_subs": 14,
+  "complete": false,
+  "reason": "GBIF 缺亚种 4 个",
+  "subs_ok": 0,
+  "gbif_subs": 11,
+  "missing_sample": [
+   "埃及獴（艾托斯亚种）",
+   "埃及獴（卡费尔亚种）",
+   "埃及獴（梅索斯亚种）"
+  ]
+ },
+ {
+  "cn": "细尾獴",
+  "la": "Herpestes sanguineus",
+  "total_subs": 25,
+  "complete": false,
+  "reason": "GBIF 无亚种子分类",
+  "subs_ok": 0,
+  "gbif_subs": 0
+ },
+ {
+  "cn": "索马里细尾獴",
+  "la": "Herpestes ochraceus",
+  "total_subs": 4,
+  "complete": false,
+  "reason": "GBIF 无亚种子分类",
+  "subs_ok": 0,
+  "gbif_subs": 0
+ },
+ {
+  "cn": "南非獴",
+  "la": "Herpestes pulverulentus",
+  "total_subs": 3,
+  "complete": false,
+  "reason": "GBIF 无亚种子分类",
+  "subs_ok": 0,
+  "gbif_subs": 0
+ },
+ {
+  "cn": "沼泽獴",
+  "la": "Atilax paludinosus",
+  "total_subs": 11,
+  "complete": false,
+  "reason": "GBIF 缺亚种 1 个",
+  "subs_ok": 0,
+  "gbif_subs": 11,
+  "missing_sample": [
+   "沼泽獴（古伊内恩西斯亚种）"
+  ]
+ },
+ {
+  "cn": "粗尾黑脚獴",
+  "la": "Bdeogale crassicauda",
+  "total_subs": 4,
+  "complete": false,
+  "reason": "有 4 个亚种记录 <30",
+  "subs_ok": 0,
+  "gbif_subs": 5,
+  "low_sample": [
+   [
+    "粗尾黑脚獴（指名亚种）",
+    2
+   ],
+   [
+    "粗尾黑脚獴（尼格雷斯塞恩斯亚种）",
+    3
+   ],
+   [
+    "粗尾黑脚獴（普伊萨亚种）",
+    0
+   ]
+  ]
+ },
+ {
+  "cn": "蒙哥",
+  "la": "Cynictis penicillata",
+  "total_subs": 13,
+  "complete": false,
+  "reason": "GBIF 缺亚种 2 个",
+  "subs_ok": 0,
+  "gbif_subs": 12,
+  "missing_sample": [
+   "蒙哥（布拉克约多恩亚种）",
+   "蒙哥（莱普图拉亚种）"
+  ]
+ },
+ {
+  "cn": "姆氏獴",
+  "la": "Rhynchogale melleri",
+  "total_subs": 2,
+  "complete": false,
+  "reason": "有 2 个亚种记录 <30",
+  "subs_ok": 0,
+  "gbif_subs": 2,
+  "low_sample": [
+   [
+    "姆氏獴（拉恩吉亚种）",
+    0
+   ],
+   [
+    "姆氏獴（指名亚种）",
+    4
+   ]
+  ]
+ },
+ {
+  "cn": "塞尔氏獴",
+  "la": "Paracynictis selousi",
+  "total_subs": 4,
+  "complete": false,
+  "reason": "有 4 个亚种记录 <30",
+  "subs_ok": 0,
+  "gbif_subs": 4,
+  "low_sample": [
+   [
+    "塞尔氏獴（贝库阿恩埃亚种）",
+    0
+   ],
+   [
+    "塞尔氏獴（恩加米恩西斯亚种）",
+    5
+   ],
+   [
+    "塞尔氏獴（指名亚种）",
+    10
+   ]
+  ]
+ },
+ {
+  "cn": "安氏长鼻獴",
+  "la": "Crossarchus ansorgei",
+  "total_subs": 2,
+  "complete": false,
+  "reason": "有 2 个亚种记录 <30",
+  "subs_ok": 0,
+  "gbif_subs": 2,
+  "low_sample": [
+   [
+    "安氏长鼻獴（指名亚种）",
+    1
+   ],
+   [
+    "安氏长鼻獴（尼格里科洛尔亚种）",
+    11
+   ]
+  ]
+ },
+ {
+  "cn": "侏獴",
+  "la": "Helogale parvula",
+  "total_subs": 13,
+  "complete": false,
+  "reason": "GBIF 缺亚种 7 个",
+  "subs_ok": 0,
+  "gbif_subs": 7,
+  "missing_sample": [
+   "侏獴（阿特基恩索尼亚种）",
+   "侏獴（马克米拉尼亚种）",
+   "侏獴（奥克拉塞阿亚种）"
+  ]
+ },
+ {
+  "cn": "埃塞俄比亚侏獴",
+  "la": "Helogale hirtula",
+  "total_subs": 6,
+  "complete": false,
+  "reason": "GBIF 缺亚种 1 个",
+  "subs_ok": 0,
+  "gbif_subs": 5,
+  "missing_sample": [
+   "埃塞俄比亚侏獴（佩尔西瓦利亚种）"
+  ]
+ },
+ {
+  "cn": "环颈獴",
+  "la": "Mungos mungo",
+  "total_subs": 17,
+  "complete": false,
+  "reason": "GBIF 缺亚种 3 个",
+  "subs_ok": 0,
+  "gbif_subs": 16,
+  "missing_sample": [
+   "环颈獴（达马尔恩西斯亚种）",
+   "环颈獴（莱乌科斯特蒂库斯亚种）",
+   "环颈獴（马克鲁斯亚种）"
+  ]
+ },
+ {
+  "cn": "条纹林狸",
+  "la": "Prionodon linsang",
+  "total_subs": 2,
+  "complete": false,
+  "reason": "有 2 个亚种记录 <30",
+  "subs_ok": 0,
+  "gbif_subs": 3,
+  "low_sample": [
+   [
+    "条纹林狸（指名亚种）",
+    3
+   ],
+   [
+    "婆罗洲林狸",
+    13
+   ]
+  ]
+ },
+ {
+  "cn": "斑林狸",
+  "la": "Prionodon pardicolor",
+  "total_subs": 2,
+  "complete": false,
+  "reason": "GBIF 缺亚种 1 个",
+  "subs_ok": 0,
+  "gbif_subs": 2,
+  "missing_sample": [
+   "斑林狸（普雷西努斯亚种）"
+  ]
+ },
+ {
+  "cn": "非洲椰子狸",
+  "la": "Nandinia binotata",
+  "total_subs": 4,
+  "complete": false,
+  "reason": "有 2 个亚种记录 <30",
+  "subs_ok": 2,
+  "gbif_subs": 4,
+  "low_sample": [
+   [
+    "东非椰子狸",
+    8
+   ],
+   [
+    "非洲椰子狸（格拉尔迪亚种）",
+    2
+   ]
+  ]
+ },
+ {
+  "cn": "小齿獴",
+  "la": "Eupleres goudotii",
+  "total_subs": 2,
+  "complete": false,
+  "reason": "有 2 个亚种记录 <30",
+  "subs_ok": 0,
+  "gbif_subs": 2,
+  "low_sample": [
+   [
+    "小齿獴（指名亚种）",
+    5
+   ],
+   [
+    "西部小齿獴",
+    0
+   ]
+  ]
+ },
+ {
+  "cn": "环尾獴",
+  "la": "Galidia elegans",
+  "total_subs": 3,
+  "complete": false,
+  "reason": "有 3 个亚种记录 <30",
+  "subs_ok": 0,
+  "gbif_subs": 3,
+  "low_sample": [
+   [
+    "环尾獴（达姆布尔恩西斯亚种）",
+    2
+   ],
+   [
+    "环尾獴（指名亚种）",
+    23
+   ],
+   [
+    "环尾獴（奥西德恩塔利斯亚种）",
+    2
+   ]
+  ]
+ },
+ {
+  "cn": "宽带獴",
+  "la": "Galidictis fasciata",
+  "total_subs": 2,
+  "complete": false,
+  "reason": "GBIF 缺亚种 1 个",
+  "subs_ok": 0,
+  "gbif_subs": 2,
+  "missing_sample": [
+   "宽带獴（斯特里阿塔亚种）"
+  ]
+ },
+ {
+  "cn": "马岛窄纹獴",
+  "la": "Mungotictis decemlineata",
+  "total_subs": 2,
+  "complete": false,
+  "reason": "GBIF 缺亚种 1 个",
+  "subs_ok": 0,
+  "gbif_subs": 2,
+  "missing_sample": [
+   "马岛窄纹獴（利内阿塔亚种）"
+  ]
+ },
+ {
+  "cn": "狼",
+  "la": "Canis lupus",
+  "total_subs": 44,
+  "complete": false,
+  "reason": "GBIF 缺亚种 9 个",
+  "subs_ok": 0,
+  "gbif_subs": 43,
+  "missing_sample": [
+   "意大利狼",
+   "西伯利亚森林狼",
+   "狼（巴尔恩恩西斯亚种）"
+  ]
+ },
+ {
+  "cn": "郊狼",
+  "la": "Canis latrans",
+  "total_subs": 24,
+  "complete": false,
+  "reason": "GBIF 缺亚种 5 个",
+  "subs_ok": 0,
+  "gbif_subs": 19,
+  "missing_sample": [
+   "郊狼（卡内洛恩西斯亚种）",
+   "郊狼（哈里斯克尔乌基亚种）",
+   "郊狼（伊尔维恩格特奥恩恩西斯亚种）"
+  ]
+ },
+ {
+  "cn": "金豺",
+  "la": "Canis aureus",
+  "total_subs": 7,
+  "complete": false,
+  "reason": "GBIF 缺亚种 1 个",
+  "subs_ok": 0,
+  "gbif_subs": 12,
+  "missing_sample": [
+   "欧洲金豺"
+  ]
+ },
+ {
+  "cn": "埃塞俄比亚狼",
+  "la": "Canis simensis",
+  "total_subs": 2,
+  "complete": false,
+  "reason": "有 2 个亚种记录 <30",
+  "subs_ok": 0,
+  "gbif_subs": 2,
+  "low_sample": [
+   [
+    "埃塞俄比亚狼（指名亚种）",
+    6
+   ],
+   [
+    "南部埃塞俄比亚狼",
+    8
+   ]
+  ]
+ },
+ {
+  "cn": "非洲狼",
+  "la": "Canis lupaster",
+  "total_subs": 9,
+  "complete": false,
+  "reason": "GBIF 缺亚种 8 个",
+  "subs_ok": 0,
+  "gbif_subs": 2,
+  "missing_sample": [
+   "非洲狼（阿尔吉尔恩西斯亚种）",
+   "非洲狼（贝阿亚种）",
+   "非洲狼（加拉恩西斯亚种）"
+  ]
+ },
+ {
+  "cn": "黑背胡狼",
+  "la": "Lupulella mesomelas",
+  "total_subs": 4,
+  "complete": false,
+  "reason": "GBIF 缺亚种 2 个",
+  "subs_ok": 0,
+  "gbif_subs": 2,
+  "missing_sample": [
+   "黑背胡狼（拉蒂罗斯特里斯亚种）",
+   "黑背胡狼（帕波斯亚种）"
+  ]
+ },
+ {
+  "cn": "侧纹胡狼",
+  "la": "Lupulella adusta",
+  "total_subs": 6,
+  "complete": false,
+  "reason": "GBIF 无亚种子分类",
+  "subs_ok": 0,
+  "gbif_subs": 0
+ },
+ {
+  "cn": "非洲野犬",
+  "la": "Lycaon pictus",
+  "total_subs": 5,
+  "complete": false,
+  "reason": "有 3 个亚种记录 <30",
+  "subs_ok": 2,
+  "gbif_subs": 5,
+  "low_sample": [
+   [
+    "西非非洲野犬",
+    0
+   ],
+   [
+    "中非非洲野犬",
+    4
+   ],
+   [
+    "索马里非洲野犬",
+    12
+   ]
+  ]
+ },
+ {
+  "cn": "豺",
+  "la": "Cuon alpinus",
+  "total_subs": 10,
+  "complete": false,
+  "reason": "GBIF 缺亚种 6 个",
+  "subs_ok": 0,
+  "gbif_subs": 7,
+  "missing_sample": [
+   "豺（阿恩蒂库斯亚种）",
+   "豺（卡乌卡西库斯亚种）",
+   "豺（卡韦尔纳利斯亚种）"
+  ]
+ },
+ {
+  "cn": "赤狐",
+  "la": "Vulpes vulpes",
+  "total_subs": 47,
+  "complete": false,
+  "reason": "GBIF 缺亚种 7 个",
+  "subs_ok": 0,
+  "gbif_subs": 46,
+  "missing_sample": [
+   "赤狐（夫尔瓦亚种）",
+   "赤狐（格里菲特伊亚种）",
+   "赤狐（希马拉伊卡亚种）"
+  ]
+ },
+ {
+  "cn": "沙狐",
+  "la": "Vulpes corsac",
+  "total_subs": 3,
+  "complete": false,
+  "reason": "有 2 个亚种记录 <30",
+  "subs_ok": 1,
+  "gbif_subs": 3,
+  "low_sample": [
+   [
+    "沙狐（指名亚种）",
+    13
+   ],
+   [
+    "沙狐（卡尔姆伊克奥鲁姆亚种）",
+    7
+   ]
+  ]
+ },
+ {
+  "cn": "孟加拉狐",
+  "la": "Vulpes bengalensis",
+  "total_subs": 2,
+  "complete": false,
+  "reason": "GBIF 无亚种子分类",
+  "subs_ok": 0,
+  "gbif_subs": 0
+ },
+ {
+  "cn": "吕佩尔狐",
+  "la": "Vulpes rueppellii",
+  "total_subs": 5,
+  "complete": false,
+  "reason": "有 4 个亚种记录 <30",
+  "subs_ok": 1,
+  "gbif_subs": 5,
+  "low_sample": [
+   [
+    "吕佩尔狐（卡埃西阿亚种）",
+    1
+   ],
+   [
+    "吕佩尔狐（克伊尔埃纳伊卡亚种）",
+    0
+   ],
+   [
+    "吕佩尔狐（萨巴埃阿亚种）",
+    1
+   ]
+  ]
+ },
+ {
+  "cn": "苍狐",
+  "la": "Vulpes pallida",
+  "total_subs": 2,
+  "complete": false,
+  "reason": "有 2 个亚种记录 <30",
+  "subs_ok": 0,
+  "gbif_subs": 5,
+  "low_sample": [
+   [
+    "苍狐（指名亚种）",
+    8
+   ],
+   [
+    "西非苍狐",
+    5
+   ]
+  ]
+ },
+ {
+  "cn": "敏狐",
+  "la": "Vulpes macrotis",
+  "total_subs": 3,
+  "complete": false,
+  "reason": "GBIF 无亚种子分类",
+  "subs_ok": 0,
+  "gbif_subs": 0
+ },
+ {
+  "cn": "北极狐",
+  "la": "Vulpes lagopus",
+  "total_subs": 9,
+  "complete": false,
+  "reason": "GBIF 缺亚种 5 个",
+  "subs_ok": 0,
+  "gbif_subs": 6,
+  "missing_sample": [
+   "格陵兰北极狐",
+   "北极狐（福西利斯亚种）",
+   "北极狐（夫利吉诺萨亚种）"
+  ]
+ },
+ {
+  "cn": "灰狐",
+  "la": "Urocyon cinereoargenteus",
+  "total_subs": 17,
+  "complete": false,
+  "reason": "GBIF 缺亚种 1 个",
+  "subs_ok": 0,
+  "gbif_subs": 16,
+  "missing_sample": [
+   "灰狐（科利姆恩西斯亚种）"
+  ]
+ },
+ {
+  "cn": "岛屿灰狐",
+  "la": "Urocyon littoralis",
+  "total_subs": 6,
+  "complete": true,
+  "reason": "全部亚种 >=30 条",
+  "subs_ok": 6,
+  "gbif_subs": 6
+ },
+ {
+  "cn": "大耳狐",
+  "la": "Otocyon megalotis",
+  "total_subs": 3,
+  "complete": false,
+  "reason": "GBIF 缺亚种 1 个",
+  "subs_ok": 0,
+  "gbif_subs": 2,
+  "missing_sample": [
+   "东非大耳狐"
+  ]
+ },
+ {
+  "cn": "貉",
+  "la": "Nyctereutes procyonoides",
+  "total_subs": 4,
+  "complete": false,
+  "reason": "有 3 个亚种记录 <30",
+  "subs_ok": 1,
+  "gbif_subs": 5,
+  "low_sample": [
+   [
+    "东北貉",
+    15
+   ],
+   [
+    "韩国貉",
+    23
+   ],
+   [
+    "西南貉",
+    6
+   ]
+  ]
+ },
+ {
+  "cn": "日本貉",
+  "la": "Nyctereutes viverrinus",
+  "total_subs": 2,
+  "complete": false,
+  "reason": "GBIF 无亚种子分类",
+  "subs_ok": 0,
+  "gbif_subs": 0
+ },
+ {
+  "cn": "食蟹狐",
+  "la": "Cerdocyon thous",
+  "total_subs": 5,
+  "complete": false,
+  "reason": "有 1 个亚种记录 <30",
+  "subs_ok": 4,
+  "gbif_subs": 6,
+  "low_sample": [
+   [
+    "食蟹狐（格尔马努斯亚种）",
+    8
+   ]
+  ]
+ },
+ {
+  "cn": "丛林犬",
+  "la": "Speothos venaticus",
+  "total_subs": 3,
+  "complete": false,
+  "reason": "有 3 个亚种记录 <30",
+  "subs_ok": 0,
+  "gbif_subs": 3,
+  "low_sample": [
+   [
+    "丛林犬（帕纳姆恩西斯亚种）",
+    1
+   ],
+   [
+    "丛林犬（指名亚种）",
+    17
+   ],
+   [
+    "丛林犬（维恩格伊亚种）",
+    5
+   ]
+  ]
+ },
+ {
+  "cn": "山狐",
+  "la": "Lycalopex culpaeus",
+  "total_subs": 3,
+  "complete": false,
+  "reason": "GBIF 缺亚种 1 个",
+  "subs_ok": 0,
+  "gbif_subs": 3,
+  "missing_sample": [
+   "山狐（阿恩迪纳亚种）"
+  ]
+ },
+ {
+  "cn": "南美灰狐",
+  "la": "Lycalopex grisea",
+  "total_subs": 2,
+  "complete": false,
+  "reason": "GBIF 无亚种子分类",
+  "subs_ok": 0,
+  "gbif_subs": 0
+ },
+ {
+  "cn": "潘帕斯狐",
+  "la": "Lycalopex gymnocerca",
+  "total_subs": 7,
+  "complete": false,
+  "reason": "GBIF 缺亚种 7 个",
+  "subs_ok": 0,
+  "gbif_subs": 5,
+  "missing_sample": [
+   "潘帕斯狐（指名亚种）",
+   "巴拉圭潘帕斯狐",
+   "潘帕斯狐（阿扎里卡亚种）"
+  ]
+ },
+ {
+  "cn": "鬃狼",
+  "la": "Chrysocyon brachyurus",
+  "total_subs": 2,
+  "complete": false,
+  "reason": "GBIF 无亚种子分类",
+  "subs_ok": 0,
+  "gbif_subs": 0
+ },
+ {
+  "cn": "大熊猫",
+  "la": "Ailuropoda melanoleuca",
+  "total_subs": 3,
+  "complete": false,
+  "reason": "GBIF 缺亚种 2 个",
+  "subs_ok": 0,
+  "gbif_subs": 2,
+  "missing_sample": [
+   "秦岭大熊猫",
+   "大熊猫（巴科尼亚种）"
+  ]
+ },
+ {
+  "cn": "棕熊",
+  "la": "Ursus arctos",
+  "total_subs": 25,
+  "complete": false,
+  "reason": "GBIF 缺亚种 9 个",
+  "subs_ok": 0,
+  "gbif_subs": 16,
+  "missing_sample": [
+   "戈壁棕熊",
+   "满洲棕熊",
+   "日本棕熊"
+  ]
+ },
+ {
+  "cn": "美洲黑熊",
+  "la": "Ursus americanus",
+  "total_subs": 18,
+  "complete": false,
+  "reason": "GBIF 缺亚种 2 个",
+  "subs_ok": 0,
+  "gbif_subs": 16,
+  "missing_sample": [
+   "加拿大黑熊",
+   "美洲黑熊（阿姆普利德恩斯亚种）"
+  ]
+ },
+ {
+  "cn": "亚洲黑熊",
+  "la": "Ursus thibetanus",
+  "total_subs": 9,
+  "complete": false,
+  "reason": "GBIF 缺亚种 3 个",
+  "subs_ok": 0,
+  "gbif_subs": 7,
+  "missing_sample": [
+   "亚洲黑熊（科凯尼亚种）",
+   "亚洲黑熊（梅迪特拉内乌斯亚种）",
+   "亚洲黑熊（佩尔姆杰阿克亚种）"
+  ]
+ },
+ {
+  "cn": "懒熊",
+  "la": "Melursus ursinus",
+  "total_subs": 2,
+  "complete": true,
+  "reason": "全部亚种 >=30 条",
+  "subs_ok": 2,
+  "gbif_subs": 2
+ },
+ {
+  "cn": "马来熊",
+  "la": "Helarctos malayanus",
+  "total_subs": 2,
+  "complete": false,
+  "reason": "有 1 个亚种记录 <30",
+  "subs_ok": 1,
+  "gbif_subs": 2,
+  "low_sample": [
+   [
+    "婆罗洲马来熊",
+    18
+   ]
+  ]
+ },
+ {
+  "cn": "黄鼬",
+  "la": "Mustela sibirica",
+  "total_subs": 7,
+  "complete": false,
+  "reason": "有 4 个亚种记录 <30",
+  "subs_ok": 3,
+  "gbif_subs": 12,
+  "low_sample": [
+   [
+    "东北黄鼬",
+    28
+   ],
+   [
+    "四川黄鼬",
+    28
+   ],
+   [
+    "黄鼬（福恩塔尼埃尔伊亚种）",
+    21
+   ]
+  ]
+ },
+ {
+  "cn": "伶鼬",
+  "la": "Mustela nivalis",
+  "total_subs": 20,
+  "complete": false,
+  "reason": "有 11 个亚种记录 <30",
+  "subs_ok": 9,
+  "gbif_subs": 22,
+  "low_sample": [
+   [
+    "伶鼬（卡乌卡西卡亚种）",
+    3
+   ],
+   [
+    "伶鼬（福尔莫萨纳亚种）",
+    7
+   ],
+   [
+    "伶鼬（赫普特恩埃里亚种）",
+    2
+   ]
+  ]
+ },
+ {
+  "cn": "白鼬",
+  "la": "Mustela erminea",
+  "total_subs": 19,
+  "complete": false,
+  "reason": "有 14 个亚种记录 <30",
+  "subs_ok": 5,
+  "gbif_subs": 37,
+  "low_sample": [
+   [
+    "白鼬（费尔加恩埃亚种）",
+    4
+   ],
+   [
+    "白鼬（卡内伊亚种）",
+    10
+   ],
+   [
+    "白鼬（卡拉吉恩恩西斯亚种）",
+    0
+   ]
+  ]
+ },
+ {
+  "cn": "欧洲水貂",
+  "la": "Mustela lutreola",
+  "total_subs": 7,
+  "complete": false,
+  "reason": "有 7 个亚种记录 <30",
+  "subs_ok": 0,
+  "gbif_subs": 7,
+  "low_sample": [
+   [
+    "欧洲水貂（比埃德尔马尼亚种）",
+    2
+   ],
+   [
+    "欧洲水貂（比诺米纳塔亚种）",
+    0
+   ],
+   [
+    "欧洲水貂（克伊尔伊佩纳亚种）",
+    0
+   ]
+  ]
+ },
+ {
+  "cn": "黄腹鼬",
+  "la": "Mustela kathiah",
+  "total_subs": 2,
+  "complete": false,
+  "reason": "有 1 个亚种记录 <30",
+  "subs_ok": 1,
+  "gbif_subs": 2,
+  "low_sample": [
+   [
+    "黄腹鼬（卡波里阿科伊亚种）",
+    0
+   ]
+  ]
+ },
+ {
+  "cn": "马来鼬",
+  "la": "Mustela nudipes",
+  "total_subs": 2,
+  "complete": false,
+  "reason": "GBIF 缺亚种 1 个",
+  "subs_ok": 0,
+  "gbif_subs": 2,
+  "missing_sample": [
+   "马来鼬（莱乌科塞法拉亚种）"
+  ]
+ },
+ {
+  "cn": "香鼬",
+  "la": "Mustela altaica",
+  "total_subs": 4,
+  "complete": false,
+  "reason": "有 4 个亚种记录 <30",
+  "subs_ok": 0,
+  "gbif_subs": 4,
+  "low_sample": [
+   [
+    "香鼬（指名亚种）",
+    28
+   ],
+   [
+    "香鼬（比鲁拉伊亚种）",
+    0
+   ],
+   [
+    "香鼬（拉德伊亚种）",
+    19
+   ]
+  ]
+ },
+ {
+  "cn": "艾鼬",
+  "la": "Mustela eversmanii",
+  "total_subs": 9,
+  "complete": false,
+  "reason": "GBIF 缺亚种 4 个",
+  "subs_ok": 0,
+  "gbif_subs": 7,
+  "missing_sample": [
+   "艾鼬（贝里恩吉埃亚种）",
+   "艾鼬（博埃赫姆伊亚种）",
+   "艾鼬（拉尔瓦塔亚种）"
+  ]
+ },
+ {
+  "cn": "海达鼬",
+  "la": "Mustela haidarum",
+  "total_subs": 3,
+  "complete": false,
+  "reason": "GBIF 无亚种子分类",
+  "subs_ok": 0,
+  "gbif_subs": 0
+ },
+ {
+  "cn": "林鼬",
+  "la": "Mustela putorius",
+  "total_subs": 6,
+  "complete": false,
+  "reason": "有 5 个亚种记录 <30",
+  "subs_ok": 1,
+  "gbif_subs": 7,
+  "low_sample": [
+   [
+    "林鼬（阿恩格利阿亚种）",
+    3
+   ],
+   [
+    "林鼬（奥雷奥拉亚种）",
+    17
+   ],
+   [
+    "林鼬（卡莱多尼埃亚种）",
+    0
+   ]
+  ]
+ },
+ {
+  "cn": "理查森鼬",
+  "la": "Mustela richardsonii",
+  "total_subs": 14,
+  "complete": false,
+  "reason": "GBIF 无亚种子分类",
+  "subs_ok": 0,
+  "gbif_subs": 0
+ },
+ {
+  "cn": "美洲水貂",
+  "la": "Neogale vison",
+  "total_subs": 17,
+  "complete": false,
+  "reason": "GBIF 无亚种子分类",
+  "subs_ok": 0,
+  "gbif_subs": 0
+ },
+ {
+  "cn": "长尾鼬",
+  "la": "Neogale frenata",
+  "total_subs": 41,
+  "complete": false,
+  "reason": "GBIF 无亚种子分类",
+  "subs_ok": 0,
+  "gbif_subs": 0
+ },
+ {
+  "cn": "非洲鼬",
+  "la": "Neogale africana",
+  "total_subs": 2,
+  "complete": false,
+  "reason": "GBIF 无亚种子分类",
+  "subs_ok": 0,
+  "gbif_subs": 0
+ },
+ {
+  "cn": "紫貂",
+  "la": "Martes zibellina",
+  "total_subs": 17,
+  "complete": false,
+  "reason": "GBIF 缺亚种 2 个",
+  "subs_ok": 0,
+  "gbif_subs": 17,
+  "missing_sample": [
+   "紫貂（卡姆特斯克阿达利卡亚种）",
+   "紫貂（斯卡恩塔里卡亚种）"
+  ]
+ },
+ {
+  "cn": "黄喉貂",
+  "la": "Martes flavigula",
+  "total_subs": 11,
+  "complete": false,
+  "reason": "GBIF 缺亚种 1 个",
+  "subs_ok": 0,
+  "gbif_subs": 10,
+  "missing_sample": [
+   "黄喉貂（特伊尔阿努斯亚种）"
+  ]
+ },
+ {
+  "cn": "石貂",
+  "la": "Martes foina",
+  "total_subs": 13,
+  "complete": false,
+  "reason": "GBIF 缺亚种 3 个",
+  "subs_ok": 0,
+  "gbif_subs": 11,
+  "missing_sample": [
+   "石貂（奥格内维亚种）",
+   "石貂（帕拉埃斯伊尔亚卡亚种）",
+   "石貂（托乌福埃阿亚种）"
+  ]
+ },
+ {
+  "cn": "松貂",
+  "la": "Martes martes",
+  "total_subs": 8,
+  "complete": false,
+  "reason": "GBIF 缺亚种 1 个",
+  "subs_ok": 0,
+  "gbif_subs": 8,
+  "missing_sample": [
+   "松貂（库兹内特索维亚种）"
+  ]
+ },
+ {
+  "cn": "美洲貂",
+  "la": "Martes americana",
+  "total_subs": 5,
+  "complete": true,
+  "reason": "全部亚种 >=30 条",
+  "subs_ok": 5,
+  "gbif_subs": 12
+ },
+ {
+  "cn": "日本貂",
+  "la": "Martes melampus",
+  "total_subs": 3,
+  "complete": false,
+  "reason": "有 1 个亚种记录 <30",
+  "subs_ok": 2,
+  "gbif_subs": 3,
+  "low_sample": [
+   [
+    "日本貂（科雷恩西斯亚种）",
+    1
+   ]
+  ]
+ },
+ {
+  "cn": "北美貂",
+  "la": "Martes caurina",
+  "total_subs": 4,
+  "complete": false,
+  "reason": "GBIF 无亚种子分类",
+  "subs_ok": 0,
+  "gbif_subs": 0
+ },
+ {
+  "cn": "渔貂",
+  "la": "Pekania pennanti",
+  "total_subs": 3,
+  "complete": true,
+  "reason": "全部亚种 >=30 条",
+  "subs_ok": 3,
+  "gbif_subs": 3
+ },
+ {
+  "cn": "貂熊",
+  "la": "Gulo gulo",
+  "total_subs": 9,
+  "complete": false,
+  "reason": "GBIF 缺亚种 3 个",
+  "subs_ok": 0,
+  "gbif_subs": 6,
+  "missing_sample": [
+   "貂熊（贝雷莱克伊亚种）",
+   "貂熊（贾库特恩西斯亚种）",
+   "貂熊（斯佩拉埃乌斯亚种）"
+  ]
+ },
+ {
+  "cn": "条纹鼬",
+  "la": "Ictonyx striatus",
+  "total_subs": 19,
+  "complete": false,
+  "reason": "GBIF 缺亚种 1 个",
+  "subs_ok": 0,
+  "gbif_subs": 19,
+  "missing_sample": [
+   "条纹鼬（埃尔伊特尔阿埃乌斯亚种）"
+  ]
+ },
+ {
+  "cn": "利比亚鼬",
+  "la": "Poecilictis libyca",
+  "total_subs": 5,
+  "complete": false,
+  "reason": "GBIF 无亚种子分类",
+  "subs_ok": 0,
+  "gbif_subs": 0
+ },
+ {
+  "cn": "白颈鼬",
+  "la": "Poecilogale albinucha",
+  "total_subs": 5,
+  "complete": false,
+  "reason": "有 4 个亚种记录 <30",
+  "subs_ok": 1,
+  "gbif_subs": 5,
+  "low_sample": [
+   [
+    "白颈鼬（指名亚种）",
+    12
+   ],
+   [
+    "白颈鼬（贝库阿恩埃亚种）",
+    0
+   ],
+   [
+    "白颈鼬（莱博姆博亚种）",
+    2
+   ]
+  ]
+ },
+ {
+  "cn": "小耳鼬",
+  "la": "Galictis cuja",
+  "total_subs": 4,
+  "complete": false,
+  "reason": "有 3 个亚种记录 <30",
+  "subs_ok": 1,
+  "gbif_subs": 4,
+  "low_sample": [
+   [
+    "小耳鼬（夫拉克斯亚种）",
+    22
+   ],
+   [
+    "小耳鼬（胡罗纳克斯亚种）",
+    9
+   ],
+   [
+    "小耳鼬（卢特奥拉亚种）",
+    7
+   ]
+  ]
+ },
+ {
+  "cn": "大耳鼬",
+  "la": "Galictis vittata",
+  "total_subs": 4,
+  "complete": false,
+  "reason": "GBIF 缺亚种 1 个",
+  "subs_ok": 0,
+  "gbif_subs": 4,
+  "missing_sample": [
+   "大耳鼬（卡纳斯特拉亚种）"
+  ]
+ },
+ {
+  "cn": "虎鼬",
+  "la": "Vormela peregusna",
+  "total_subs": 2,
+  "complete": false,
+  "reason": "有 2 个亚种记录 <30",
+  "subs_ok": 0,
+  "gbif_subs": 2,
+  "low_sample": [
+   [
+    "虎鼬（科斯赫沃尼科维亚种）",
+    11
+   ],
+   [
+    "虎鼬（指名亚种）",
+    20
+   ]
+  ]
+ },
+ {
+  "cn": "狐鼬",
+  "la": "Eira barbara",
+  "total_subs": 9,
+  "complete": false,
+  "reason": "有 3 个亚种记录 <30",
+  "subs_ok": 6,
+  "gbif_subs": 9,
+  "low_sample": [
+   [
+    "狐鼬（伊恩塞尔塔亚种）",
+    21
+   ],
+   [
+    "狐鼬（马德伊尔恩西斯亚种）",
+    21
+   ],
+   [
+    "狐鼬（塞尼利斯亚种）",
+    0
+   ]
+  ]
+ },
+ {
+  "cn": "南美鼬",
+  "la": "Lyncodon patagonicus",
+  "total_subs": 2,
+  "complete": false,
+  "reason": "有 2 个亚种记录 <30",
+  "subs_ok": 0,
+  "gbif_subs": 2,
+  "low_sample": [
+   [
+    "南美鼬（指名亚种）",
+    5
+   ],
+   [
+    "南美鼬（托马西亚种）",
+    1
+   ]
+  ]
+ },
+ {
+  "cn": "狗獾",
+  "la": "Meles meles",
+  "total_subs": 5,
+  "complete": false,
+  "reason": "GBIF 缺亚种 3 个",
+  "subs_ok": 0,
+  "gbif_subs": 4,
+  "missing_sample": [
+   "亚洲狗獾",
+   "狗獾（阿塔瓦亚种）",
+   "狗獾（塔克苏斯亚种）"
+  ]
+ },
+ {
+  "cn": "亚洲獾",
+  "la": "Meles leucurus",
+  "total_subs": 4,
+  "complete": false,
+  "reason": "GBIF 缺亚种 2 个",
+  "subs_ok": 0,
+  "gbif_subs": 6,
+  "missing_sample": [
+   "亚洲獾（阿雷纳里阿亚种）",
+   "亚洲獾（西比里卡亚种）"
+  ]
+ },
+ {
+  "cn": "北猪獾",
+  "la": "Arctonyx albogularis",
+  "total_subs": 2,
+  "complete": false,
+  "reason": "GBIF 无亚种子分类",
+  "subs_ok": 0,
+  "gbif_subs": 0
+ },
+ {
+  "cn": "鼬獾",
+  "la": "Melogale moschata",
+  "total_subs": 6,
+  "complete": false,
+  "reason": "有 5 个亚种记录 <30",
+  "subs_ok": 1,
+  "gbif_subs": 7,
+  "low_sample": [
+   [
+    "鼬獾（哈伊纳恩恩西斯亚种）",
+    0
+   ],
+   [
+    "鼬獾（米尔西亚种）",
+    1
+   ],
+   [
+    "鼬獾（指名亚种）",
+    27
+   ]
+  ]
+ },
+ {
+  "cn": "缅甸鼬獾",
+  "la": "Melogale personata",
+  "total_subs": 5,
+  "complete": false,
+  "reason": "有 5 个亚种记录 <30",
+  "subs_ok": 0,
+  "gbif_subs": 5,
+  "low_sample": [
+   [
+    "缅甸鼬獾（拉奥图姆亚种）",
+    29
+   ],
+   [
+    "缅甸鼬獾（尼帕尔恩西斯亚种）",
+    2
+   ],
+   [
+    "缅甸鼬獾（指名亚种）",
+    5
+   ]
+  ]
+ },
+ {
+  "cn": "爪哇鼬獾",
+  "la": "Melogale orientalis",
+  "total_subs": 2,
+  "complete": false,
+  "reason": "GBIF 缺亚种 1 个",
+  "subs_ok": 0,
+  "gbif_subs": 2,
+  "missing_sample": [
+   "爪哇鼬獾（苏恩达伊卡亚种）"
+  ]
+ },
+ {
+  "cn": "越南鼬獾",
+  "la": "Melogale cucphuongensis",
+  "total_subs": 2,
+  "complete": false,
+  "reason": "GBIF 无亚种子分类",
+  "subs_ok": 0,
+  "gbif_subs": 0
+ },
+ {
+  "cn": "欧亚水獭",
+  "la": "Lutra lutra",
+  "total_subs": 12,
+  "complete": false,
+  "reason": "GBIF 缺亚种 1 个",
+  "subs_ok": 0,
+  "gbif_subs": 12,
+  "missing_sample": [
+   "欧亚水獭（莫恩蒂科卢斯亚种）"
+  ]
+ },
+ {
+  "cn": "江獭",
+  "la": "Lutra perspicillata",
+  "total_subs": 2,
+  "complete": false,
+  "reason": "GBIF 无亚种子分类",
+  "subs_ok": 0,
+  "gbif_subs": 0
+ },
+ {
+  "cn": "南非水獭",
+  "la": "Lutra capensis",
+  "total_subs": 3,
+  "complete": false,
+  "reason": "GBIF 无亚种子分类",
+  "subs_ok": 0,
+  "gbif_subs": 0
+ },
+ {
+  "cn": "刚果水獭",
+  "la": "Lutra congica",
+  "total_subs": 3,
+  "complete": false,
+  "reason": "GBIF 无亚种子分类",
+  "subs_ok": 0,
+  "gbif_subs": 0
+ },
+ {
+  "cn": "北美水獭",
+  "la": "Lontra canadensis",
+  "total_subs": 7,
+  "complete": false,
+  "reason": "有 1 个亚种记录 <30",
+  "subs_ok": 6,
+  "gbif_subs": 7,
+  "low_sample": [
+   [
+    "北美水獭（索诺拉亚种）",
+    10
+   ]
+  ]
+ },
+ {
+  "cn": "长尾水獭",
+  "la": "Lontra longicaudis",
+  "total_subs": 2,
+  "complete": true,
+  "reason": "全部亚种 >=30 条",
+  "subs_ok": 2,
+  "gbif_subs": 3
+ },
+ {
+  "cn": "巨獭",
+  "la": "Pteronura brasiliensis",
+  "total_subs": 2,
+  "complete": false,
+  "reason": "GBIF 无亚种子分类",
+  "subs_ok": 0,
+  "gbif_subs": 0
+ },
+ {
+  "cn": "海獭",
+  "la": "Enhydra lutris",
+  "total_subs": 3,
+  "complete": true,
+  "reason": "全部亚种 >=30 条",
+  "subs_ok": 3,
+  "gbif_subs": 3
+ },
+ {
+  "cn": "蜜獾",
+  "la": "Mellivora capensis",
+  "total_subs": 12,
+  "complete": false,
+  "reason": "GBIF 缺亚种 1 个",
+  "subs_ok": 0,
+  "gbif_subs": 12,
+  "missing_sample": [
+   "蜜獾（内帕尔恩西斯亚种）"
+  ]
+ },
+ {
+  "cn": "美洲獾",
+  "la": "Taxidea taxus",
+  "total_subs": 5,
+  "complete": false,
+  "reason": "有 1 个亚种记录 <30",
+  "subs_ok": 4,
+  "gbif_subs": 5,
+  "low_sample": [
+   [
+    "美洲獾（马尔伊尔阿恩迪卡亚种）",
+    0
+   ]
+  ]
+ },
+ {
+  "cn": "条纹臭鼬",
+  "la": "Mephitis mephitis",
+  "total_subs": 13,
+  "complete": false,
+  "reason": "有 1 个亚种记录 <30",
+  "subs_ok": 12,
+  "gbif_subs": 13,
+  "low_sample": [
+   [
+    "条纹臭鼬（指名亚种）",
+    21
+   ]
+  ]
+ },
+ {
+  "cn": "冠臭鼬",
+  "la": "Mephitis macroura",
+  "total_subs": 4,
+  "complete": false,
+  "reason": "GBIF 缺亚种 1 个",
+  "subs_ok": 0,
+  "gbif_subs": 4,
+  "missing_sample": [
+   "冠臭鼬（埃克西米阿亚种）"
+  ]
+ },
+ {
+  "cn": "斑臭鼬",
+  "la": "Spilogale putorius",
+  "total_subs": 2,
+  "complete": true,
+  "reason": "全部亚种 >=30 条",
+  "subs_ok": 2,
+  "gbif_subs": 2
+ },
+ {
+  "cn": "西部斑臭鼬",
+  "la": "Spilogale gracilis",
+  "total_subs": 6,
+  "complete": false,
+  "reason": "有 1 个亚种记录 <30",
+  "subs_ok": 5,
+  "gbif_subs": 6,
+  "low_sample": [
+   [
+    "西部斑臭鼬（马尔蒂尔恩西斯亚种）",
+    22
+   ]
+  ]
+ },
+ {
+  "cn": "侏斑臭鼬",
+  "la": "Spilogale pygmaea",
+  "total_subs": 3,
+  "complete": false,
+  "reason": "有 3 个亚种记录 <30",
+  "subs_ok": 0,
+  "gbif_subs": 3,
+  "low_sample": [
+   [
+    "侏斑臭鼬（奥斯特拉利斯亚种）",
+    29
+   ],
+   [
+    "侏斑臭鼬（伊恩特尔梅迪阿亚种）",
+    8
+   ],
+   [
+    "侏斑臭鼬（指名亚种）",
+    6
+   ]
+  ]
+ },
+ {
+  "cn": "南部斑臭鼬",
+  "la": "Spilogale angustifrons",
+  "total_subs": 4,
+  "complete": false,
+  "reason": "有 4 个亚种记录 <30",
+  "subs_ok": 0,
+  "gbif_subs": 4,
+  "low_sample": [
+   [
+    "南部斑臭鼬（指名亚种）",
+    28
+   ],
+   [
+    "南部斑臭鼬（塞莱里斯亚种）",
+    25
+   ],
+   [
+    "南部斑臭鼬（埃拉塔亚种）",
+    18
+   ]
+  ]
+ },
+ {
+  "cn": "白背臭鼬",
+  "la": "Conepatus leuconotus",
+  "total_subs": 3,
+  "complete": false,
+  "reason": "有 2 个亚种记录 <30",
+  "subs_ok": 1,
+  "gbif_subs": 3,
+  "low_sample": [
+   [
+    "白背臭鼬（菲吉恩西亚种）",
+    3
+   ],
+   [
+    "白背臭鼬（特尔马莱斯特斯亚种）",
+    13
+   ]
+  ]
+ },
+ {
+  "cn": "亚马逊臭鼬",
+  "la": "Conepatus semistriatus",
+  "total_subs": 9,
+  "complete": false,
+  "reason": "GBIF 缺亚种 3 个",
+  "subs_ok": 0,
+  "gbif_subs": 8,
+  "missing_sample": [
+   "亚马逊臭鼬（埃利埃塞里亚种）",
+   "亚马逊臭鼬（利纳雷西亚种）",
+   "亚马逊臭鼬（奥贾斯特伊亚种）"
+  ]
+ },
+ {
+  "cn": "智利臭鼬",
+  "la": "Conepatus chinga",
+  "total_subs": 9,
+  "complete": false,
+  "reason": "GBIF 缺亚种 2 个",
+  "subs_ok": 0,
+  "gbif_subs": 7,
+  "missing_sample": [
+   "智利臭鼬（卡斯塔内乌斯亚种）",
+   "智利臭鼬（普罗特乌斯亚种）"
+  ]
+ },
+ {
+  "cn": "马来臭獾",
+  "la": "Mydaus javanensis",
+  "total_subs": 3,
+  "complete": false,
+  "reason": "有 2 个亚种记录 <30",
+  "subs_ok": 1,
+  "gbif_subs": 3,
+  "low_sample": [
+   [
+    "马来臭獾（卢西费尔亚种）",
+    14
+   ],
+   [
+    "马来臭獾（奥卢拉亚种）",
+    0
+   ]
+  ]
+ },
+ {
+  "cn": "浣熊",
+  "la": "Procyon lotor",
+  "total_subs": 22,
+  "complete": false,
+  "reason": "GBIF 缺亚种 2 个",
+  "subs_ok": 0,
+  "gbif_subs": 20,
+  "missing_sample": [
+   "浣熊（格洛韦拉莱尼亚种）",
+   "浣熊（马伊纳尔迪亚种）"
+  ]
+ },
+ {
+  "cn": "食蟹浣熊",
+  "la": "Procyon cancrivorus",
+  "total_subs": 4,
+  "complete": false,
+  "reason": "有 1 个亚种记录 <30",
+  "subs_ok": 3,
+  "gbif_subs": 4,
+  "low_sample": [
+   [
+    "食蟹浣熊（埃卡托里阿利斯亚种）",
+    10
+   ]
+  ]
+ },
+ {
+  "cn": "长鼻浣熊",
+  "la": "Nasua nasua",
+  "total_subs": 13,
+  "complete": false,
+  "reason": "GBIF 缺亚种 2 个",
+  "subs_ok": 0,
+  "gbif_subs": 12,
+  "missing_sample": [
+   "巴拉圭长鼻浣熊",
+   "长鼻浣熊（索利塔里斯亚种）"
+  ]
+ },
+ {
+  "cn": "白鼻浣熊",
+  "la": "Nasua narica",
+  "total_subs": 4,
+  "complete": true,
+  "reason": "全部亚种 >=30 条",
+  "subs_ok": 4,
+  "gbif_subs": 4
+ },
+ {
+  "cn": "奥凌戈",
+  "la": "Bassaricyon neblina",
+  "total_subs": 4,
+  "complete": false,
+  "reason": "有 4 个亚种记录 <30",
+  "subs_ok": 0,
+  "gbif_subs": 4,
+  "low_sample": [
+   [
+    "奥凌戈（赫尔斯赫克奥维特齐亚种）",
+    4
+   ],
+   [
+    "奥凌戈（指名亚种）",
+    9
+   ],
+   [
+    "奥凌戈（奥斯博尔尼亚种）",
+    4
+   ]
+  ]
+ },
+ {
+  "cn": "安第斯犬浣熊",
+  "la": "Bassaricyon medius",
+  "total_subs": 2,
+  "complete": false,
+  "reason": "有 1 个亚种记录 <30",
+  "subs_ok": 1,
+  "gbif_subs": 2,
+  "low_sample": [
+   [
+    "安第斯犬浣熊（指名亚种）",
+    12
+   ]
+  ]
+ },
+ {
+  "cn": "巴拿马犬浣熊",
+  "la": "Bassaricyon alleni",
+  "total_subs": 2,
+  "complete": false,
+  "reason": "GBIF 无亚种子分类",
+  "subs_ok": 0,
+  "gbif_subs": 0
+ },
+ {
+  "cn": "蓬尾浣熊",
+  "la": "Bassariscus astutus",
+  "total_subs": 14,
+  "complete": false,
+  "reason": "有 4 个亚种记录 <30",
+  "subs_ok": 10,
+  "gbif_subs": 14,
+  "low_sample": [
+   [
+    "蓬尾浣熊（伊恩苏利科拉亚种）",
+    27
+   ],
+   [
+    "蓬尾浣熊（马克多乌加利亚种）",
+    11
+   ],
+   [
+    "蓬尾浣熊（维莱蒂亚种）",
+    9
+   ]
+  ]
+ },
+ {
+  "cn": "中美洲环尾浣熊",
+  "la": "Bassariscus sumichrasti",
+  "total_subs": 5,
+  "complete": false,
+  "reason": "有 3 个亚种记录 <30",
+  "subs_ok": 2,
+  "gbif_subs": 5,
+  "low_sample": [
+   [
+    "中美洲环尾浣熊（拉特拉恩斯亚种）",
+    4
+   ],
+   [
+    "中美洲环尾浣熊（诺蒂努斯亚种）",
+    14
+   ],
+   [
+    "中美洲环尾浣熊（奥阿克萨克恩西斯亚种）",
+    5
+   ]
+  ]
+ },
+ {
+  "cn": "蜜熊",
+  "la": "Potos flavus",
+  "total_subs": 8,
+  "complete": false,
+  "reason": "GBIF 缺亚种 1 个",
+  "subs_ok": 0,
+  "gbif_subs": 7,
+  "missing_sample": [
+   "蜜熊（普雷赫恩西利斯亚种）"
+  ]
+ },
+ {
+  "cn": "小熊猫",
+  "la": "Ailurus fulgens",
+  "total_subs": 1,
+  "complete": false,
+  "reason": "GBIF 无亚种子分类",
+  "subs_ok": 0,
+  "gbif_subs": 0
+ },
+ {
+  "cn": "北海狮",
+  "la": "Eumetopias jubatus",
+  "total_subs": 2,
+  "complete": false,
+  "reason": "有 2 个亚种记录 <30",
+  "subs_ok": 0,
+  "gbif_subs": 2,
+  "low_sample": [
+   [
+    "西部北海狮",
+    3
+   ],
+   [
+    "东部北海狮",
+    0
+   ]
+  ]
+ },
+ {
+  "cn": "海狗",
+  "la": "Callorhinus ursinus",
+  "total_subs": 2,
+  "complete": false,
+  "reason": "GBIF 无亚种子分类",
+  "subs_ok": 0,
+  "gbif_subs": 0
+ },
+ {
+  "cn": "南非海狗",
+  "la": "Arctocephalus pusillus",
+  "total_subs": 2,
+  "complete": true,
+  "reason": "全部亚种 >=30 条",
+  "subs_ok": 2,
+  "gbif_subs": 2
+ },
+ {
+  "cn": "海象",
+  "la": "Odobenus rosmarus",
+  "total_subs": 2,
+  "complete": true,
+  "reason": "全部亚种 >=30 条",
+  "subs_ok": 2,
+  "gbif_subs": 2
+ },
+ {
+  "cn": "港海豹",
+  "la": "Phoca vitulina",
+  "total_subs": 3,
+  "complete": false,
+  "reason": "有 1 个亚种记录 <30",
+  "subs_ok": 2,
+  "gbif_subs": 4,
+  "low_sample": [
+   [
+    "港海豹（梅洛恩埃亚种）",
+    8
+   ]
+  ]
+ },
+ {
+  "cn": "环斑海豹",
+  "la": "Pusa hispida",
+  "total_subs": 4,
+  "complete": false,
+  "reason": "有 1 个亚种记录 <30",
+  "subs_ok": 3,
+  "gbif_subs": 7,
+  "low_sample": [
+   [
+    "鄂霍次克环斑海豹",
+    17
+   ]
+  ]
+ },
+ {
+  "cn": "髯海豹",
+  "la": "Erignathus barbatus",
+  "total_subs": 2,
+  "complete": true,
+  "reason": "全部亚种 >=30 条",
+  "subs_ok": 2,
+  "gbif_subs": 2
+ },
+ {
+  "cn": "灰海豹",
+  "la": "Halichoerus grypus",
+  "total_subs": 2,
+  "complete": false,
+  "reason": "GBIF 缺亚种 1 个",
+  "subs_ok": 0,
+  "gbif_subs": 2,
+  "missing_sample": [
+   "灰海豹（阿特拉恩蒂库斯亚种）"
+  ]
+ },
+ {
+  "cn": "亚洲象",
+  "la": "Elephas maximus",
+  "total_subs": 4,
+  "complete": false,
+  "reason": "GBIF 缺亚种 1 个",
+  "subs_ok": 0,
+  "gbif_subs": 3,
+  "missing_sample": [
+   "婆罗洲象"
+  ]
+ }
+]

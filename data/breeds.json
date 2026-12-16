@@ -1,0 +1,1276 @@
+[
+ {
+  "id": "2716",
+  "cn": "布偶猫",
+  "en": "Ragdoll",
+  "alias": [
+   "布偶"
+  ],
+  "parent": "felis_catus",
+  "parentName": "家猫",
+  "family": "Felidae",
+  "genus": "Felis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2717",
+  "cn": "英国短毛猫",
+  "en": "British Shorthair",
+  "alias": [
+   "英短",
+   "蓝猫"
+  ],
+  "parent": "felis_catus",
+  "parentName": "家猫",
+  "family": "Felidae",
+  "genus": "Felis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2718",
+  "cn": "美国短毛猫",
+  "en": "American Shorthair",
+  "alias": [
+   "美短"
+  ],
+  "parent": "felis_catus",
+  "parentName": "家猫",
+  "family": "Felidae",
+  "genus": "Felis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2719",
+  "cn": "暹罗猫",
+  "en": "Siamese",
+  "alias": [],
+  "parent": "felis_catus",
+  "parentName": "家猫",
+  "family": "Felidae",
+  "genus": "Felis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2720",
+  "cn": "缅因猫",
+  "en": "Maine Coon",
+  "alias": [],
+  "parent": "felis_catus",
+  "parentName": "家猫",
+  "family": "Felidae",
+  "genus": "Felis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2721",
+  "cn": "斯芬克斯猫",
+  "en": "Sphynx",
+  "alias": [
+   "无毛猫",
+   "斯芬克斯"
+  ],
+  "parent": "felis_catus",
+  "parentName": "家猫",
+  "family": "Felidae",
+  "genus": "Felis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2722",
+  "cn": "中华田园猫",
+  "en": "Chinese Domestic Cat",
+  "alias": [
+   "狸花猫",
+   "橘猫"
+  ],
+  "parent": "felis_catus",
+  "parentName": "家猫",
+  "family": "Felidae",
+  "genus": "Felis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2723",
+  "cn": "波斯猫",
+  "en": "Persian",
+  "alias": [],
+  "parent": "felis_catus",
+  "parentName": "家猫",
+  "family": "Felidae",
+  "genus": "Felis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2724",
+  "cn": "异国短毛猫（加菲）",
+  "en": "Exotic Shorthair",
+  "alias": [
+   "加菲",
+   "加菲猫"
+  ],
+  "parent": "felis_catus",
+  "parentName": "家猫",
+  "family": "Felidae",
+  "genus": "Felis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2725",
+  "cn": "阿比西尼亚猫",
+  "en": "Abyssinian",
+  "alias": [
+   "阿比"
+  ],
+  "parent": "felis_catus",
+  "parentName": "家猫",
+  "family": "Felidae",
+  "genus": "Felis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2726",
+  "cn": "挪威森林猫",
+  "en": "Norwegian Forest Cat",
+  "alias": [],
+  "parent": "felis_catus",
+  "parentName": "家猫",
+  "family": "Felidae",
+  "genus": "Felis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2727",
+  "cn": "西伯利亚森林猫",
+  "en": "Siberian",
+  "alias": [],
+  "parent": "felis_catus",
+  "parentName": "家猫",
+  "family": "Felidae",
+  "genus": "Felis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2728",
+  "cn": "土耳其安哥拉猫",
+  "en": "Turkish Angora",
+  "alias": [],
+  "parent": "felis_catus",
+  "parentName": "家猫",
+  "family": "Felidae",
+  "genus": "Felis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2729",
+  "cn": "埃及猫",
+  "en": "Egyptian Mau",
+  "alias": [],
+  "parent": "felis_catus",
+  "parentName": "家猫",
+  "family": "Felidae",
+  "genus": "Felis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2730",
+  "cn": "日本短尾猫",
+  "en": "Japanese Bobtail",
+  "alias": [],
+  "parent": "felis_catus",
+  "parentName": "家猫",
+  "family": "Felidae",
+  "genus": "Felis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2731",
+  "cn": "德文卷毛猫",
+  "en": "Devon Rex",
+  "alias": [],
+  "parent": "felis_catus",
+  "parentName": "家猫",
+  "family": "Felidae",
+  "genus": "Felis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2732",
+  "cn": "俄罗斯蓝猫",
+  "en": "Russian Blue",
+  "alias": [],
+  "parent": "felis_catus",
+  "parentName": "家猫",
+  "family": "Felidae",
+  "genus": "Felis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2733",
+  "cn": "伯曼猫",
+  "en": "Birman",
+  "alias": [],
+  "parent": "felis_catus",
+  "parentName": "家猫",
+  "family": "Felidae",
+  "genus": "Felis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2734",
+  "cn": "孟加拉猫",
+  "en": "Bengal",
+  "alias": [],
+  "parent": "felis_catus",
+  "parentName": "家猫",
+  "family": "Felidae",
+  "genus": "Felis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2735",
+  "cn": "苏格兰折耳猫",
+  "en": "Scottish Fold",
+  "alias": [],
+  "parent": "felis_catus",
+  "parentName": "家猫",
+  "family": "Felidae",
+  "genus": "Felis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2736",
+  "cn": "英国长毛猫",
+  "en": "British Longhair",
+  "alias": [
+   "英长"
+  ],
+  "parent": "felis_catus",
+  "parentName": "家猫",
+  "family": "Felidae",
+  "genus": "Felis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2737",
+  "cn": "美国卷耳猫",
+  "en": "American Curl",
+  "alias": [
+   "卷耳猫"
+  ],
+  "parent": "felis_catus",
+  "parentName": "家猫",
+  "family": "Felidae",
+  "genus": "Felis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2738",
+  "cn": "东方短毛猫",
+  "en": "Oriental Shorthair",
+  "alias": [
+   "东方猫"
+  ],
+  "parent": "felis_catus",
+  "parentName": "家猫",
+  "family": "Felidae",
+  "genus": "Felis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2739",
+  "cn": "土耳其梵猫",
+  "en": "Turkish Van",
+  "alias": [
+   "梵猫"
+  ],
+  "parent": "felis_catus",
+  "parentName": "家猫",
+  "family": "Felidae",
+  "genus": "Felis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2740",
+  "cn": "喜马拉雅猫",
+  "en": "Himalayan",
+  "alias": [
+   "喜马"
+  ],
+  "parent": "felis_catus",
+  "parentName": "家猫",
+  "family": "Felidae",
+  "genus": "Felis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2741",
+  "cn": "雪鞋猫",
+  "en": "Snowshoe",
+  "alias": [
+   "雪鞋"
+  ],
+  "parent": "felis_catus",
+  "parentName": "家猫",
+  "family": "Felidae",
+  "genus": "Felis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2742",
+  "cn": "曼基康猫",
+  "en": "Munchkin",
+  "alias": [
+   "矮脚猫"
+  ],
+  "parent": "felis_catus",
+  "parentName": "家猫",
+  "family": "Felidae",
+  "genus": "Felis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2743",
+  "cn": "柯尼斯卷毛猫",
+  "en": "Cornish Rex",
+  "alias": [
+   "柯尼斯"
+  ],
+  "parent": "felis_catus",
+  "parentName": "家猫",
+  "family": "Felidae",
+  "genus": "Felis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2744",
+  "cn": "赛尔凯克卷毛猫",
+  "en": "Selkirk Rex",
+  "alias": [
+   "赛尔凯克"
+  ],
+  "parent": "felis_catus",
+  "parentName": "家猫",
+  "family": "Felidae",
+  "genus": "Felis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2745",
+  "cn": "奥西猫",
+  "en": "Ocicat",
+  "alias": [
+   "奥西"
+  ],
+  "parent": "felis_catus",
+  "parentName": "家猫",
+  "family": "Felidae",
+  "genus": "Felis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2746",
+  "cn": "新加坡猫",
+  "en": "Singapura",
+  "alias": [
+   "新加坡猫"
+  ],
+  "parent": "felis_catus",
+  "parentName": "家猫",
+  "family": "Felidae",
+  "genus": "Felis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2747",
+  "cn": "沙特尔猫",
+  "en": "Chartreux",
+  "alias": [
+   "法国蓝猫"
+  ],
+  "parent": "felis_catus",
+  "parentName": "家猫",
+  "family": "Felidae",
+  "genus": "Felis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2748",
+  "cn": "美国硬毛猫",
+  "en": "American Wirehair",
+  "alias": [
+   "硬毛猫"
+  ],
+  "parent": "felis_catus",
+  "parentName": "家猫",
+  "family": "Felidae",
+  "genus": "Felis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2749",
+  "cn": "波米拉猫",
+  "en": "Burmilla",
+  "alias": [
+   "波米拉"
+  ],
+  "parent": "felis_catus",
+  "parentName": "家猫",
+  "family": "Felidae",
+  "genus": "Felis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2750",
+  "cn": "曼岛猫",
+  "en": "Manx",
+  "alias": [
+   "无尾猫"
+  ],
+  "parent": "felis_catus",
+  "parentName": "家猫",
+  "family": "Felidae",
+  "genus": "Felis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2751",
+  "cn": "塞伦盖蒂猫",
+  "en": "Serengeti",
+  "alias": [
+   "塞伦盖蒂"
+  ],
+  "parent": "felis_catus",
+  "parentName": "家猫",
+  "family": "Felidae",
+  "genus": "Felis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2752",
+  "cn": "萨凡纳猫",
+  "en": "Savannah",
+  "alias": [
+   "热带草原猫"
+  ],
+  "parent": "felis_catus",
+  "parentName": "家猫",
+  "family": "Felidae",
+  "genus": "Felis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2753",
+  "cn": "东奇尼猫",
+  "en": "Tonkinese",
+  "alias": [
+   "东奇尼"
+  ],
+  "parent": "felis_catus",
+  "parentName": "家猫",
+  "family": "Felidae",
+  "genus": "Felis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2754",
+  "cn": "缅甸猫",
+  "en": "Burmese",
+  "alias": [
+   "缅甸猫"
+  ],
+  "parent": "felis_catus",
+  "parentName": "家猫",
+  "family": "Felidae",
+  "genus": "Felis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2755",
+  "cn": "哈瓦那棕猫",
+  "en": "Havana Brown",
+  "alias": [
+   "哈瓦那猫"
+  ],
+  "parent": "felis_catus",
+  "parentName": "家猫",
+  "family": "Felidae",
+  "genus": "Felis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2756",
+  "cn": "金毛寻回犬",
+  "en": "Golden Retriever",
+  "alias": [
+   "金毛",
+   "金毛犬",
+   "黄金猎犬"
+  ],
+  "parent": "legacy_sub_canis_lupus_familiaris",
+  "parentName": "家犬",
+  "family": "Canidae",
+  "genus": "Canis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2757",
+  "cn": "拉布拉多寻回犬",
+  "en": "Labrador Retriever",
+  "alias": [
+   "拉布拉多",
+   "拉布"
+  ],
+  "parent": "legacy_sub_canis_lupus_familiaris",
+  "parentName": "家犬",
+  "family": "Canidae",
+  "genus": "Canis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2758",
+  "cn": "边境牧羊犬",
+  "en": "Border Collie",
+  "alias": [
+   "边牧"
+  ],
+  "parent": "legacy_sub_canis_lupus_familiaris",
+  "parentName": "家犬",
+  "family": "Canidae",
+  "genus": "Canis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2759",
+  "cn": "德国牧羊犬",
+  "en": "German Shepherd",
+  "alias": [
+   "德牧",
+   "黑背"
+  ],
+  "parent": "legacy_sub_canis_lupus_familiaris",
+  "parentName": "家犬",
+  "family": "Canidae",
+  "genus": "Canis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2760",
+  "cn": "西伯利亚哈士奇",
+  "en": "Siberian Husky",
+  "alias": [
+   "哈士奇",
+   "二哈"
+  ],
+  "parent": "legacy_sub_canis_lupus_familiaris",
+  "parentName": "家犬",
+  "family": "Canidae",
+  "genus": "Canis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2761",
+  "cn": "贵宾犬（泰迪）",
+  "en": "Poodle",
+  "alias": [
+   "泰迪",
+   "贵宾",
+   "贵宾犬"
+  ],
+  "parent": "legacy_sub_canis_lupus_familiaris",
+  "parentName": "家犬",
+  "family": "Canidae",
+  "genus": "Canis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2762",
+  "cn": "威尔士柯基犬",
+  "en": "Welsh Corgi",
+  "alias": [
+   "柯基",
+   "柯基犬"
+  ],
+  "parent": "legacy_sub_canis_lupus_familiaris",
+  "parentName": "家犬",
+  "family": "Canidae",
+  "genus": "Canis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2763",
+  "cn": "柴犬",
+  "en": "Shiba Inu",
+  "alias": [],
+  "parent": "legacy_sub_canis_lupus_familiaris",
+  "parentName": "家犬",
+  "family": "Canidae",
+  "genus": "Canis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2764",
+  "cn": "中华田园犬",
+  "en": "Chinese Rural Dog",
+  "alias": [
+   "土狗",
+   "柴狗"
+  ],
+  "parent": "legacy_sub_canis_lupus_familiaris",
+  "parentName": "家犬",
+  "family": "Canidae",
+  "genus": "Canis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2765",
+  "cn": "坎高犬",
+  "en": "Kangal Shepherd Dog",
+  "alias": [
+   "康加尔犬"
+  ],
+  "parent": "legacy_sub_canis_lupus_familiaris",
+  "parentName": "家犬",
+  "family": "Canidae",
+  "genus": "Canis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2766",
+  "cn": "比熊犬",
+  "en": "Bichon Frise",
+  "alias": [],
+  "parent": "legacy_sub_canis_lupus_familiaris",
+  "parentName": "家犬",
+  "family": "Canidae",
+  "genus": "Canis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2767",
+  "cn": "萨摩耶犬",
+  "en": "Samoyed",
+  "alias": [],
+  "parent": "legacy_sub_canis_lupus_familiaris",
+  "parentName": "家犬",
+  "family": "Canidae",
+  "genus": "Canis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2768",
+  "cn": "阿拉斯加雪橇犬",
+  "en": "Alaskan Malamute",
+  "alias": [],
+  "parent": "legacy_sub_canis_lupus_familiaris",
+  "parentName": "家犬",
+  "family": "Canidae",
+  "genus": "Canis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2769",
+  "cn": "法国斗牛犬",
+  "en": "French Bulldog",
+  "alias": [],
+  "parent": "legacy_sub_canis_lupus_familiaris",
+  "parentName": "家犬",
+  "family": "Canidae",
+  "genus": "Canis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2770",
+  "cn": "巴哥犬",
+  "en": "Pug",
+  "alias": [],
+  "parent": "legacy_sub_canis_lupus_familiaris",
+  "parentName": "家犬",
+  "family": "Canidae",
+  "genus": "Canis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2771",
+  "cn": "约克夏梗",
+  "en": "Yorkshire Terrier",
+  "alias": [],
+  "parent": "legacy_sub_canis_lupus_familiaris",
+  "parentName": "家犬",
+  "family": "Canidae",
+  "genus": "Canis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2772",
+  "cn": "吉娃娃",
+  "en": "Chihuahua",
+  "alias": [],
+  "parent": "legacy_sub_canis_lupus_familiaris",
+  "parentName": "家犬",
+  "family": "Canidae",
+  "genus": "Canis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2773",
+  "cn": "博美犬",
+  "en": "Pomeranian",
+  "alias": [],
+  "parent": "legacy_sub_canis_lupus_familiaris",
+  "parentName": "家犬",
+  "family": "Canidae",
+  "genus": "Canis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2774",
+  "cn": "罗威纳犬",
+  "en": "Rottweiler",
+  "alias": [],
+  "parent": "legacy_sub_canis_lupus_familiaris",
+  "parentName": "家犬",
+  "family": "Canidae",
+  "genus": "Canis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2775",
+  "cn": "杜宾犬",
+  "en": "Dobermann",
+  "alias": [],
+  "parent": "legacy_sub_canis_lupus_familiaris",
+  "parentName": "家犬",
+  "family": "Canidae",
+  "genus": "Canis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2776",
+  "cn": "英国斗牛犬",
+  "en": "English Bulldog",
+  "alias": [
+   "英斗"
+  ],
+  "parent": "legacy_sub_canis_lupus_familiaris",
+  "parentName": "家犬",
+  "family": "Canidae",
+  "genus": "Canis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2777",
+  "cn": "拳师犬",
+  "en": "Boxer",
+  "alias": [
+   "拳师"
+  ],
+  "parent": "legacy_sub_canis_lupus_familiaris",
+  "parentName": "家犬",
+  "family": "Canidae",
+  "genus": "Canis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2778",
+  "cn": "大丹犬",
+  "en": "Great Dane",
+  "alias": [
+   "大丹"
+  ],
+  "parent": "legacy_sub_canis_lupus_familiaris",
+  "parentName": "家犬",
+  "family": "Canidae",
+  "genus": "Canis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2779",
+  "cn": "圣伯纳犬",
+  "en": "Saint Bernard",
+  "alias": [
+   "圣伯纳"
+  ],
+  "parent": "legacy_sub_canis_lupus_familiaris",
+  "parentName": "家犬",
+  "family": "Canidae",
+  "genus": "Canis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2780",
+  "cn": "伯恩山犬",
+  "en": "Bernese Mountain Dog",
+  "alias": [
+   "伯恩山"
+  ],
+  "parent": "legacy_sub_canis_lupus_familiaris",
+  "parentName": "家犬",
+  "family": "Canidae",
+  "genus": "Canis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2781",
+  "cn": "大白熊犬",
+  "en": "Great Pyrenees",
+  "alias": [
+   "比利牛斯山犬"
+  ],
+  "parent": "legacy_sub_canis_lupus_familiaris",
+  "parentName": "家犬",
+  "family": "Canidae",
+  "genus": "Canis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2782",
+  "cn": "纽芬兰犬",
+  "en": "Newfoundland",
+  "alias": [
+   "纽芬兰"
+  ],
+  "parent": "legacy_sub_canis_lupus_familiaris",
+  "parentName": "家犬",
+  "family": "Canidae",
+  "genus": "Canis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2783",
+  "cn": "秋田犬",
+  "en": "Akita",
+  "alias": [
+   "秋田"
+  ],
+  "parent": "legacy_sub_canis_lupus_familiaris",
+  "parentName": "家犬",
+  "family": "Canidae",
+  "genus": "Canis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2784",
+  "cn": "苏格兰牧羊犬",
+  "en": "Rough Collie",
+  "alias": [
+   "柯利犬",
+   "苏牧"
+  ],
+  "parent": "legacy_sub_canis_lupus_familiaris",
+  "parentName": "家犬",
+  "family": "Canidae",
+  "genus": "Canis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2785",
+  "cn": "喜乐蒂牧羊犬",
+  "en": "Shetland Sheepdog",
+  "alias": [
+   "喜乐蒂",
+   "谢德兰牧羊犬"
+  ],
+  "parent": "legacy_sub_canis_lupus_familiaris",
+  "parentName": "家犬",
+  "family": "Canidae",
+  "genus": "Canis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2786",
+  "cn": "古代英国牧羊犬",
+  "en": "Old English Sheepdog",
+  "alias": [
+   "古代牧羊犬",
+   "古牧"
+  ],
+  "parent": "legacy_sub_canis_lupus_familiaris",
+  "parentName": "家犬",
+  "family": "Canidae",
+  "genus": "Canis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2787",
+  "cn": "比利时马林诺斯犬",
+  "en": "Belgian Malinois",
+  "alias": [
+   "马犬",
+   "马林诺斯"
+  ],
+  "parent": "legacy_sub_canis_lupus_familiaris",
+  "parentName": "家犬",
+  "family": "Canidae",
+  "genus": "Canis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2788",
+  "cn": "德国短毛指示犬",
+  "en": "German Shorthaired Pointer",
+  "alias": [
+   "德国短毛指示"
+  ],
+  "parent": "legacy_sub_canis_lupus_familiaris",
+  "parentName": "家犬",
+  "family": "Canidae",
+  "genus": "Canis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2789",
+  "cn": "英国史宾格犬",
+  "en": "English Springer Spaniel",
+  "alias": [
+   "史宾格"
+  ],
+  "parent": "legacy_sub_canis_lupus_familiaris",
+  "parentName": "家犬",
+  "family": "Canidae",
+  "genus": "Canis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2790",
+  "cn": "可卡犬",
+  "en": "Cocker Spaniel",
+  "alias": [
+   "英国可卡"
+  ],
+  "parent": "legacy_sub_canis_lupus_familiaris",
+  "parentName": "家犬",
+  "family": "Canidae",
+  "genus": "Canis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2791",
+  "cn": "比格犬",
+  "en": "Beagle",
+  "alias": [
+   "比格",
+   "小猎兔犬"
+  ],
+  "parent": "legacy_sub_canis_lupus_familiaris",
+  "parentName": "家犬",
+  "family": "Canidae",
+  "genus": "Canis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2792",
+  "cn": "巴吉度猎犬",
+  "en": "Basset Hound",
+  "alias": [
+   "巴吉度"
+  ],
+  "parent": "legacy_sub_canis_lupus_familiaris",
+  "parentName": "家犬",
+  "family": "Canidae",
+  "genus": "Canis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2793",
+  "cn": "腊肠犬",
+  "en": "Dachshund",
+  "alias": [
+   "腊肠"
+  ],
+  "parent": "legacy_sub_canis_lupus_familiaris",
+  "parentName": "家犬",
+  "family": "Canidae",
+  "genus": "Canis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2794",
+  "cn": "灵缇",
+  "en": "Greyhound",
+  "alias": [
+   "格力犬",
+   "灰狗"
+  ],
+  "parent": "legacy_sub_canis_lupus_familiaris",
+  "parentName": "家犬",
+  "family": "Canidae",
+  "genus": "Canis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2795",
+  "cn": "惠比特犬",
+  "en": "Whippet",
+  "alias": [
+   "惠比特"
+  ],
+  "parent": "legacy_sub_canis_lupus_familiaris",
+  "parentName": "家犬",
+  "family": "Canidae",
+  "genus": "Canis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2796",
+  "cn": "大麦町犬",
+  "en": "Dalmatian",
+  "alias": [
+   "斑点狗"
+  ],
+  "parent": "legacy_sub_canis_lupus_familiaris",
+  "parentName": "家犬",
+  "family": "Canidae",
+  "genus": "Canis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2797",
+  "cn": "雪纳瑞犬",
+  "en": "Schnauzer",
+  "alias": [
+   "雪纳瑞",
+   "迷你雪纳瑞"
+  ],
+  "parent": "legacy_sub_canis_lupus_familiaris",
+  "parentName": "家犬",
+  "family": "Canidae",
+  "genus": "Canis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2798",
+  "cn": "西高地白梗",
+  "en": "West Highland White Terrier",
+  "alias": [
+   "西高地"
+  ],
+  "parent": "legacy_sub_canis_lupus_familiaris",
+  "parentName": "家犬",
+  "family": "Canidae",
+  "genus": "Canis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2799",
+  "cn": "杰克罗素梗",
+  "en": "Jack Russell Terrier",
+  "alias": [
+   "杰克罗素"
+  ],
+  "parent": "legacy_sub_canis_lupus_familiaris",
+  "parentName": "家犬",
+  "family": "Canidae",
+  "genus": "Canis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2800",
+  "cn": "牛头梗",
+  "en": "Bull Terrier",
+  "alias": [
+   "牛头梗"
+  ],
+  "parent": "legacy_sub_canis_lupus_familiaris",
+  "parentName": "家犬",
+  "family": "Canidae",
+  "genus": "Canis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2801",
+  "cn": "斯塔福郡斗牛梗",
+  "en": "Staffordshire Bull Terrier",
+  "alias": [
+   "斯塔福"
+  ],
+  "parent": "legacy_sub_canis_lupus_familiaris",
+  "parentName": "家犬",
+  "family": "Canidae",
+  "genus": "Canis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2802",
+  "cn": "比利时特弗伦犬",
+  "en": "Belgian Tervuren",
+  "alias": [
+   "特弗伦"
+  ],
+  "parent": "legacy_sub_canis_lupus_familiaris",
+  "parentName": "家犬",
+  "family": "Canidae",
+  "genus": "Canis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2803",
+  "cn": "苏格兰梗",
+  "en": "Scottish Terrier",
+  "alias": [
+   "苏格兰梗",
+   "苏梗"
+  ],
+  "parent": "legacy_sub_canis_lupus_familiaris",
+  "parentName": "家犬",
+  "family": "Canidae",
+  "genus": "Canis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2804",
+  "cn": "藏獒",
+  "en": "Tibetan Mastiff",
+  "alias": [
+   "藏獒"
+  ],
+  "parent": "legacy_sub_canis_lupus_familiaris",
+  "parentName": "家犬",
+  "family": "Canidae",
+  "genus": "Canis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2805",
+  "cn": "松狮犬",
+  "en": "Chow Chow",
+  "alias": [
+   "松狮"
+  ],
+  "parent": "legacy_sub_canis_lupus_familiaris",
+  "parentName": "家犬",
+  "family": "Canidae",
+  "genus": "Canis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2806",
+  "cn": "西施犬",
+  "en": "Shih Tzu",
+  "alias": [
+   "西施"
+  ],
+  "parent": "legacy_sub_canis_lupus_familiaris",
+  "parentName": "家犬",
+  "family": "Canidae",
+  "genus": "Canis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2807",
+  "cn": "北京犬",
+  "en": "Pekingese",
+  "alias": [
+   "京巴",
+   "北京狗"
+  ],
+  "parent": "legacy_sub_canis_lupus_familiaris",
+  "parentName": "家犬",
+  "family": "Canidae",
+  "genus": "Canis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2808",
+  "cn": "拉萨犬",
+  "en": "Lhasa Apso",
+  "alias": [
+   "拉萨犬"
+  ],
+  "parent": "legacy_sub_canis_lupus_familiaris",
+  "parentName": "家犬",
+  "family": "Canidae",
+  "genus": "Canis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2809",
+  "cn": "沙皮犬",
+  "en": "Shar Pei",
+  "alias": [
+   "沙皮"
+  ],
+  "parent": "legacy_sub_canis_lupus_familiaris",
+  "parentName": "家犬",
+  "family": "Canidae",
+  "genus": "Canis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2810",
+  "cn": "中国冠毛犬",
+  "en": "Chinese Crested Dog",
+  "alias": [
+   "冠毛犬"
+  ],
+  "parent": "legacy_sub_canis_lupus_familiaris",
+  "parentName": "家犬",
+  "family": "Canidae",
+  "genus": "Canis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2811",
+  "cn": "阿富汗猎犬",
+  "en": "Afghan Hound",
+  "alias": [
+   "阿富汗"
+  ],
+  "parent": "legacy_sub_canis_lupus_familiaris",
+  "parentName": "家犬",
+  "family": "Canidae",
+  "genus": "Canis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2812",
+  "cn": "萨路基猎犬",
+  "en": "Saluki",
+  "alias": [
+   "萨路基"
+  ],
+  "parent": "legacy_sub_canis_lupus_familiaris",
+  "parentName": "家犬",
+  "family": "Canidae",
+  "genus": "Canis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2813",
+  "cn": "巴辛吉犬",
+  "en": "Basenji",
+  "alias": [
+   "巴辛吉"
+  ],
+  "parent": "legacy_sub_canis_lupus_familiaris",
+  "parentName": "家犬",
+  "family": "Canidae",
+  "genus": "Canis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2814",
+  "cn": "罗得西亚脊背犬",
+  "en": "Rhodesian Ridgeback",
+  "alias": [
+   "脊背犬"
+  ],
+  "parent": "legacy_sub_canis_lupus_familiaris",
+  "parentName": "家犬",
+  "family": "Canidae",
+  "genus": "Canis",
+  "order": "Carnivora"
+ },
+ {
+  "id": "2815",
+  "cn": "澳洲牧羊犬",
+  "en": "Australian Shepherd",
+  "alias": [
+   "澳牧"
+  ],
+  "parent": "legacy_sub_canis_lupus_familiaris",
+  "parentName": "家犬",
+  "family": "Canidae",
+  "genus": "Canis",
+  "order": "Carnivora"
+ }
+]

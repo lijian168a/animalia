@@ -1,0 +1,25 @@
+<div class="dist-modal" id="distModal" role="dialog" aria-modal="true" aria-label="分布图">
+  <div class="dist-card">
+    <div class="dist-head">
+      <div><h3 id="distTitle">分布图</h3><div class="la" id="distLa"></div></div>
+      <button type="button" class="dist-close" id="distClose" aria-label="关闭">×</button>
+    </div>
+    <div class="dist-mapbox"><svg id="distSvg" viewBox="0 0 1000 493.55" aria-hidden="true"></svg>
+          <button type="button" class="dist-cmpbtn" id="distCmpBtn">➕ 对比 <span class="ui-en">/ Compare</span></button>
+          <div class="dist-cmppanel" id="distCmpPanel">
+            <input id="distCmpInput" list="distCmpList" placeholder="输入对比对象，如 非洲狮（African Lion）">
+            <datalist id="distCmpList"></datalist>
+            <div class="dist-cmprow">
+              <button type="button" id="distCmpGo">对比 <span class="ui-en">/ Compare</span></button>
+              <button type="button" id="distCmpClear">清除 <span class="ui-en">/ Clear</span></button>
+              <button type="button" id="distCmpClose" aria-label="关闭">×</button>
+              <span id="distCmpMsg" style="font-size:11.5px;color:#6F7C84"></span>
+            </div>
+            <div class="dist-cmpchips" id="distCmpChips"></div>
+          </div>
+        </div>
+    <div class="dist-media-hint">手机横屏查看更清楚</div>
+    <div class="dist-legend" id="distLegend"></div>
+    <div class="dist-body" id="distBody"></div>
+  </div>
+</div>

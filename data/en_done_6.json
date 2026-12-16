@@ -1,0 +1,462 @@
+[
+ {
+  "cn": "秦岭大熊猫",
+  "en": "Qinling Giant Panda"
+ },
+ {
+  "cn": "大熊猫（巴科尼亚种）",
+  "en": "Giant Panda (subspecies baconi)"
+ },
+ {
+  "cn": "印度熊",
+  "en": "Arctoides Indarctos"
+ },
+ {
+  "cn": "棕熊（指名亚种）",
+  "en": "Brown Bear (nominate subspecies)"
+ },
+ {
+  "cn": "堪察加棕熊",
+  "en": "Kamchatka Brown Bear"
+ },
+ {
+  "cn": "科迪亚克棕熊",
+  "en": "Kodiak Brown Bear"
+ },
+ {
+  "cn": "灰熊",
+  "en": "Grizzly Bear"
+ },
+ {
+  "cn": "西藏棕熊",
+  "en": "Tibetan Brown Bear"
+ },
+ {
+  "cn": "喜马拉雅棕熊",
+  "en": "Himalayan Brown Bear"
+ },
+ {
+  "cn": "叙利亚棕熊",
+  "en": "Syrian Brown Bear"
+ },
+ {
+  "cn": "戈壁棕熊",
+  "en": "Gobi Brown Bear"
+ },
+ {
+  "cn": "阿特拉斯棕熊",
+  "en": "Atlas Brown Bear"
+ },
+ {
+  "cn": "加州灰熊",
+  "en": "California Grizzly Bear"
+ },
+ {
+  "cn": "乌苏里棕熊",
+  "en": "Ussuri Brown Bear"
+ },
+ {
+  "cn": "满洲棕熊",
+  "en": "Manchurian Brown Bear"
+ },
+ {
+  "cn": "日本棕熊",
+  "en": "Japanese Brown Bear"
+ },
+ {
+  "cn": "棕熊（阿拉斯克恩西斯亚种）",
+  "en": "Brown Bear (subspecies alascensis)"
+ },
+ {
+  "cn": "棕熊（比纳加德恩西斯亚种）",
+  "en": "Brown Bear (subspecies binagadensis)"
+ },
+ {
+  "cn": "棕熊（科拉里斯亚种）",
+  "en": "Brown Bear (subspecies collaris)"
+ },
+ {
+  "cn": "棕熊（达利亚种）",
+  "en": "Brown Bear (subspecies dalli)"
+ },
+ {
+  "cn": "棕熊（法伊德赫尔比阿努斯亚种）",
+  "en": "Brown Bear (subspecies faidherbianus)"
+ },
+ {
+  "cn": "棕熊（格亚斯亚种）",
+  "en": "Brown Bear (subspecies gyas)"
+ },
+ {
+  "cn": "棕熊（卡米恩西斯亚种）",
+  "en": "Brown Bear (subspecies kamiensis)"
+ },
+ {
+  "cn": "棕熊（拉尔特蒂阿努斯亚种）",
+  "en": "Brown Bear (subspecies lartetianus)"
+ },
+ {
+  "cn": "棕熊（普里斯库斯亚种）",
+  "en": "Brown Bear (subspecies priscus)"
+ },
+ {
+  "cn": "棕熊（西特克恩西斯亚种）",
+  "en": "Brown Bear (subspecies sitkensis)"
+ },
+ {
+  "cn": "棕熊（斯蒂凯埃恩恩西斯亚种）",
+  "en": "Brown Bear (subspecies stikeenensis)"
+ },
+ {
+  "cn": "棕熊（塔乌巴克恩西斯亚种）",
+  "en": "Brown Bear (subspecies taubachensis)"
+ },
+ {
+  "cn": "美洲黑熊（指名亚种）",
+  "en": "American Black Bear (nominate subspecies)"
+ },
+ {
+  "cn": "佛罗里达黑熊",
+  "en": "Florida Black Bear"
+ },
+ {
+  "cn": "路易斯安那黑熊",
+  "en": "Louisiana Black Bear"
+ },
+ {
+  "cn": "墨西哥黑熊",
+  "en": "Mexican Black Bear"
+ },
+ {
+  "cn": "加拿大黑熊",
+  "en": "Canadian Black Bear"
+ },
+ {
+  "cn": "基奈黑熊",
+  "en": "Kenai Black Bear"
+ },
+ {
+  "cn": "温哥华黑熊",
+  "en": "Vancouver Black Bear"
+ },
+ {
+  "cn": "新墨西哥黑熊",
+  "en": "New Mexico Black Bear"
+ },
+ {
+  "cn": "美洲黑熊（阿尔蒂弗罗恩塔利斯亚种）",
+  "en": "American Black Bear (subspecies altifrontalis)"
+ },
+ {
+  "cn": "美洲黑熊（阿姆普利德恩斯亚种）",
+  "en": "American Black Bear (subspecies amplidens)"
+ },
+ {
+  "cn": "美洲黑熊（卡利福尔尼恩西斯亚种）",
+  "en": "American Black Bear (subspecies californiensis)"
+ },
+ {
+  "cn": "美洲黑熊（卡尔洛特埃亚种）",
+  "en": "American Black Bear (subspecies carlottae)"
+ },
+ {
+  "cn": "美洲黑熊（西纳莫穆姆亚种）",
+  "en": "American Black Bear (subspecies cinnamomum)"
+ },
+ {
+  "cn": "美洲黑熊（埃莫恩斯伊亚种）",
+  "en": "American Black Bear (subspecies emmonsii)"
+ },
+ {
+  "cn": "美洲黑熊（哈米尔托尼亚种）",
+  "en": "American Black Bear (subspecies hamiltoni)"
+ },
+ {
+  "cn": "美洲黑熊（凯尔莫德伊亚种）",
+  "en": "American Black Bear (subspecies kermodei)"
+ },
+ {
+  "cn": "美洲黑熊（马凯特斯亚种）",
+  "en": "American Black Bear (subspecies machetes)"
+ },
+ {
+  "cn": "美洲黑熊（普格纳克斯亚种）",
+  "en": "American Black Bear (subspecies pugnax)"
+ },
+ {
+  "cn": "亚洲黑熊（指名亚种）",
+  "en": "Asian Black Bear (nominate subspecies)"
+ },
+ {
+  "cn": "东北黑熊",
+  "en": "Northeast Asian Black Bear"
+ },
+ {
+  "cn": "华南黑熊",
+  "en": "South China Black Bear"
+ },
+ {
+  "cn": "台湾黑熊",
+  "en": "Taiwan Black Bear"
+ },
+ {
+  "cn": "日本黑熊",
+  "en": "Japanese Black Bear"
+ },
+ {
+  "cn": "亚洲黑熊（科凯尼亚种）",
+  "en": "Asian Black Bear (subspecies kokeni)"
+ },
+ {
+  "cn": "亚洲黑熊（拉尼格尔亚种）",
+  "en": "Asian Black Bear (subspecies laniger)"
+ },
+ {
+  "cn": "亚洲黑熊（梅迪特拉内乌斯亚种）",
+  "en": "Asian Black Bear (subspecies mediterraneus)"
+ },
+ {
+  "cn": "亚洲黑熊（佩尔姆杰阿克亚种）",
+  "en": "Asian Black Bear (subspecies permjak)"
+ },
+ {
+  "cn": "懒熊（指名亚种）",
+  "en": "Sloth Bear (nominate subspecies)"
+ },
+ {
+  "cn": "斯里兰卡懒熊",
+  "en": "Sri Lankan Sloth Bear"
+ },
+ {
+  "cn": "马来熊（指名亚种）",
+  "en": "Sun Bear (nominate subspecies)"
+ },
+ {
+  "cn": "婆罗洲马来熊",
+  "en": "Bornean Sun Bear"
+ },
+ {
+  "cn": "郊熊",
+  "en": "Africanum Agriotherium"
+ },
+ {
+  "cn": "黄鼬（指名亚种）",
+  "en": "Siberian Weasel (nominate subspecies)"
+ },
+ {
+  "cn": "东北黄鼬",
+  "en": "Northeast Siberian Weasel"
+ },
+ {
+  "cn": "四川黄鼬",
+  "en": "Sichuan Siberian Weasel"
+ },
+ {
+  "cn": "黄鼬（福恩塔尼埃尔伊亚种）",
+  "en": "Siberian Weasel (subspecies fontanierii)"
+ },
+ {
+  "cn": "黄鼬（莫乌皮恩恩西斯亚种）",
+  "en": "Siberian Weasel (subspecies moupinensis)"
+ },
+ {
+  "cn": "黄鼬（凯尔帕尔蒂斯亚种）",
+  "en": "Siberian Weasel (subspecies quelpartis)"
+ },
+ {
+  "cn": "黄鼬（苏布赫马卡拉纳亚种）",
+  "en": "Siberian Weasel (subspecies subhemachalana)"
+ },
+ {
+  "cn": "伶鼬（指名亚种）",
+  "en": "Least Weasel (nominate subspecies)"
+ },
+ {
+  "cn": "亚洲伶鼬",
+  "en": "Asian Least Weasel"
+ },
+ {
+  "cn": "北美伶鼬",
+  "en": "North American Least Weasel"
+ },
+ {
+  "cn": "伶鼬（阿莱格尼恩西斯亚种）",
+  "en": "Least Weasel (subspecies allegheniensis)"
+ },
+ {
+  "cn": "伶鼬（博卡梅拉亚种）",
+  "en": "Least Weasel (subspecies boccamela)"
+ },
+ {
+  "cn": "伶鼬（卡姆佩斯特里斯亚种）",
+  "en": "Least Weasel (subspecies campestris)"
+ },
+ {
+  "cn": "伶鼬（卡乌卡西卡亚种）",
+  "en": "Least Weasel (subspecies caucasica)"
+ },
+ {
+  "cn": "伶鼬（埃斯基莫亚种）",
+  "en": "Least Weasel (subspecies eskimo)"
+ },
+ {
+  "cn": "伶鼬（福尔莫萨纳亚种）",
+  "en": "Least Weasel (subspecies formosana)"
+ },
+ {
+  "cn": "伶鼬（赫普特恩埃里亚种）",
+  "en": "Least Weasel (subspecies heptneri)"
+ },
+ {
+  "cn": "伶鼬（库达尔恩西斯亚种）",
+  "en": "Least Weasel (subspecies kudarensis)"
+ },
+ {
+  "cn": "伶鼬（莫萨恩恩西斯亚种）",
+  "en": "Least Weasel (subspecies mosanensis)"
+ },
+ {
+  "cn": "伶鼬（纳米耶伊亚种）",
+  "en": "Least Weasel (subspecies namiyei)"
+ },
+ {
+  "cn": "伶鼬（努米迪卡亚种）",
+  "en": "Least Weasel (subspecies numidica)"
+ },
+ {
+  "cn": "伶鼬（帕利达亚种）",
+  "en": "Least Weasel (subspecies pallida)"
+ },
+ {
+  "cn": "伶鼬（普伊格姆阿埃阿亚种）",
+  "en": "Least Weasel (subspecies pygmaea)"
+ },
+ {
+  "cn": "伶鼬（罗西卡亚种）",
+  "en": "Least Weasel (subspecies rossica)"
+ },
+ {
+  "cn": "伶鼬（鲁塞利阿纳亚种）",
+  "en": "Least Weasel (subspecies russelliana)"
+ },
+ {
+  "cn": "伶鼬（斯托利克兹克阿纳亚种）",
+  "en": "Least Weasel (subspecies stoliczkana)"
+ },
+ {
+  "cn": "伶鼬（托恩基恩恩西斯亚种）",
+  "en": "Least Weasel (subspecies tonkinensis)"
+ },
+ {
+  "cn": "白鼬（埃斯蒂瓦亚种）",
+  "en": "Stoat (subspecies aestiva)"
+ },
+ {
+  "cn": "白鼬（阿尔克特伊卡亚种）",
+  "en": "Stoat (subspecies arctica)"
+ },
+ {
+  "cn": "白鼬（指名亚种）",
+  "en": "Stoat (nominate subspecies)"
+ },
+ {
+  "cn": "白鼬（费尔加恩埃亚种）",
+  "en": "Stoat (subspecies ferghanae)"
+ },
+ {
+  "cn": "白鼬（希贝尔尼卡亚种）",
+  "en": "Stoat (subspecies hibernica)"
+ },
+ {
+  "cn": "白鼬（卡内伊亚种）",
+  "en": "Stoat (subspecies kaneii)"
+ },
+ {
+  "cn": "白鼬（卡拉吉恩恩西斯亚种）",
+  "en": "Stoat (subspecies karaginensis)"
+ },
+ {
+  "cn": "白鼬（尔伊姆阿尼亚种）",
+  "en": "Stoat (subspecies lymani)"
+ },
+ {
+  "cn": "白鼬（马尔蒂诺伊亚种）",
+  "en": "Stoat (subspecies martinoi)"
+ },
+ {
+  "cn": "白鼬（米尼马亚种）",
+  "en": "Stoat (subspecies minima)"
+ },
+ {
+  "cn": "白鼬（莫恩戈利卡亚种）",
+  "en": "Stoat (subspecies mongolica)"
+ },
+ {
+  "cn": "白鼬（尼波恩亚种）",
+  "en": "Stoat (subspecies nippon)"
+ },
+ {
+  "cn": "白鼬（奥格内维亚种）",
+  "en": "Stoat (subspecies ognevi)"
+ },
+ {
+  "cn": "白鼬（波拉里斯亚种）",
+  "en": "Stoat (subspecies polaris)"
+ },
+ {
+  "cn": "白鼬（里西恩埃亚种）",
+  "en": "Stoat (subspecies ricinae)"
+ },
+ {
+  "cn": "白鼬（萨尔瓦亚种）",
+  "en": "Stoat (subspecies salva)"
+ },
+ {
+  "cn": "白鼬（斯塔比利斯亚种）",
+  "en": "Stoat (subspecies stabilis)"
+ },
+ {
+  "cn": "白鼬（特贝尔迪纳亚种）",
+  "en": "Stoat (subspecies teberdina)"
+ },
+ {
+  "cn": "白鼬（托博利卡亚种）",
+  "en": "Stoat (subspecies tobolica)"
+ },
+ {
+  "cn": "欧洲水貂（比埃德尔马尼亚种）",
+  "en": "European Mink (subspecies biedermanni)"
+ },
+ {
+  "cn": "欧洲水貂（比诺米纳塔亚种）",
+  "en": "European Mink (subspecies binominata)"
+ },
+ {
+  "cn": "欧洲水貂（克伊尔伊佩纳亚种）",
+  "en": "European Mink (subspecies cylipena)"
+ },
+ {
+  "cn": "欧洲水貂（指名亚种）",
+  "en": "European Mink (nominate subspecies)"
+ },
+ {
+  "cn": "欧洲水貂（诺维科维亚种）",
+  "en": "European Mink (subspecies novikovi)"
+ },
+ {
+  "cn": "欧洲水貂（特拉恩斯伊尔夫阿尼卡亚种）",
+  "en": "European Mink (subspecies transsylvanica)"
+ },
+ {
+  "cn": "欧洲水貂（图罗维亚种）",
+  "en": "European Mink (subspecies turovi)"
+ },
+ {
+  "cn": "黄腹鼬（卡波里阿科伊亚种）",
+  "en": "Yellow-bellied Weasel (subspecies caporiaccoi)"
+ },
+ {
+  "cn": "黄腹鼬（指名亚种）",
+  "en": "Yellow-bellied Weasel (nominate subspecies)"
+ }
+]

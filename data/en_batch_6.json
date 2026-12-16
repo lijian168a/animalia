@@ -1,0 +1,692 @@
+[
+ {
+  "cn": "秦岭大熊猫",
+  "la": "Ailuropoda melanoleuca qinlingensis",
+  "parent_en": "Giant Panda",
+  "rank": "亚种"
+ },
+ {
+  "cn": "大熊猫（巴科尼亚种）",
+  "la": "Ailuropoda melanoleuca baconi",
+  "parent_en": "Giant Panda",
+  "rank": "亚种"
+ },
+ {
+  "cn": "印度熊",
+  "la": "Indarctos arctoides",
+  "parent_en": "",
+  "rank": "种"
+ },
+ {
+  "cn": "棕熊（指名亚种）",
+  "la": "Ursus arctos arctos",
+  "parent_en": "Brown Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "堪察加棕熊",
+  "la": "Ursus arctos beringianus",
+  "parent_en": "Brown Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "科迪亚克棕熊",
+  "la": "Ursus arctos middendorffi",
+  "parent_en": "Brown Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "灰熊",
+  "la": "Ursus arctos horribilis",
+  "parent_en": "Brown Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "西藏棕熊",
+  "la": "Ursus arctos pruinosus",
+  "parent_en": "Brown Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "喜马拉雅棕熊",
+  "la": "Ursus arctos isabellinus",
+  "parent_en": "Brown Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "叙利亚棕熊",
+  "la": "Ursus arctos syriacus",
+  "parent_en": "Brown Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "戈壁棕熊",
+  "la": "Ursus arctos gobiensis",
+  "parent_en": "Brown Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "阿特拉斯棕熊",
+  "la": "Ursus arctos crowtheri",
+  "parent_en": "Brown Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "加州灰熊",
+  "la": "Ursus arctos californicus",
+  "parent_en": "Brown Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "乌苏里棕熊",
+  "la": "Ursus arctos lasiotus",
+  "parent_en": "Brown Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "满洲棕熊",
+  "la": "Ursus arctos manchuricus",
+  "parent_en": "Brown Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "日本棕熊",
+  "la": "Ursus arctos yesoensis",
+  "parent_en": "Brown Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "棕熊（阿拉斯克恩西斯亚种）",
+  "la": "Ursus arctos alascensis",
+  "parent_en": "Brown Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "棕熊（比纳加德恩西斯亚种）",
+  "la": "Ursus arctos binagadensis",
+  "parent_en": "Brown Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "棕熊（科拉里斯亚种）",
+  "la": "Ursus arctos collaris",
+  "parent_en": "Brown Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "棕熊（达利亚种）",
+  "la": "Ursus arctos dalli",
+  "parent_en": "Brown Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "棕熊（法伊德赫尔比阿努斯亚种）",
+  "la": "Ursus arctos faidherbianus",
+  "parent_en": "Brown Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "棕熊（格亚斯亚种）",
+  "la": "Ursus arctos gyas",
+  "parent_en": "Brown Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "棕熊（卡米恩西斯亚种）",
+  "la": "Ursus arctos kamiensis",
+  "parent_en": "Brown Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "棕熊（拉尔特蒂阿努斯亚种）",
+  "la": "Ursus arctos lartetianus",
+  "parent_en": "Brown Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "棕熊（普里斯库斯亚种）",
+  "la": "Ursus arctos priscus",
+  "parent_en": "Brown Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "棕熊（西特克恩西斯亚种）",
+  "la": "Ursus arctos sitkensis",
+  "parent_en": "Brown Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "棕熊（斯蒂凯埃恩恩西斯亚种）",
+  "la": "Ursus arctos stikeenensis",
+  "parent_en": "Brown Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "棕熊（塔乌巴克恩西斯亚种）",
+  "la": "Ursus arctos taubachensis",
+  "parent_en": "Brown Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲黑熊（指名亚种）",
+  "la": "Ursus americanus americanus",
+  "parent_en": "American Black Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "佛罗里达黑熊",
+  "la": "Ursus americanus floridanus",
+  "parent_en": "American Black Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "路易斯安那黑熊",
+  "la": "Ursus americanus luteolus",
+  "parent_en": "American Black Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "墨西哥黑熊",
+  "la": "Ursus americanus eremicus",
+  "parent_en": "American Black Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "加拿大黑熊",
+  "la": "Ursus americanus canadensis",
+  "parent_en": "American Black Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "基奈黑熊",
+  "la": "Ursus americanus perniger",
+  "parent_en": "American Black Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "温哥华黑熊",
+  "la": "Ursus americanus vancouveri",
+  "parent_en": "American Black Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "新墨西哥黑熊",
+  "la": "Ursus americanus amblyceps",
+  "parent_en": "American Black Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲黑熊（阿尔蒂弗罗恩塔利斯亚种）",
+  "la": "Ursus americanus altifrontalis",
+  "parent_en": "American Black Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲黑熊（阿姆普利德恩斯亚种）",
+  "la": "Ursus americanus amplidens",
+  "parent_en": "American Black Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲黑熊（卡利福尔尼恩西斯亚种）",
+  "la": "Ursus americanus californiensis",
+  "parent_en": "American Black Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲黑熊（卡尔洛特埃亚种）",
+  "la": "Ursus americanus carlottae",
+  "parent_en": "American Black Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲黑熊（西纳莫穆姆亚种）",
+  "la": "Ursus americanus cinnamomum",
+  "parent_en": "American Black Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲黑熊（埃莫恩斯伊亚种）",
+  "la": "Ursus americanus emmonsii",
+  "parent_en": "American Black Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲黑熊（哈米尔托尼亚种）",
+  "la": "Ursus americanus hamiltoni",
+  "parent_en": "American Black Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲黑熊（凯尔莫德伊亚种）",
+  "la": "Ursus americanus kermodei",
+  "parent_en": "American Black Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲黑熊（马凯特斯亚种）",
+  "la": "Ursus americanus machetes",
+  "parent_en": "American Black Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "美洲黑熊（普格纳克斯亚种）",
+  "la": "Ursus americanus pugnax",
+  "parent_en": "American Black Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "亚洲黑熊（指名亚种）",
+  "la": "Ursus thibetanus thibetanus",
+  "parent_en": "Asian Black Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "东北黑熊",
+  "la": "Ursus thibetanus ussuricus",
+  "parent_en": "Asian Black Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "华南黑熊",
+  "la": "Ursus thibetanus mupinensis",
+  "parent_en": "Asian Black Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "台湾黑熊",
+  "la": "Ursus thibetanus formosanus",
+  "parent_en": "Asian Black Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "日本黑熊",
+  "la": "Ursus thibetanus japonicus",
+  "parent_en": "Asian Black Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "亚洲黑熊（科凯尼亚种）",
+  "la": "Ursus thibetanus kokeni",
+  "parent_en": "Asian Black Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "亚洲黑熊（拉尼格尔亚种）",
+  "la": "Ursus thibetanus laniger",
+  "parent_en": "Asian Black Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "亚洲黑熊（梅迪特拉内乌斯亚种）",
+  "la": "Ursus thibetanus mediterraneus",
+  "parent_en": "Asian Black Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "亚洲黑熊（佩尔姆杰阿克亚种）",
+  "la": "Ursus thibetanus permjak",
+  "parent_en": "Asian Black Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "懒熊（指名亚种）",
+  "la": "Melursus ursinus ursinus",
+  "parent_en": "Sloth Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "斯里兰卡懒熊",
+  "la": "Melursus ursinus inornatus",
+  "parent_en": "Sloth Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "马来熊（指名亚种）",
+  "la": "Helarctos malayanus malayanus",
+  "parent_en": "Sun Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "婆罗洲马来熊",
+  "la": "Helarctos malayanus euryspilus",
+  "parent_en": "Sun Bear",
+  "rank": "亚种"
+ },
+ {
+  "cn": "郊熊",
+  "la": "Agriotherium africanum",
+  "parent_en": "",
+  "rank": "种"
+ },
+ {
+  "cn": "黄鼬（指名亚种）",
+  "la": "Mustela sibirica sibirica",
+  "parent_en": "Siberian Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "东北黄鼬",
+  "la": "Mustela sibirica manchurica",
+  "parent_en": "Siberian Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "四川黄鼬",
+  "la": "Mustela sibirica davidiana",
+  "parent_en": "Siberian Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "黄鼬（福恩塔尼埃尔伊亚种）",
+  "la": "Mustela sibirica fontanierii",
+  "parent_en": "Siberian Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "黄鼬（莫乌皮恩恩西斯亚种）",
+  "la": "Mustela sibirica moupinensis",
+  "parent_en": "Siberian Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "黄鼬（凯尔帕尔蒂斯亚种）",
+  "la": "Mustela sibirica quelpartis",
+  "parent_en": "Siberian Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "黄鼬（苏布赫马卡拉纳亚种）",
+  "la": "Mustela sibirica subhemachalana",
+  "parent_en": "Siberian Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "伶鼬（指名亚种）",
+  "la": "Mustela nivalis nivalis",
+  "parent_en": "Least Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "亚洲伶鼬",
+  "la": "Mustela nivalis vulgaris",
+  "parent_en": "Least Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "北美伶鼬",
+  "la": "Mustela nivalis rixosa",
+  "parent_en": "Least Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "伶鼬（阿莱格尼恩西斯亚种）",
+  "la": "Mustela nivalis allegheniensis",
+  "parent_en": "Least Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "伶鼬（博卡梅拉亚种）",
+  "la": "Mustela nivalis boccamela",
+  "parent_en": "Least Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "伶鼬（卡姆佩斯特里斯亚种）",
+  "la": "Mustela nivalis campestris",
+  "parent_en": "Least Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "伶鼬（卡乌卡西卡亚种）",
+  "la": "Mustela nivalis caucasica",
+  "parent_en": "Least Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "伶鼬（埃斯基莫亚种）",
+  "la": "Mustela nivalis eskimo",
+  "parent_en": "Least Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "伶鼬（福尔莫萨纳亚种）",
+  "la": "Mustela nivalis formosana",
+  "parent_en": "Least Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "伶鼬（赫普特恩埃里亚种）",
+  "la": "Mustela nivalis heptneri",
+  "parent_en": "Least Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "伶鼬（库达尔恩西斯亚种）",
+  "la": "Mustela nivalis kudarensis",
+  "parent_en": "Least Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "伶鼬（莫萨恩恩西斯亚种）",
+  "la": "Mustela nivalis mosanensis",
+  "parent_en": "Least Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "伶鼬（纳米耶伊亚种）",
+  "la": "Mustela nivalis namiyei",
+  "parent_en": "Least Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "伶鼬（努米迪卡亚种）",
+  "la": "Mustela nivalis numidica",
+  "parent_en": "Least Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "伶鼬（帕利达亚种）",
+  "la": "Mustela nivalis pallida",
+  "parent_en": "Least Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "伶鼬（普伊格姆阿埃阿亚种）",
+  "la": "Mustela nivalis pygmaea",
+  "parent_en": "Least Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "伶鼬（罗西卡亚种）",
+  "la": "Mustela nivalis rossica",
+  "parent_en": "Least Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "伶鼬（鲁塞利阿纳亚种）",
+  "la": "Mustela nivalis russelliana",
+  "parent_en": "Least Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "伶鼬（斯托利克兹克阿纳亚种）",
+  "la": "Mustela nivalis stoliczkana",
+  "parent_en": "Least Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "伶鼬（托恩基恩恩西斯亚种）",
+  "la": "Mustela nivalis tonkinensis",
+  "parent_en": "Least Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白鼬（埃斯蒂瓦亚种）",
+  "la": "Mustela erminea aestiva",
+  "parent_en": "Stoat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白鼬（阿尔克特伊卡亚种）",
+  "la": "Mustela erminea arctica",
+  "parent_en": "Stoat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白鼬（指名亚种）",
+  "la": "Mustela erminea erminea",
+  "parent_en": "Stoat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白鼬（费尔加恩埃亚种）",
+  "la": "Mustela erminea ferghanae",
+  "parent_en": "Stoat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白鼬（希贝尔尼卡亚种）",
+  "la": "Mustela erminea hibernica",
+  "parent_en": "Stoat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白鼬（卡内伊亚种）",
+  "la": "Mustela erminea kaneii",
+  "parent_en": "Stoat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白鼬（卡拉吉恩恩西斯亚种）",
+  "la": "Mustela erminea karaginensis",
+  "parent_en": "Stoat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白鼬（尔伊姆阿尼亚种）",
+  "la": "Mustela erminea lymani",
+  "parent_en": "Stoat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白鼬（马尔蒂诺伊亚种）",
+  "la": "Mustela erminea martinoi",
+  "parent_en": "Stoat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白鼬（米尼马亚种）",
+  "la": "Mustela erminea minima",
+  "parent_en": "Stoat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白鼬（莫恩戈利卡亚种）",
+  "la": "Mustela erminea mongolica",
+  "parent_en": "Stoat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白鼬（尼波恩亚种）",
+  "la": "Mustela erminea nippon",
+  "parent_en": "Stoat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白鼬（奥格内维亚种）",
+  "la": "Mustela erminea ognevi",
+  "parent_en": "Stoat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白鼬（波拉里斯亚种）",
+  "la": "Mustela erminea polaris",
+  "parent_en": "Stoat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白鼬（里西恩埃亚种）",
+  "la": "Mustela erminea ricinae",
+  "parent_en": "Stoat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白鼬（萨尔瓦亚种）",
+  "la": "Mustela erminea salva",
+  "parent_en": "Stoat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白鼬（斯塔比利斯亚种）",
+  "la": "Mustela erminea stabilis",
+  "parent_en": "Stoat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白鼬（特贝尔迪纳亚种）",
+  "la": "Mustela erminea teberdina",
+  "parent_en": "Stoat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "白鼬（托博利卡亚种）",
+  "la": "Mustela erminea tobolica",
+  "parent_en": "Stoat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "欧洲水貂（比埃德尔马尼亚种）",
+  "la": "Mustela lutreola biedermanni",
+  "parent_en": "European Mink",
+  "rank": "亚种"
+ },
+ {
+  "cn": "欧洲水貂（比诺米纳塔亚种）",
+  "la": "Mustela lutreola binominata",
+  "parent_en": "European Mink",
+  "rank": "亚种"
+ },
+ {
+  "cn": "欧洲水貂（克伊尔伊佩纳亚种）",
+  "la": "Mustela lutreola cylipena",
+  "parent_en": "European Mink",
+  "rank": "亚种"
+ },
+ {
+  "cn": "欧洲水貂（指名亚种）",
+  "la": "Mustela lutreola lutreola",
+  "parent_en": "European Mink",
+  "rank": "亚种"
+ },
+ {
+  "cn": "欧洲水貂（诺维科维亚种）",
+  "la": "Mustela lutreola novikovi",
+  "parent_en": "European Mink",
+  "rank": "亚种"
+ },
+ {
+  "cn": "欧洲水貂（特拉恩斯伊尔夫阿尼卡亚种）",
+  "la": "Mustela lutreola transsylvanica",
+  "parent_en": "European Mink",
+  "rank": "亚种"
+ },
+ {
+  "cn": "欧洲水貂（图罗维亚种）",
+  "la": "Mustela lutreola turovi",
+  "parent_en": "European Mink",
+  "rank": "亚种"
+ },
+ {
+  "cn": "黄腹鼬（卡波里阿科伊亚种）",
+  "la": "Mustela kathiah caporiaccoi",
+  "parent_en": "Yellow-bellied Weasel",
+  "rank": "亚种"
+ },
+ {
+  "cn": "黄腹鼬（指名亚种）",
+  "la": "Mustela kathiah kathiah",
+  "parent_en": "Yellow-bellied Weasel",
+  "rank": "亚种"
+ }
+]

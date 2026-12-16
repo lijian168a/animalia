@@ -1,0 +1,692 @@
+[
+ {
+  "cn": "亚洲金猫（指名亚种）",
+  "la": "Catopuma temminckii temminckii",
+  "parent_en": "Asian Golden Cat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "苏门答腊金猫",
+  "la": "Catopuma temminckii sumatrana",
+  "parent_en": "Asian Golden Cat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "狞猫（指名亚种）",
+  "la": "Caracal caracal caracal",
+  "parent_en": "Caracal",
+  "rank": "亚种"
+ },
+ {
+  "cn": "亚洲狞猫",
+  "la": "Caracal caracal schmitzi",
+  "parent_en": "Caracal",
+  "rank": "亚种"
+ },
+ {
+  "cn": "西非狞猫",
+  "la": "Caracal caracal poecilotis",
+  "parent_en": "Caracal",
+  "rank": "亚种"
+ },
+ {
+  "cn": "豹猫（指名亚种）",
+  "la": "Prionailurus bengalensis bengalensis",
+  "parent_en": "Leopard Cat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "中华豹猫",
+  "la": "Prionailurus bengalensis chinensis",
+  "parent_en": "Leopard Cat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "台湾豹猫",
+  "la": "Prionailurus bengalensis horsfieldii",
+  "parent_en": "Leopard Cat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "菲律宾豹猫",
+  "la": "Prionailurus bengalensis rabori",
+  "parent_en": "Leopard Cat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "渔猫（指名亚种）",
+  "la": "Prionailurus viverrinus viverrinus",
+  "parent_en": "Fishing Cat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "爪哇渔猫",
+  "la": "Prionailurus viverrinus rhizophoreus",
+  "parent_en": "Fishing Cat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "扁头猫（指名亚种）",
+  "la": "Prionailurus planiceps planiceps",
+  "parent_en": "Flat-headed Cat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "婆罗洲扁头猫",
+  "la": "Prionailurus planiceps borneoensis",
+  "parent_en": "Flat-headed Cat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "锈斑猫（指名亚种）",
+  "la": "Prionailurus rubiginosus rubiginosus",
+  "parent_en": "Rusty-spotted Cat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "斯里兰卡锈斑猫",
+  "la": "Prionailurus rubiginosus phillipsi",
+  "parent_en": "Rusty-spotted Cat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "黑足猫（指名亚种）",
+  "la": "Felis nigripes nigripes",
+  "parent_en": "Black-footed Cat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "卡拉哈里黑足猫",
+  "la": "Felis nigripes thomasi",
+  "parent_en": "Black-footed Cat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "丛林猫（指名亚种）",
+  "la": "Felis chaus chaus",
+  "parent_en": "Jungle Cat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "印度丛林猫",
+  "la": "Felis chaus affinis",
+  "parent_en": "Jungle Cat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "东南亚丛林猫",
+  "la": "Felis chaus fulvidina",
+  "parent_en": "Jungle Cat",
+  "rank": "亚种"
+ },
+ {
+  "cn": "恐鬣狗",
+  "la": "Dinocrocuta gigantea",
+  "parent_en": "",
+  "rank": "种"
+ },
+ {
+  "cn": "中鬣狗",
+  "la": "Ictitherium viverrinum",
+  "parent_en": "",
+  "rank": "种"
+ },
+ {
+  "cn": "大灵猫（指名亚种）",
+  "la": "Viverra zibetha zibetha",
+  "parent_en": "Large Indian Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "印支大灵猫",
+  "la": "Viverra zibetha picta",
+  "parent_en": "Large Indian Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "大灵猫（阿斯赫特奥尼亚种）",
+  "la": "Viverra zibetha ashtoni",
+  "parent_en": "Large Indian Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "大灵猫（哈伊纳亚种）",
+  "la": "Viverra zibetha hainana",
+  "parent_en": "Large Indian Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "大灵猫（普鲁伊诺萨亚种）",
+  "la": "Viverra zibetha pruinosa",
+  "parent_en": "Large Indian Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "马来灵猫（拉恩卡夫恩西斯亚种）",
+  "la": "Viverra tangalunga lancavensis",
+  "parent_en": "Malayan Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "马来灵猫（指名亚种）",
+  "la": "Viverra tangalunga tangalunga",
+  "parent_en": "Malayan Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "小灵猫（指名亚种）",
+  "la": "Viverricula indica indica",
+  "parent_en": "Small Indian Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "中国小灵猫",
+  "la": "Viverricula indica pallida",
+  "parent_en": "Small Indian Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "泰国小灵猫",
+  "la": "Viverricula indica thai",
+  "parent_en": "Small Indian Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "小灵猫（阿特基恩恩西斯亚种）",
+  "la": "Viverricula indica atchinensis",
+  "parent_en": "Small Indian Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "小灵猫（巴利恩西斯亚种）",
+  "la": "Viverricula indica baliensis",
+  "parent_en": "Small Indian Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "小灵猫（巴普蒂斯特埃亚种）",
+  "la": "Viverricula indica baptistae",
+  "parent_en": "Small Indian Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "小灵猫（贝恩加尔恩西斯亚种）",
+  "la": "Viverricula indica bengalensis",
+  "parent_en": "Small Indian Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "小灵猫（德塞尔蒂亚种）",
+  "la": "Viverricula indica deserti",
+  "parent_en": "Small Indian Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "小灵猫（克洛西亚种）",
+  "la": "Viverricula indica klossi",
+  "parent_en": "Small Indian Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "小灵猫（马约里亚种）",
+  "la": "Viverricula indica mayori",
+  "parent_en": "Small Indian Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "小灵猫（穆里阿夫恩西斯亚种）",
+  "la": "Viverricula indica muriavensis",
+  "parent_en": "Small Indian Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "小灵猫（拉塞亚种）",
+  "la": "Viverricula indica rasse",
+  "parent_en": "Small Indian Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "小灵猫（斯克莱格尔伊亚种）",
+  "la": "Viverricula indica schlegelii",
+  "parent_en": "Small Indian Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "小灵猫（韦尔西亚种）",
+  "la": "Viverricula indica wellsi",
+  "parent_en": "Small Indian Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "非洲灵猫（指名亚种）",
+  "la": "Civettictis civetta civetta",
+  "parent_en": "African Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "南非非洲灵猫",
+  "la": "Civettictis civetta australis",
+  "parent_en": "African Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "非洲灵猫（科恩吉卡亚种）",
+  "la": "Civettictis civetta congica",
+  "parent_en": "African Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "非洲灵猫（帕乌利亚种）",
+  "la": "Civettictis civetta pauli",
+  "parent_en": "African Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "非洲灵猫（斯克沃阿尔齐亚种）",
+  "la": "Civettictis civetta schwarzi",
+  "parent_en": "African Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "非洲灵猫（沃尔克姆阿尼亚种）",
+  "la": "Civettictis civetta volkmanni",
+  "parent_en": "African Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "非洲獛（阿弗拉亚种）",
+  "la": "Genetta genetta afra",
+  "parent_en": "Common Genet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "非洲獛（多恩加拉纳亚种）",
+  "la": "Genetta genetta dongalana",
+  "parent_en": "Common Genet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "非洲獛（指名亚种）",
+  "la": "Genetta genetta genetta",
+  "parent_en": "Common Genet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "非洲獛（普尔克拉亚种）",
+  "la": "Genetta genetta pulchra",
+  "parent_en": "Common Genet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "非洲獛（塞内加尔恩西斯亚种）",
+  "la": "Genetta genetta senegalensis",
+  "parent_en": "Common Genet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "大斑獛（梅蒂亚种）",
+  "la": "Genetta tigrina methi",
+  "parent_en": "Cape Genet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "大斑獛（指名亚种）",
+  "la": "Genetta tigrina tigrina",
+  "parent_en": "Cape Genet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "舍氏獛（阿尔凯里亚种）",
+  "la": "Genetta servalina archeri",
+  "parent_en": "Servaline Genet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "舍氏獛（贝托尼亚种）",
+  "la": "Genetta servalina bettoni",
+  "parent_en": "Servaline Genet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "舍氏獛（洛韦伊亚种）",
+  "la": "Genetta servalina lowei",
+  "parent_en": "Servaline Genet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "舍氏獛（斯克沃阿尔齐亚种）",
+  "la": "Genetta servalina schwarzi",
+  "parent_en": "Servaline Genet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "舍氏獛（指名亚种）",
+  "la": "Genetta servalina servalina",
+  "parent_en": "Servaline Genet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "中非林灵猫（奥克拉塞阿亚种）",
+  "la": "Poiana richardsonii ochracea",
+  "parent_en": "Central African Linsang",
+  "rank": "亚种"
+ },
+ {
+  "cn": "中非林灵猫（指名亚种）",
+  "la": "Poiana richardsonii richardsonii",
+  "parent_en": "Central African Linsang",
+  "rank": "亚种"
+ },
+ {
+  "cn": "椰子猫（指名亚种）",
+  "la": "Paradoxurus hermaphroditus hermaphroditus",
+  "parent_en": "Asian Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "马来椰子猫",
+  "la": "Paradoxurus hermaphroditus setosus",
+  "parent_en": "Asian Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "椰子猫（博恩达尔亚种）",
+  "la": "Paradoxurus hermaphroditus bondar",
+  "parent_en": "Asian Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "椰子猫（多恩格弗阿恩格恩西斯亚种）",
+  "la": "Paradoxurus hermaphroditus dongfangensis",
+  "parent_en": "Asian Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "椰子猫（埃克西图斯亚种）",
+  "la": "Paradoxurus hermaphroditus exitus",
+  "parent_en": "Asian Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "椰子猫（拉内乌斯亚种）",
+  "la": "Paradoxurus hermaphroditus laneus",
+  "parent_en": "Asian Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "椰子猫（拉奥图姆亚种）",
+  "la": "Paradoxurus hermaphroditus laotum",
+  "parent_en": "Asian Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "椰子猫（尼克蒂塔恩斯亚种）",
+  "la": "Paradoxurus hermaphroditus nictitatans",
+  "parent_en": "Asian Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "椰子猫（帕拉斯伊亚种）",
+  "la": "Paradoxurus hermaphroditus pallasii",
+  "parent_en": "Asian Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "椰子猫（斯西恩迪埃亚种）",
+  "la": "Paradoxurus hermaphroditus scindiae",
+  "parent_en": "Asian Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "椰子猫（韦莱罗苏斯亚种）",
+  "la": "Paradoxurus hermaphroditus vellerosus",
+  "parent_en": "Asian Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "褐棕榈猫（卡尼斯库斯亚种）",
+  "la": "Paradoxurus jerdoni caniscus",
+  "parent_en": "Brown Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "褐棕榈猫（指名亚种）",
+  "la": "Paradoxurus jerdoni jerdoni",
+  "parent_en": "Brown Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "苏门答腊椰子猫（巴利库斯亚种）",
+  "la": "Paradoxurus musanga balicus",
+  "parent_en": "Sumatran Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "苏门答腊椰子猫（卡内斯塞恩斯亚种）",
+  "la": "Paradoxurus musanga canescens",
+  "parent_en": "Sumatran Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "苏门答腊椰子猫（卡努斯亚种）",
+  "la": "Paradoxurus musanga canus",
+  "parent_en": "Sumatran Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "苏门答腊椰子猫（科基恩恩西斯亚种）",
+  "la": "Paradoxurus musanga cochinensis",
+  "parent_en": "Sumatran Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "苏门答腊椰子猫（科尼斯贝埃伊亚种）",
+  "la": "Paradoxurus musanga conisbeei",
+  "parent_en": "Sumatran Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "苏门答腊椰子猫（埃恩加努斯亚种）",
+  "la": "Paradoxurus musanga enganus",
+  "parent_en": "Sumatran Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "苏门答腊椰子猫（贾瓦尼库斯亚种）",
+  "la": "Paradoxurus musanga javanicus",
+  "parent_en": "Sumatran Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "苏门答腊椰子猫（卡恩格阿努斯亚种）",
+  "la": "Paradoxurus musanga kangeanus",
+  "parent_en": "Sumatran Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "苏门答腊椰子猫（莱赫马尼亚种）",
+  "la": "Paradoxurus musanga lehmanni",
+  "parent_en": "Sumatran Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "苏门答腊椰子猫（米莱里亚种）",
+  "la": "Paradoxurus musanga milleri",
+  "parent_en": "Sumatran Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "苏门答腊椰子猫（米诺尔亚种）",
+  "la": "Paradoxurus musanga minor",
+  "parent_en": "Sumatran Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "苏门答腊椰子猫（指名亚种）",
+  "la": "Paradoxurus musanga musanga",
+  "parent_en": "Sumatran Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "苏门答腊椰子猫（帕莱恩斯亚种）",
+  "la": "Paradoxurus musanga pallens",
+  "parent_en": "Sumatran Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "苏门答腊椰子猫（帕尔武斯亚种）",
+  "la": "Paradoxurus musanga parvus",
+  "parent_en": "Sumatran Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "苏门答腊椰子猫（普格纳克斯亚种）",
+  "la": "Paradoxurus musanga pugnax",
+  "parent_en": "Sumatran Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "苏门答腊椰子猫（普尔凯尔亚种）",
+  "la": "Paradoxurus musanga pulcher",
+  "parent_en": "Sumatran Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "苏门答腊椰子猫（里恩德杰阿尼库斯亚种）",
+  "la": "Paradoxurus musanga rindjanicus",
+  "parent_en": "Sumatran Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "苏门答腊椰子猫（萨塞尔亚种）",
+  "la": "Paradoxurus musanga sacer",
+  "parent_en": "Sumatran Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "苏门答腊椰子猫（塞内克斯亚种）",
+  "la": "Paradoxurus musanga senex",
+  "parent_en": "Sumatran Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "苏门答腊椰子猫（塞托苏斯亚种）",
+  "la": "Paradoxurus musanga setosus",
+  "parent_en": "Sumatran Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "苏门答腊椰子猫（西姆普莱克斯亚种）",
+  "la": "Paradoxurus musanga simplex",
+  "parent_en": "Sumatran Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "苏门答腊椰子猫（苏姆巴努斯亚种）",
+  "la": "Paradoxurus musanga sumbanus",
+  "parent_en": "Sumatran Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "菲律宾椰子猫（利格尼科洛尔亚种）",
+  "la": "Paradoxurus philippinensis lignicolor",
+  "parent_en": "Philippine Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "菲律宾椰子猫（指名亚种）",
+  "la": "Paradoxurus philippinensis philippinensis",
+  "parent_en": "Philippine Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "果子狸（指名亚种）",
+  "la": "Paguma larvata larvata",
+  "parent_en": "Masked Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "台湾果子狸",
+  "la": "Paguma larvata taivana",
+  "parent_en": "Masked Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "果子狸（基恩格恩西斯亚种）",
+  "la": "Paguma larvata chichingensis",
+  "parent_en": "Masked Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "果子狸（格拉伊亚种）",
+  "la": "Paguma larvata grayi",
+  "parent_en": "Masked Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "果子狸（哈伊纳亚种）",
+  "la": "Paguma larvata hainana",
+  "parent_en": "Masked Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "果子狸（伊恩特鲁德恩斯亚种）",
+  "la": "Paguma larvata intrudens",
+  "parent_en": "Masked Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "果子狸（贾内塔亚种）",
+  "la": "Paguma larvata janetta",
+  "parent_en": "Masked Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "果子狸（乔乌尔达恩伊亚种）",
+  "la": "Paguma larvata jourdanii",
+  "parent_en": "Masked Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "果子狸（拉尼格拉亚种）",
+  "la": "Paguma larvata lanigera",
+  "parent_en": "Masked Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "果子狸（莱乌科姆伊斯特阿克斯亚种）",
+  "la": "Paguma larvata leucomystax",
+  "parent_en": "Masked Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "果子狸（内格莱克塔亚种）",
+  "la": "Paguma larvata neglecta",
+  "parent_en": "Masked Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "果子狸（尼格里塞普斯亚种）",
+  "la": "Paguma larvata nigriceps",
+  "parent_en": "Masked Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "果子狸（奥吉尔布伊亚种）",
+  "la": "Paguma larvata ogilbyi",
+  "parent_en": "Masked Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "果子狸（罗布斯塔亚种）",
+  "la": "Paguma larvata robusta",
+  "parent_en": "Masked Palm Civet",
+  "rank": "亚种"
+ },
+ {
+  "cn": "果子狸（特伊特尔埃尔伊亚种）",
+  "la": "Paguma larvata tytlerii",
+  "parent_en": "Masked Palm Civet",
+  "rank": "亚种"
+ }
+]

@@ -1,0 +1,725 @@
+{
+ "subfamilies": {
+  "Antilopinae": {
+   "cn": "羚亚科",
+   "source": "《中国兽类野外手册》",
+   "status": "正式",
+   "note": "部分资料作「羚羊亚科」",
+   "alias": [
+    "羚羊亚科"
+   ]
+  },
+  "Delphininae": {
+   "cn": "海豚亚科",
+   "source": "中文动物分类资料",
+   "status": "待核实（有资料线索，未完成直接出处核对）",
+   "note": "",
+   "alias": []
+  },
+  "Globicephalinae": {
+   "cn": "领航鲸亚科",
+   "source": "中文动物分类资料",
+   "status": "待核实（有资料线索，未完成直接出处核对）",
+   "note": "",
+   "alias": []
+  },
+  "Soricinae": {
+   "cn": "鼩鼱亚科",
+   "source": "《中国兽类野外手册》",
+   "status": "正式",
+   "note": "部分文献作「齿鼩亚科」",
+   "alias": [
+    "齿鼩亚科"
+   ]
+  },
+  "Neotominae": {
+   "cn": "林鼠亚科",
+   "source": "中文维基百科独立页面",
+   "status": "有维基页面依据",
+   "note": "",
+   "alias": []
+  },
+  "Sigmodontinae": {
+   "cn": "棉鼠亚科",
+   "source": "中文维基百科独立页面",
+   "status": "有维基页面依据",
+   "note": "",
+   "alias": []
+  },
+  "Tylomyinae": {
+   "cn": "美洲攀缘鼠亚科",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "部分资料作「美洲攀鼠亚科」",
+   "alias": [
+    "美洲攀鼠亚科"
+   ]
+  },
+  "Phyllostominae": {
+   "cn": "矛吻蝠亚科",
+   "source": "中文分类资料；叶口蝠科分类资料",
+   "status": "待核实（有资料线索，未完成直接出处核对）",
+   "note": "",
+   "alias": []
+  },
+  "Erinaceinae": {
+   "cn": "猬亚科",
+   "source": "《中国兽类野外手册》",
+   "status": "正式",
+   "note": "",
+   "alias": []
+  },
+  "Galericinae": {
+   "cn": "毛猬亚科",
+   "source": "《中国兽类野外手册》",
+   "status": "正式",
+   "note": "",
+   "alias": []
+  },
+  "Crocidurinae": {
+   "cn": "麝鼩亚科",
+   "source": "《中国兽类野外手册》",
+   "status": "正式",
+   "note": "",
+   "alias": []
+  },
+  "Talpinae": {
+   "cn": "鼹亚科",
+   "source": "《中国兽类野外手册》",
+   "status": "正式",
+   "note": "",
+   "alias": []
+  },
+  "Uropsilinae": {
+   "cn": "鼩鼹亚科",
+   "source": "《中国兽类野外手册》",
+   "status": "正式",
+   "note": "",
+   "alias": []
+  },
+  "Kerivoulinae": {
+   "cn": "彩蝠亚科",
+   "source": "《中国兽类野外手册》",
+   "status": "正式",
+   "note": "",
+   "alias": []
+  },
+  "Myotinae": {
+   "cn": "鼠耳蝠亚科",
+   "source": "《中国兽类野外手册》",
+   "status": "正式",
+   "note": "",
+   "alias": []
+  },
+  "Capreolinae": {
+   "cn": "狍亚科",
+   "source": "《中国兽类野外手册》",
+   "status": "正式",
+   "note": "",
+   "alias": []
+  },
+  "Cervinae": {
+   "cn": "鹿亚科",
+   "source": "《中国兽类野外手册》",
+   "status": "正式",
+   "note": "",
+   "alias": []
+  },
+  "Bovinae": {
+   "cn": "牛亚科",
+   "source": "《中国兽类野外手册》",
+   "status": "正式",
+   "note": "",
+   "alias": []
+  },
+  "Murininae": {
+   "cn": "管鼻蝠亚科",
+   "source": "《中国兽类野外手册》",
+   "status": "正式",
+   "note": "",
+   "alias": []
+  },
+  "Gerbillinae": {
+   "cn": "沙鼠亚科",
+   "source": "中国科学院古脊椎动物与古人类研究所相关学术论文",
+   "status": "正式",
+   "note": "沙鼠亚科；中国科学院古脊椎动物与古人类研究所论文明确列出对应关系",
+   "alias": []
+  },
+  "Rhinocerotinae": {
+   "cn": "犀亚科",
+   "source": "中国科学院古脊椎动物与古人类研究所相关学术论文",
+   "status": "正式",
+   "note": "犀亚科；中国科学院古脊椎动物与古人类研究所论文明确使用",
+   "alias": []
+  },
+  "Equinae": {
+   "cn": "马亚科",
+   "source": "中国科学院古脊椎动物与古人类研究所相关学术论文",
+   "status": "正式",
+   "note": "马亚科；中国科学院古脊椎动物与古人类研究所 1963 年论文明确列出",
+   "alias": []
+  },
+  "Cricetinae": {
+   "cn": "仓鼠亚科",
+   "source": "1995年《古脊椎动物学报》论文",
+   "status": "正式",
+   "note": "论文明确列出「仓鼠亚科 Cricetinae」",
+   "alias": []
+  },
+  "Caviinae": {
+   "cn": "豚鼠亚科",
+   "source": "国立台湾博物馆标本数据库；台湾兽医科技资讯网",
+   "status": "正式",
+   "note": "科、亚科、拉丁名逐级对应",
+   "alias": []
+  },
+  "Allactaginae": {
+   "cn": "五趾跳鼠亚科",
+   "source": "中科院古脊椎动物与古人类研究所论文",
+   "status": "正式",
+   "note": "",
+   "alias": []
+  },
+  "Dipodinae": {
+   "cn": "三趾跳鼠亚科",
+   "source": "中科院古脊椎动物与古人类研究所论文",
+   "status": "正式",
+   "note": "部分文献简称「跳鼠亚科」，这里保留有直接对应的完整名称",
+   "alias": [
+    "跳鼠亚科"
+   ]
+  },
+  "Cardiocraniinae": {
+   "cn": "心颅跳鼠亚科",
+   "source": "中科院古脊椎动物与古人类研究所论文摘要",
+   "status": "正式",
+   "note": "",
+   "alias": []
+  },
+  "Euchoreutinae": {
+   "cn": "长耳跳鼠亚科",
+   "source": "中科院古脊椎动物与古人类研究所论文",
+   "status": "正式",
+   "note": "",
+   "alias": []
+  },
+  "Suinae": {
+   "cn": "猪亚科",
+   "source": "中科院古脊椎动物与古人类研究所科研报道",
+   "status": "正式",
+   "note": "",
+   "alias": []
+  },
+  "Giraffinae": {
+   "cn": "长颈鹿亚科",
+   "source": "2026年《第四纪研究》相关论文",
+   "status": "正式",
+   "note": "",
+   "alias": []
+  },
+  "Okapiinae": {
+   "cn": "霍加狓亚科",
+   "source": "2026年《第四纪研究》相关论文",
+   "status": "正式",
+   "note": "",
+   "alias": []
+  },
+  "Ictonychinae": {
+   "cn": "非洲艾虎亚科",
+   "source": "中科院古脊椎动物与古人类研究所 2024 年科研报道",
+   "status": "正式",
+   "note": "",
+   "alias": []
+  },
+  "Lorisinae": {
+   "cn": "懒猴亚科",
+   "source": "2026年《生物多样性》论文",
+   "status": "正式",
+   "note": "表格直接对应",
+   "alias": []
+  },
+  "Perodicticinae": {
+   "cn": "树熊猴亚科",
+   "source": "2026年《生物多样性》论文",
+   "status": "正式",
+   "note": "表格直接对应",
+   "alias": []
+  },
+  "Callicebinae": {
+   "cn": "悬猴亚科",
+   "source": "2018年同行评审论文的中文发布稿（EurekAlert!）",
+   "status": "正式",
+   "note": "",
+   "alias": []
+  },
+  "Castorinae": {
+   "cn": "河狸亚科",
+   "source": "《古脊椎动物学报》论文分类章节",
+   "status": "正式",
+   "note": "河狸科—河狸亚科—河狸属对应明确",
+   "alias": []
+  },
+  "Ratufinae": {
+   "cn": "巨松鼠亚科",
+   "source": "浙江农林大学学报专业综述",
+   "status": "正式",
+   "note": "",
+   "alias": []
+  },
+  "Sciurillinae": {
+   "cn": "南美松鼠亚科",
+   "source": "浙江农林大学学报专业综述",
+   "status": "正式",
+   "note": "",
+   "alias": []
+  },
+  "Erethizontinae": {
+   "cn": "美洲豪猪亚科",
+   "source": "中科院古脊椎动物与古人类研究所学术述评",
+   "status": "正式",
+   "note": "介绍了该亚科的演化与分布",
+   "alias": []
+  },
+  "Ailurinae": {
+   "cn": "小熊猫亚科",
+   "source": "2023年《第四纪研究》学术论文",
+   "status": "正式",
+   "note": "小熊猫科 Ailuridae 下的小熊猫亚科",
+   "alias": []
+  },
+  "Glossophaginae": {
+   "cn": "长舌叶口蝠亚科",
+   "source": "《动物学杂志》2013年论文",
+   "status": "正式",
+   "note": "正文直接用「长舌叶口蝠亚科（Glossophaginae）」",
+   "alias": []
+  },
+  "Glirinae": {
+   "cn": "普通睡鼠亚科",
+   "source": "1985年《兽类学报》论文",
+   "status": "正式",
+   "note": "与 Graphiurinae 并列使用",
+   "alias": []
+  },
+  "Graphiurinae": {
+   "cn": "非洲睡鼠亚科",
+   "source": "1985年《兽类学报》论文",
+   "status": "正式",
+   "note": "",
+   "alias": []
+  },
+  "Leithiinae": {
+   "cn": "林睡鼠亚科",
+   "source": "世界银行项目环境文件动物名录",
+   "status": "正式",
+   "note": "名录明确列出「林睡鼠亚科 Leithiinae」",
+   "alias": []
+  },
+  "Nesomyinae": {
+   "cn": "马岛鼠亚科",
+   "source": "2013年《啮齿动物分子系统地理学研究进展》；中文维基「短尾鼠属」页面分类栏",
+   "status": "正式",
+   "note": "论文与中文维基分类栏均列出马岛鼠亚科 Nesomyinae",
+   "alias": []
+  },
+  "Dasypodinae": {
+   "cn": "犰狳亚科",
+   "source": "台湾文化部典藏网九带犰狳标本记录",
+   "status": "正式",
+   "note": "科：犰狳科 Dasypodidae；亚科：犰狳亚科 Dasypodinae；属：犰狳属 Dasypus",
+   "alias": []
+  },
+  "Spalacinae": {
+   "cn": "鼹形鼠亚科",
+   "source": "《动物学杂志》2015年第50卷第4期，页649—658",
+   "status": "正式",
+   "note": "专业分类学综述；文中与鼢鼠亚科、竹鼠亚科讨论分类关系",
+   "alias": []
+  },
+  "Amblysominae": {
+   "cn": "金鼹亚科",
+   "source": "中文维基百科分类栏/条目",
+   "status": "有维基页面依据",
+   "note": "",
+   "alias": []
+  },
+  "Chrysochlorinae": {
+   "cn": "金毛鼹亚科",
+   "source": "中文维基百科分类栏/条目",
+   "status": "有维基页面依据",
+   "note": "",
+   "alias": []
+  },
+  "Geogalinae": {
+   "cn": "大耳马岛猬亚科",
+   "source": "中文维基百科分类栏/条目",
+   "status": "有维基页面依据",
+   "note": "",
+   "alias": []
+  },
+  "Oryzorictinae": {
+   "cn": "鼹猬亚科",
+   "source": "中文维基百科分类栏/条目",
+   "status": "有维基页面依据",
+   "note": "",
+   "alias": []
+  },
+  "Tenrecinae": {
+   "cn": "马岛猬亚科",
+   "source": "中文维基百科分类栏/条目",
+   "status": "有维基页面依据",
+   "note": "",
+   "alias": []
+  },
+  "Camelinae": {
+   "cn": "骆驼亚科",
+   "source": "中文维基百科分类栏/条目",
+   "status": "有维基页面依据",
+   "note": "",
+   "alias": []
+  },
+  "Cynopterinae": {
+   "cn": "犬蝠亚科",
+   "source": "中文维基百科分类栏/条目",
+   "status": "有维基页面依据",
+   "note": "",
+   "alias": []
+  },
+  "Epomophorinae": {
+   "cn": "颈囊果蝠亚科",
+   "source": "中文维基百科分类栏/条目",
+   "status": "有维基页面依据",
+   "note": "",
+   "alias": []
+  },
+  "Harpyionycterinae": {
+   "cn": "多尖齿果蝠亚科",
+   "source": "中文维基百科分类栏/条目",
+   "status": "有维基页面依据",
+   "note": "",
+   "alias": []
+  },
+  "Macroglossusinae": {
+   "cn": "小长舌果蝠亚科",
+   "source": "中文维基百科分类栏/条目",
+   "status": "有维基页面依据",
+   "note": "",
+   "alias": []
+  },
+  "Nyctimeninae": {
+   "cn": "管鼻果蝠亚科",
+   "source": "中文维基百科分类栏/条目",
+   "status": "有维基页面依据",
+   "note": "",
+   "alias": []
+  },
+  "Carolliinae": {
+   "cn": "短尾叶口蝠亚科",
+   "source": "中文维基百科分类栏/条目",
+   "status": "有维基页面依据",
+   "note": "",
+   "alias": []
+  },
+  "Desmodontinae": {
+   "cn": "吸血蝠亚科",
+   "source": "中文维基百科分类栏/条目",
+   "status": "有维基页面依据",
+   "note": "",
+   "alias": []
+  },
+  "Stenodermatinae": {
+   "cn": "红果蝠亚科",
+   "source": "中文维基百科分类栏/条目",
+   "status": "有维基页面依据",
+   "note": "",
+   "alias": []
+  },
+  "Dasyurinae": {
+   "cn": "袋鼬亚科",
+   "source": "中文维基百科分类栏/条目",
+   "status": "有维基页面依据",
+   "note": "",
+   "alias": []
+  },
+  "Sminthopsinae": {
+   "cn": "狭足袋鼩亚科",
+   "source": "中文维基百科分类栏/条目",
+   "status": "有维基页面依据",
+   "note": "",
+   "alias": []
+  },
+  "Caluromyinae": {
+   "cn": "绵负鼠亚科",
+   "source": "中文维基百科分类栏/条目",
+   "status": "有维基页面依据",
+   "note": "",
+   "alias": []
+  },
+  "Didelphinae": {
+   "cn": "负鼠亚科",
+   "source": "中文维基百科分类栏/条目",
+   "status": "有维基页面依据",
+   "note": "",
+   "alias": []
+  },
+  "Dactylopsilinae": {
+   "cn": "纹袋貂亚科",
+   "source": "中文维基百科分类栏/条目",
+   "status": "有维基页面依据",
+   "note": "",
+   "alias": []
+  },
+  "Ailuropinae": {
+   "cn": "袋猫亚科",
+   "source": "中文维基百科分类栏/条目",
+   "status": "有维基页面依据",
+   "note": "",
+   "alias": []
+  },
+  "Phalangerinae": {
+   "cn": "袋貂亚科",
+   "source": "中文维基百科分类栏/条目",
+   "status": "有维基页面依据",
+   "note": "",
+   "alias": []
+  },
+  "Hemibelideinae": {
+   "cn": "粗尾袋貂亚科",
+   "source": "中文维基百科分类栏/条目",
+   "status": "有维基页面依据",
+   "note": "",
+   "alias": []
+  },
+  "Pseudocheirinae": {
+   "cn": "假掌袋貂亚科",
+   "source": "中文维基百科分类栏/条目",
+   "status": "有维基页面依据",
+   "note": "",
+   "alias": []
+  },
+  "Peramelinae": {
+   "cn": "袋狸亚科",
+   "source": "中文维基百科分类栏/条目",
+   "status": "有维基页面依据",
+   "note": "",
+   "alias": []
+  },
+  "Peroryctinae": {
+   "cn": "新几内亚袋狸亚科",
+   "source": "中文维基百科分类栏/条目",
+   "status": "有维基页面依据",
+   "note": "",
+   "alias": []
+  },
+  "Echymiperinae": {
+   "cn": "刺袋狸亚科",
+   "source": "中文维基百科分类栏/条目",
+   "status": "有维基页面依据",
+   "note": "",
+   "alias": []
+  },
+  "Anomalurinae": {
+   "cn": "鳞尾松鼠亚科",
+   "source": "中文维基百科分类栏/条目",
+   "status": "有维基页面依据",
+   "note": "",
+   "alias": []
+  },
+  "Hydrochoerinae": {
+   "cn": "水豚亚科",
+   "source": "中文维基百科分类栏/条目",
+   "status": "有维基页面依据",
+   "note": "",
+   "alias": []
+  },
+  "Dipodomyinae": {
+   "cn": "更格卢鼠亚科",
+   "source": "中文维基百科分类栏/条目",
+   "status": "有维基页面依据",
+   "note": "",
+   "alias": []
+  },
+  "Heteromyinae": {
+   "cn": "异鼠亚科",
+   "source": "中文维基百科分类栏/条目",
+   "status": "有维基页面依据",
+   "note": "",
+   "alias": []
+  },
+  "Perognathinae": {
+   "cn": "小囊鼠亚科",
+   "source": "中文维基百科分类栏/条目",
+   "status": "有维基页面依据",
+   "note": "",
+   "alias": []
+  },
+  "Deomyinae": {
+   "cn": "刚果攀鼠亚科",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "",
+   "alias": []
+  },
+  "Lophiomyinae": {
+   "cn": "冠鼠亚科",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "",
+   "alias": []
+  },
+  "Leimacomyinae": {
+   "cn": "溜攀鼠亚科",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "",
+   "alias": []
+  },
+  "Petromyscinae": {
+   "cn": "岩攀鼠亚科",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "",
+   "alias": []
+  },
+  "Chinchillinae": {
+   "cn": "毛丝鼠亚科",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "",
+   "alias": []
+  },
+  "Dinomyinae": {
+   "cn": "花背豚鼠亚科",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "",
+   "alias": []
+  },
+  "Euryzygomatomyinae": {
+   "cn": "宽弓棘鼠亚科",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "",
+   "alias": []
+  },
+  "Heteropsomyinae": {
+   "cn": "穴鼠亚科",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "",
+   "alias": []
+  },
+  "Capromyinae": {
+   "cn": "硬毛鼠亚科",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "",
+   "alias": []
+  },
+  "Cricetomyinae": {
+   "cn": "非洲巨鼠亚科",
+   "source": "中文维基百科属页面分类栏",
+   "status": "有维基页面依据",
+   "note": "",
+   "alias": []
+  },
+  "Babyrousinae": {
+   "cn": "鹿豚亚科",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "",
+   "alias": []
+  },
+  "Antilocaprinae": {
+   "cn": "叉角羚亚科",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "",
+   "alias": []
+  },
+  "Hippopotaminae": {
+   "cn": "河马亚科",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "",
+   "alias": []
+  },
+  "Odobeninae": {
+   "cn": "海象亚科",
+   "source": "中文维基「鲸齿海象属」页面分类栏",
+   "status": "有维基页面依据",
+   "note": "",
+   "alias": []
+  },
+  "Emballonurinae": {
+   "cn": "鞘尾蝠亚科",
+   "source": "中文维基「缨蝠属」页面科学分类栏",
+   "status": "有维基页面依据",
+   "note": "页面分类栏直接列出鞘尾蝠亚科 Emballonurinae",
+   "alias": []
+  },
+  "Taphozoinae": {
+   "cn": "墓蝠亚科",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "",
+   "alias": []
+  },
+  "Eidolinae": {
+   "cn": "黄毛果蝠亚科",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "页面分类栏/下级分类明确列出",
+   "alias": []
+  },
+  "Molossinae": {
+   "cn": "犬吻蝠亚科",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "页面分类栏/下级分类明确列出",
+   "alias": []
+  },
+  "Tomopeatinae": {
+   "cn": "锥蝠亚科",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "页面分类栏/下级分类明确列出",
+   "alias": []
+  },
+  "Trichosurinae": {
+   "cn": "帚尾袋貂亚科",
+   "source": "中文维基百科页面",
+   "status": "有维基页面依据",
+   "note": "页面分类栏/下级分类明确列出",
+   "alias": []
+  },
+  "Glironiinae": {
+   "cn": "雅负鼠亚科",
+   "source": "中文维基百科「雅负鼠属」页面",
+   "status": "有维基页面依据",
+   "note": "页面正文称其为雅负鼠亚科的单型种",
+   "alias": []
+  },
+  "Kogiinae": {
+   "cn": "小抹香鲸亚科",
+   "source": "中文维基「小抹香鲸科」页面",
+   "status": "待核实（历史分类处理）",
+   "note": "页面提到的是一种历史性科/亚科处理，不直接作为现行亚科名",
+   "alias": []
+  }
+ },
+ "skipped_candidates": {
+  "Berardiinae": "维基候选，鲸类亚科划分不稳定",
+  "Hyperoodontinae": "维基候选，鲸类亚科划分不稳定",
+  "Ziphiinae": "维基候选，鲸类亚科划分不稳定",
+  "Pseudochiropsinae": "维基页面拼写与 CSV 的 Pseudochiropinae 不一致",
+  "Saimiriinae": "CSV 为 Saimirinae，拼写不一致",
+  "Lagostominae": "英文维基有页面，中文暂无对应译名，暂不收录",
+  "Ctenodactylinae": "检索到的是步甲科昆虫同名亚科，不能当作啮齿动物亚科",
+  "Bettongiinae": "中文页面把草原袋鼠属列在 Potoroinae 下，不能据此填写",
+  "Notopterisinae": "英文维基有页面，中文暂无对应译名，暂不收录",
+  "Kogiinae": "中文维基提到「小抹香鲸亚科」，但属于历史分类处理，暂不写入现行映射",
+  "Geomyinae": "目前只有 iNaturalist 中文分类记录，不是中文维基页面，暂不加入维基候选池"
+ }
+}
