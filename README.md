@@ -14,6 +14,20 @@
 
 > 已下架：动物擂台、项目介绍页、古生物/已灭绝图片；IUCN 保护等级数据已移除。相关旧源码只保留在私有历史仓库，不在此仓库中。
 
+## English overview
+
+Animalia is an open-source, Chinese-first interactive field guide to mammals: **27 orders · 173 families · 7,021 species**. It is a fully static site — no backend, database, or login required.
+
+- **Taxonomy browser** — browse by order, family, subfamily, and genus; search Chinese, scientific, and English names. Species cards include classification, range, body size, estimated bite force, and similar-species comparisons.
+- **Modern species gallery** — 621 images under reusable licenses, with search, filters, per-image source and attribution, and copy/download actions.
+- **3D globe & distribution maps** — national and sub-national occurrence records.
+- **Bilingual interface** — Chinese and English.
+- `/archive/arena` — archived page for the retired animal arena; old links redirect here.
+
+> Retired: the animal arena, the project introduction page, and extinct-species images. IUCN Red List data has been removed. Old source history is kept only in a private archive, not in this repository.
+
+**License:** code is MIT (see [LICENSE](LICENSE)); third-party data and images keep their own terms, documented in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md), `assets/source/署名.txt`, and `gallery/gallery-data.js`. The MIT license does not override those terms.
+
 ## 目录结构
 
 ```text
